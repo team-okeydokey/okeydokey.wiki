@@ -34,7 +34,7 @@
 * [ICO and Token Distribution](#ico-and-token-distribution)
 
 # Disclaimer
-This document is a technical whitepaper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Co., Ltd., (OkeyDokey).  
+This document is a technical white paper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Inc., (OkeyDokey).  
  
 This paper is for information purposes only and is not a statement of future intent. Unless expressly specified otherwise, the products and innovations set out in this paper are currently under development and are not currently in deployment. OkeyDokey makes no warranties or representations as to the successful development or implementation of such technologies and innovations, or achievement of any other activities noted in the paper, and disclaims any warranties implied by law or otherwise, to the extent permitted by law. 
 
@@ -84,7 +84,7 @@ Deploying sharing economy applications on top of blockchain network will provide
 
 ## Sharing Economy Market Analysis
 ### Market
-Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. According to PwC. By 2025, sharing economy market will grow to $335 billion US Dollars.
+Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. According to PWC. By 2025, sharing economy market will grow to $335 billion US Dollars.
 
 ### Projected Compound Annual Growth Rate CAGR
 In the sharing economy, peer-to-peer (P2P) accommodation and car sharing services have been among the fastest-growing sectors. These two sharing economy sectors have been growing much faster than any traditional rental sectors with CAGR of 29%. Moreover, China has China has witnessed explosive growth in its sharing economy, whose market trade volume topped 3.45 trillion yuan ($501 billion) in 2016.
@@ -125,9 +125,7 @@ Guests : Users can register as a guest on the platform to rent homes, cars, bike
 OTAs charge high commission fees (15~25%). OkeyDokey will only be charging 2.9% booking service fee. This is made possible through smart contracts automating transactions that bypass commission-based platforms, financial institutions, and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
 
 ### Commission Distribution in OkeyDokey Ecosystem
-
-[image]
-
+![]()
 50% of the commission will cover for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 30% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages. 20% of the commission will be utilized for long-term incentive packages to employees of the company.
 
 ## IoT Integration in Sharing Economy
@@ -148,7 +146,7 @@ Any offline/off-chain exchange of physical goods and services needs a system to 
 # Technical Overview
 ## System Architecture 
 
-![alt text](https://www.dropbox.com/s/tpqigcdx3hcvl3u/Technical%20Overview.png?dl=0)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tech_overview.png)
 
 OkeyDokey maintains the standard  web frontend/smart contract backend structure of a decentralized application.  For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. The OkeyDokey team decided that, at its current state, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the first time user experience. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore we opted to connect to a public ethereum node to communicate with the Ethereum mainnet. The team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client in our DApp, OkeyDokey will offer the option to run a local node.
 There are certain trade-offs involved in relying on public nodes. Public nodes often do not provide (for good reason, since it would not make sense to hand over our users’ private keys to centralized public nodes) security-sensitive functionalities. One such limitation is the ability to sign transactions. The Okeydokey team will release a Javascript library, OKDKjs, along with the reference OkeyDokey DApp. The Javascript library serves two purposes: first, features limited by the aforementioned limitations in public nodes will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. The second purpose of the library is to provide an API endpoint for third party developers to engage in development in the OkeyDokey ecosystem. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.  
