@@ -3,34 +3,34 @@
 * [Disclaimer](#disclaimer)
 * [Summary](#summary)
 * [Motive](#motive)
-  * [Is IoT and Blockchain a game changer?](#is-iot-and-blockchain-a-game-changer?)
-  * [Market](#market)
-  * [Current Sharing Economy Industry Problems](#current-sharing-economy-industry-problems)
+  * [Is IoT and Blockchain a Game Changer](#is-iot-and-blockchain-a-game-changer)
+  * [Sharing Economy Market Analysis](#sharing-economy-market-analysis)
+  * [Current Sharing Economy Indusgry Problems](#current-sharing-economy-industry-problems)
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
   * [Actors](#actors)
   * [Low Fee Structure](#low-fee-structure)
-  * [Security and Trust](#security-and-trust)
-    * [Smart Contract Controlled Smart Lock](#smart-contract-controlled-smart-lock)
-    * [Smart Lock Implementations](#smart-lock-implementations)
-  * [Incentivized Review/Rating System](#incentivized-review/rating-system)
-  * [Arbitration : Dispute Resolution](#arbitration-:-dispute-resolution)
+  * [IoT Integration in Sharing Economy](#iot-integration-in-sharing-economy)
+    * [IoT Smart Lock Based Access Control](#iot-smart-lock-based-access-control)
+    * [Smart Lock Applications](#smart-lock-applications)
+  * [Incentivized Review and Rating](#incentivized-review-and-rating)
+  * [Arbitration for Dispute Resolution](#arbitration-for-dispute-resolution)
 * [Technical Overview](#technical-overview)
   * [System Architecture](#system-architecture)
-  * [Smart Contracts as Database](#smart-contracts-as-database)
+  * [Smart Contracts as Databases](#smart-contracts-as-databases)
   * [Internet of Things Interaction](#internet-of-things-interaction)
     * [Device Integration Framework](#device-integration-framework)
 * [Smart Contracts](#smart-contracts)
-  * [System Module](#system-module)
+  * [System Modules](#system-modules)
   * [Platform Interactions](#platform-interactions)
-  * [IoT Smart Locks](#iot-smart-locks)
+  * [IoT based Smart Access](#iot-based-smart-access)
   * [Marketplace](#marketplace)
-  * [Incentivized Review/Rating](#incentivized-review/rating)
+  * [Incentivized Review and Curation](#incentivized-review-and-curation)
   * [Arbitration](#arbitration)
   * [KEY Tokens](#key-tokens)
     * [Flow of Funds](#flow-of-funds)
     * [Token Value Stabilization](#token-value-stabilization)
 * [Roadmap and Milestones](#roadmap-and-milestones)
-* [OkeyDokey Team](#okeydokey-team)
+* [Team and Advisors](#okeydokey-team)
 * [ICO and Token Distribution](#ico-and-token-distribution)
 
 # Disclaimer
@@ -67,7 +67,7 @@ KEY Tokens also serve as work tokens. OkeyDokey’s incentivized review system i
 This token system works to better align the incentives of the individual users with the overall value of the network. OkeyDokey’s vision is to create a sustainable ecosystem to provide social and economic benefits to all users engaged in activities of sharing economy.
 
 # Motive
-## Is IoT and Blockchain a Game-Changer?
+## Is IoT and Blockchain a Game Changer
 The blockchain is an immutable distribute ledger of economic transactions that can be programmed to record not just financial transactions but virtually everything of value. Blockchain technology is decentralized by design. It’s a global network of computers managing a single source of truth ledger/database by storing blocks of information that can be viewed transparently by all computers within the network, and any individual or group that is willing to tamper with the ledger will be disincentivized due to shear economic loss when performing such tasks.
 Characteristics of blockchain can be simply described as the following.
 - Can’t be controlled by any single entity
@@ -94,7 +94,7 @@ Today, sharing economy platforms use smartphone and web applications to communic
 
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
-## Current Problems in Sharing Economy Platforms
+## Current Sharing Economy Industry Problems
 ### Booking Fee Structure
 Online reservation industries currently sits in between the host and guests of hospitality services, automobiles, etc. They provide an extremely well-designed interface, which allows millions of guests to find & book hotels and homeowners homes. In return, they charge a guest and hosts service fee (15 to 25%) and charge a transaction fee (up to 3%) for every booking.
 
@@ -124,6 +124,9 @@ Guests : Users can register as a guest on the platform to rent homes, cars, bike
 OTAs charge high commission fees (15~25%). OkeyDokey will only be charging 2.9% booking service fee. This is made possible through smart contracts automating transactions that bypass commission-based platforms, financial institutions, and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
 
 ### Commission Distribution in OkeyDokey Ecosystem
+
+[image]
+
 50% of KEY Tokens received as commission is used by the company for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 30% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages. 20% of the commission will be utilized for long-term incentive packages to employees of the company.
 
 ## IoT Integration in Sharing Economy
@@ -138,11 +141,14 @@ Smart locks can be implemented to major sharing economy assets. From accommodati
 ## Incentivized Review and Rating
 OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. A single vote provides little curation value, but billions of votes is very effective curation. Because every user looking to reserve a room can benefit from well curated reviews, everyone should pay. In OkeyDokey platform any individual should be paid for everything they do that brings value back to the ecosystem, in this case, curated reviews. Through Furthermore, along with economic incentives provided by the community, proper mechanism is implemented to find out for certain which user contributions bring value to the network and which ones don’t.
 
-## Arbitration : Dispute Resolution
+## Arbitration for Dispute Resolution
 Any offline/off-chain exchange of physical goods and services needs a system to mitigate misbehavior. OkeyDokey’s arbitration protocol will acts as the hub for dispute resolution. Participants of arbitration will stake KEY Tokens to the arbitration protocol contract in order to participate in the arbitration network. Arbitration smart contracts will give parties who might have a conflict over the terms of off-chain contract fulfillment an opportunity to have impartial jurors from across the global Ethereum Network weigh evidence, vote, and select a resolution to be carried out by the contract.
 
-# OkeyDokey Technical Overview
+# Technical Overview
 ## System Architecture 
+
+[image]
+
 OkeyDokey maintains the standard  web frontend/smart contract backend structure of a decentralized application.  For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. The OkeyDokey team decided that, at its current state, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the first time user experience. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore we opted to connect to a public ethereum node to communicate with the Ethereum mainnet. The team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client in our DApp, OkeyDokey will offer the option to run a local node.
 There are certain trade-offs involved in relying on public nodes. Public nodes often do not provide (for good reason, since it would not make sense to hand over our users’ private keys to centralized public nodes) security-sensitive functionalities. One such limitation is the ability to sign transactions. The Okeydokey team will release a Javascript library, OKDKjs, along with the reference OkeyDokey DApp. The Javascript library serves two purposes: first, features limited by the aforementioned limitations in public nodes will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. The second purpose of the library is to provide an API endpoint for third party developers to engage in development in the OkeyDokey ecosystem. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.  
 To utilize the Javascript system stack, the OkeyDokey team chose to implement our mobile client using Facebook’s React Native framework.
@@ -151,7 +157,7 @@ To utilize the Javascript system stack, the OkeyDokey team chose to implement ou
 Contract-oriented software architecture introduces an added complexity compared to traditional object-oriented approaches, because contracts are not completely analogous to conventional classes -- initialization and storage of contracts are much more expensive. Confronted with this predicament, the OkeyDokey smart contract employs the repository design pattern. Dedicated smart contracts store all data of each category, from Houses to Devices. 
 Another option for data storage is the distributed file system. The OkeyDokey Ecosytem utilizes Ethereum's Swarm as a means for storing and handling of data that is too large for EVMs. Currently, Swarm is still in its beta stages, and does not allow file encryption or deletion of data. Recognizing this present limitation, the OkeyDokey network only stores images in the Swarm network. Hashes of images (or their bzz addresses) are stored as byte strings in the smart contracts, to be fetched by the client using the provided Web3 library.
 
-## Internet of Things Interaction: Smart Door Locks
+## Internet of Things Interaction
 The OkeyDokey Ecosystem was designed to allow integration with an expandable catalogue of smart devices. OkeyDokey’s current working prototype of such IoT device is smart doorlock. A user’s interaction with a smart device is a two-step process: the device is initially registered under the user’s public address, and the user can invoke several actions assigned to each particular device. A practical use case of a host’s smart doorlock registration process would typically be as follows:
 Upon receiving a new smart door lock device , the user will connect the door lock to the local wireless network.
 After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device.
@@ -159,7 +165,7 @@ After the registration process, the owner can grant any user access rights to ma
 Any authorized user can trigger a “open door lock” command. Once the user presses “open” in the DApp, a message will be sent over the Ethereum network directly from the user’s DApp client to the designated door lock. This message will follow the Whisper protocol, a messaging protocol part of the devp2p Ethereum standard.
 Once the door lock receives the Whisper message, it will verify the sender’s address with the deployed smart contract. Note the feeless nature of the process.
 
-### IoT Smart Lock Device Integration Framework
+### Device Integration Framework
 OkeyDokey is not a manufacturing company rather we are a software platform that will allow the integration of various range of IoT hardware that will enhance the user experience when engaging in sharing activities in OkeyDokey applications. Thus, we have partnered and are currently expanding our partnership with major lock manufacturers around the globe. To our partners OkeyDokey will provide open source documentation for IoT device integration framework. This documentation will introduces flexible, dynamic, and software-developer friendly framework for developing and integrating smart locks and even multi-agent systems with OkeyDokey DApp domain.
 
 # Smart Contracts
@@ -174,7 +180,9 @@ Modules can be described as a systematic series of smart contracts to provide fu
 
 ## Platform Interactions
 
-## IoT Smart Access
+[image]
+
+## IoT based Smart Access
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Ecosystem is designed to allow integration with an expandable catalogue of smart devices. Smart contract are embedded smart door locks act as parallel nodes of host’s assets (homes, vehicles, bike locks, storage, etc.) to verify its identity and automate unnecessary manual processes. Security or assurance is provided to the guest through authentication of host’s smart door lock device identity stored in immutable blockchain ledger system.
 
 [image]
@@ -194,7 +202,7 @@ Upon check-in, the guest accesses the host’s smart door lock by using the mobi
 When a guest leaves the rented property, the guest can tap the checkout button by using mobile application. If there is a security deposit involved in the booking, and if no conflicts arise, the contract dispatches the KEY Tokens held in the security deposit address to the appropriate guest wallet addresses. 
 In case of a conflict such as damaged goods or property, the host can request an arbitration to take place. During this process, KEY Tokens held in the security deposit will be kept in the security deposit wallet address. Both guest and hosts will go through the arbitration proceedings. Upon the closure of arbitration, the funds will be transferred to the winning party’s wallet address.
 
-## Incentivized Review/Rating
+## Incentivized Review and Curation
 OkeyDokey recognizes that the value of all user contributions of reviews and rating bring real values to users of the ecosystem. The cumulation of reviews create very effective curation value for its users. OkeyDokey accurately and transparently rewards an unbounded number of individuals who make subjective contributions to its community. Users who create content are rewarded for their review and ratings. Users who upvote content are also rewarded for helping to curate the best content available on the site. KEY Tokens are rewarded for sharing quality voices and curations.
 
 ### How it works
@@ -224,7 +232,7 @@ Any user who joined OkeyDokey also have the most to lose by attempting to game t
 ### Payout Distribution and Inflation 
 Primary goal of OkeyDokey’s reward system is to produce the best review system on the internet. Starting from 5% inflation yearly inflation rate, the inflation rate will decreased as value of OkeyDokey Ecosystem increases. This fixed fund will be distributed to users submitting and voting on reviews. The actual distribution will depend upon the voting patterns of users, but we suspect that the vast majority of the rewards will be distributed to the reviews that lead a user to book certain rooms, vehicles, venues, etc.
 
-## Arbitration : Dispute Resolution
+## Arbitration
 When there is a dispute between parties over damaged property and goods, the host has the option to fill out a claim form and send the issue for arbitration. The dispute will be sent to arbitration platform. The case can be selected by prospective jurors who are randomly chosen using a sequential proof of work seed mechanism. These jurors are shown evidence that is kept private via a hash encryption in order to protect the sensitive information of the users and provide a proof to the blockchain without revealing the data.
 
 Within the arbitration platform, prospective jurors must stake their tokens, which makes them eligible to vote on active disputes. Staking more token increases their chances of being selected as one the jurors. If they are selected more than once in the spectrum of prospective jurors, their vote will carry a corresponding weight when making a decision for the case
@@ -281,27 +289,31 @@ The stabilization fund will unlikely be able to protect OkeyDokey users (KEY Tok
 ### Q2 2019 + 
 * OkeyDokey further expands in key cities worldwide
 
-# Advisors and Team
+# Team and Advisors
 ## Standing Advisor
-### Yeonju Chung
+#### Yeonju Chung
 For seven years since 2003, he served as the CEO of Samsung Engineering. Though facing difficulties of Korean financial crisis, his management skills brought the company’s competitiveness to the global level. In 2010, he was appointed CEO of Samsung C&T Co., Ltd., and he was evaluated as having built a foundation for global growth by strengthening development projects and tapping into overseas markets. He also served as vice chairman of Samsung Group.
 
 ## Adivisors
-### Dr. Bong Lee
+#### Dr. Bong Lee
 Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
 
-### Robin Chase
+#### Robin Chase
 Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars.
 
-### Daniel Zhang
+#### Daniel Zhang
 Daniel graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture. Daniel is co-founder and director of P8 Spark Hub located in Changsha, China, a social enterprise incubating startups bringing social and environmental values. He is also  a nomad learner, measuring all over China, Singapore, USA, India and Berlin.
 
 ## Team
-### Chang-Yong Boo
+#### Chang-Yong Boo
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as business development manager for Zero Energy Design Group in South Korea. He then pursued his entrepreneurship with Dr. Bong Lee as a co-founder of Villim, a service that activates automated home sharing access through IoT smart locks. With this resource in hand, Chang-Yong and the development team is currently pursuing onto tackle on the idea of enhancing the peer-to-peer sharing economy through IoT and blockchain technology. 
 
-### Ryan Park
+#### Ryan Park
 Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Ryan was a lead software engineer for Villim as well as a software developer for Carnegie Mellon University Center for Machine Learning and Health. He was also a researcher at WiseLab at Carnegie Mellon University and worked on OpenChirp project, a LoRa LPWAN management framework. Ryan is the lead embedded systems developer OkeyDokey.
 
-### Seongmin Park
+#### Seongmin Park
 Seongmin has majored in Electrical and Computer Engineering at Carnegie Mellon University. He has worked as software engineer for Villim, developing front-end user application interface for Android and iOS. Seongmin is also a self-taught blockchain engineer. He has developed small mining rigs for mining Bitcoin and Ethereum, and currently is the lead blockchain developer for OkeyDokey.
+
+# ICO and Token Distribution
+
+[image]
