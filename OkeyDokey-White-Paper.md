@@ -297,16 +297,6 @@ The stabilization fund will unlikely be able to protect OkeyDokey users (KEY Tok
 #### Yeonju Chung
 For seven years since 2003, he served as the CEO of Samsung Engineering. Though facing difficulties of Korean financial crisis, his management skills brought the company’s competitiveness to the global level. In 2010, he was appointed CEO of Samsung C&T Co., Ltd., and he was evaluated as having built a foundation for global growth by strengthening development projects and tapping into overseas markets. He also served as vice chairman of Samsung Group.
 
-## Adivisors
-#### Dr. Bong Lee
-Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
-
-#### Robin Chase
-Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars.
-
-#### Daniel Zhang
-Daniel graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture. Daniel is co-founder and director of P8 Spark Hub located in Changsha, China, a social enterprise incubating startups bringing social and environmental values. He is also  a nomad learner, measuring all over China, Singapore, USA, India and Berlin.
-
 ## Team
 #### Chang-Yong Boo
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as business development manager for Zero Energy Design Group in South Korea. He then pursued his entrepreneurship with Dr. Bong Lee as a co-founder of Villim, a service that activates automated home sharing access through IoT smart locks. With this resource in hand, Chang-Yong and the development team is currently pursuing onto tackle on the idea of enhancing the peer-to-peer sharing economy through IoT and blockchain technology. 
@@ -316,6 +306,19 @@ Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon Unive
 
 #### Seongmin Park
 Seongmin has majored in Electrical and Computer Engineering at Carnegie Mellon University. He has worked as software engineer for Villim, developing front-end user application interface for Android and iOS. Seongmin is also a self-taught blockchain engineer. He has developed small mining rigs for mining Bitcoin and Ethereum, and currently is the lead blockchain developer for OkeyDokey.
+
+#### David Song
+Seongmin has majored in Computer Science at Carnegie Mellon University. Along with Seongmin, his roommate at Carnegie Mellon University, David first got into crypto-space by mining for Bitcoins and Ethereum. David is in charge of security, enhancing encryption and data hashing for IoT devices that will be integrated into OkeyDokey platform/network.
+
+## Adivisors
+#### Robin Chase
+Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars.
+
+#### Daniel Zhang
+Daniel graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture. Daniel is co-founder and director of P8 Spark Hub located in Changsha, China, a social enterprise incubating startups bringing social and environmental values. He is also  a nomad learner, measuring all over China, Singapore, USA, India and Berlin.
+
+#### Dr. Bong Lee
+Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
 
 # ICO and Token Distribution
 
