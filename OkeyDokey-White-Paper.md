@@ -1,5 +1,7 @@
-# Contents
+# OkeyDokey
+Sharing economy platform powered by IoT blockchain, featuring smart contract enmbedded smart locks to enable fully automated rental experience
 
+# Contents
 * [Disclaimer](#disclaimer)
 * [Summary](#summary)
 * [Motive](#motive)
