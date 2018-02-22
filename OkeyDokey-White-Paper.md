@@ -5,7 +5,7 @@
 * [Motive](#motive)
   * [Is IoT and Blockchain a Game Changer](#is-iot-and-blockchain-a-game-changer)
   * [Sharing Economy Market Analysis](#sharing-economy-market-analysis)
-  * [Current Sharing Economy Indusgry Problems](#current-sharing-economy-industry-problems)
+  * [Current Sharing Economy Industry Problems](#current-sharing-economy-industry-problems)
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
   * [Actors](#actors)
   * [Low Fee Structure](#low-fee-structure)
@@ -118,6 +118,7 @@ OkeyDokey platform is run by multiple smart contracts that operate autonomously 
 
 ## Actors
 Hosts (IoT Smart Access Device) : Users can register as hosts to list homes, cars, bikes, etc. on the platform. The host must be reviewed and approved, before he or she can list and sell on the platform. 
+
 Guests : Users can register as a guest on the platform to rent homes, cars, bikes, etc. The guest must always use supported cryptocurrency or KEY Tokens to make booking transactions.
 
 ## Low Fee Structure
@@ -147,7 +148,7 @@ Any offline/off-chain exchange of physical goods and services needs a system to 
 # Technical Overview
 ## System Architecture 
 
-[image]
+![](https://www.dropbox.com/s/tpqigcdx3hcvl3u/Technical%20Overview.png?dl=0)
 
 OkeyDokey maintains the standard  web frontend/smart contract backend structure of a decentralized application.  For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. The OkeyDokey team decided that, at its current state, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the first time user experience. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore we opted to connect to a public ethereum node to communicate with the Ethereum mainnet. The team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client in our DApp, OkeyDokey will offer the option to run a local node.
 There are certain trade-offs involved in relying on public nodes. Public nodes often do not provide (for good reason, since it would not make sense to hand over our users’ private keys to centralized public nodes) security-sensitive functionalities. One such limitation is the ability to sign transactions. The Okeydokey team will release a Javascript library, OKDKjs, along with the reference OkeyDokey DApp. The Javascript library serves two purposes: first, features limited by the aforementioned limitations in public nodes will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. The second purpose of the library is to provide an API endpoint for third party developers to engage in development in the OkeyDokey ecosystem. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.  
