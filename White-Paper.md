@@ -49,7 +49,7 @@ Neither OkeyDokey nor its advisors has independently verified any of the informa
 
 OkeyDokey may provide hyperlinks to websites of entities mentioned in this paper, however the inclusion of a link does not imply that OkeyDokey endorses, recommends or approves any material on the linked page or accessible from it. Such linked websites are accessed entirely at your own risk. OkeyDokey does not accept responsibility whatsoever for any such material, nor for consequences of its use. 
 
-This paper is not directed to, or intended for distribution to or use by, any person or entity who is a citizen or resident of or located in any state, country or other jurisdiction where such distribution, publication, availability or use would be contrary to law or regulation. This paper is only available on www.okeydokey.network and may not be redistributed, reproduced or passed on to any other person or published, in part or in whole, for any purpose, without the prior, written consent of OkeyDokey. The manner of distributing this paper may be restricted by law or regulation in certain countries. Persons into whose possession this paper may come are required to inform themselves about and to observe such restrictions. By accessing this paper, a recipient hereof agrees to be bound by the foregoing limitations.
+This paper is not directed to, or intended for distribution to or use by, any person or entity who is a citizen or resident of or located in any state, country or other jurisdiction where such distribution, publication, availability or use would be contrary to law or regulation. This paper is only available on [okeydokey.network](okeydokey.network) and may not be redistributed, reproduced or passed on to any other person or published, in part or in whole, for any purpose, without the prior, written consent of OkeyDokey. The manner of distributing this paper may be restricted by law or regulation in certain countries. Persons into whose possession this paper may come are required to inform themselves about and to observe such restrictions. By accessing this paper, a recipient hereof agrees to be bound by the foregoing limitations.
 
 # Summary
 
@@ -67,3 +67,47 @@ Let’s assume there is an incentivized review system that also empowers the use
 KEY Token mainly serves as a usage token that gives access to users to participate in sharing of physical assets within OkeyDokey Ecosystem. KEY Token is what operates the smart contracts that confirm identities, gives access, and even settle security deposits when disputes arise. 
 KEY Tokens also serve as work tokens. OkeyDokey’s incentivized review system is not like any other review system. OkeyDokey’s incentivized review and curation mechanism is described by the community providing incentive for users that are bringing booking assurance value for the users of the ecosystem. 
 This token system works to better align the incentives of the individual users with the overall value of the network. OkeyDokey’s vision is to create a sustainable ecosystem to provide social and economic benefits to all users engaged in activities of sharing economy.
+
+# Motive
+
+## Is IoT and Blockchain a Game-Changer?
+The blockchain is an immutable distribute ledger of economic transactions that can be programmed to record not just financial transactions but virtually everything of value. Blockchain technology is decentralized by design. It’s a global network of computers managing a single source of truth ledger/database by storing blocks of information that can be viewed transparently by all computers within the network, and any individual or group that is willing to tamper with the ledger will be disincentivized due to shear economic loss when performing such tasks.
+Characteristics of blockchain can be simply described as the following.
+- Can’t be controlled by any single entity
+- Can’t be manipulated and hacked with malicious attacks
+- Single source of truth : distributed database/ledger is transparent & immutable
+
+Due to these factors, no one needs to have faith or trust in another party, hence creating a trustless environment.
+
+Blockchains can be thought of as a decentralized autonomous system that cannot be manipulated and is there to empower the users of the system. Due to its decentralized and autonomous nature it eliminates the need for middlemen for peer-to-peer transactions to be performed. This allows the users to be in the driver seat and take control of their own information and transactions.
+
+This notion is captured by  idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions without the intermediaries. By addressing security, identity, automation, and privacy coordination peer-to-peer sharing economy transaction operations can be further improved through IoT Device interaction.
+
+Deploying sharing economy applications on top of blockchain network will provide decentralization could eliminate the distrust in the system, intermediaries taking large fees with unjustified benefits, loss of control over privacy, data & future direction/updates. Secondly by integrating IoT devices that connect physical assets (homes, cars, office space, drones, 3D printers, etc.) to the blockchain network to share, it further improves the sharing operation by addressing and providing solutions to automation, identity, security, and privacy issues.
+
+## Sharing Economy Market Analysis
+
+### Market
+Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. According to PwC. By 2025, sharing economy market will grow to $335 billion US Dollars.
+
+### Projected Compound Annual Growth Rate CAGR
+In the sharing economy, peer-to-peer (P2P) accommodation and car sharing services have been among the fastest-growing sectors. These two sharing economy sectors have been growing much faster than any traditional rental sectors with CAGR of 29%. Moreover, China has China has witnessed explosive growth in its sharing economy, whose market trade volume topped 3.45 trillion yuan ($501 billion) in 2016.
+
+### IoT Devices will change and shape the Landscape of Sharing Economy
+Today, sharing economy platforms use smartphone and web applications to communicate between the service provider, the platform, and the customer. Even recently developments through internet of things devices, smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it. This kind of automation will make the sharing economy even more universal, efficient and user-friendly.
+
+For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
+
+## Current Problems in Sharing Economy Platforms
+
+### Booking Fee Structure
+Online reservation industries currently sits in between the host and guests of hospitality services, automobiles, etc. They provide an extremely well-designed interface, which allows millions of guests to find & book hotels and homeowners homes. In return, they charge a guest and hosts service fee (15 to 25%) and charge a transaction fee (up to 3%) for every booking.
+
+### Value of Review is Underappreciated
+Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. Nevertheless, current OTAs and Review/Rating Applications monetize this value by providing advertising subscription model to the suppliers of services. This method only provide economic benefits to the company that runs these applications and no incentives for the actual users, content providers (reviews/rating) of the application. Basically users create valuable contents and the investors of the company taking all of economic value generated from these contents.
+
+### Lack of User Control
+Airbnb & similar companies like HomeAway (recently bought by Expedia for over $3bn), Uber and Lyft control over 90% of all bookings in their respective sharing economy industries. This oligopoly allows these companies to increase fees & buy out any competition who threatens them. Users are reluctantly dependent on these marketplaces and are at the mercy of continually changing terms and structure.
+
+### Lack of Trust and Security Between Parties
+In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
