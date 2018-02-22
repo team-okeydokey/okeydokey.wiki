@@ -128,7 +128,7 @@ OTAs charge high commission fees (15~25%). OkeyDokey will only be charging 2.9% 
 
 [image]
 
-50% of KEY Tokens received as commission is used by the company for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 30% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages. 20% of the commission will be utilized for long-term incentive packages to employees of the company.
+50% of the commission will cover for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 30% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages. 20% of the commission will be utilized for long-term incentive packages to employees of the company.
 
 ## IoT Integration in Sharing Economy
 ### IoT Smart Lock Based Access Control
