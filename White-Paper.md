@@ -1,6 +1,6 @@
 # Contents
 
-* Disclaimer
+* [Disclaimer](disclaimer)
 * Summary
 * Motive
   * Is IoT and Blockchain a game changer?
