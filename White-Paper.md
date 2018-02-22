@@ -1,43 +1,42 @@
 # Contents
 
-* [Disclaimer](disclaimer)
-* Summary
-* Motive
-  * Is IoT and Blockchain a game changer?
-  * Market
-  * Current Sharing Economy Industry Problems
-* OkeyDokey Platform Value Proposition
-  * Actors
-  * Low Fee Structure
-  * Security and Trust
-    * Smart Contract Integrated Smart Lock
-    * Smart Lock Implementations
-  * Incentivized Review/Rating System
-  * Arbitration : Dispute Resolution
-* Technical Overview
-  * System Architecture
-  * Smart Contracts as Database
-  * Internet of Things Interaction
-    * Device Integration Framework
-* Smart Contracts 
-  * System Module
-  * Platform Interactions
-  * IoT Smart Locks
-  * Marketplace
-  * Incentivized Review/Rating
-  * Arbitration
-  * KEY Tokens
-    * Flow of Funds
-    * Token Value Stabilization
-* Road Map and Milestones
-* OkeyDokey Team
-* ICO and Token Distribution
-
+* [Disclaimer](#disclaimer)
+* [Summary](#summary)
+* [Motive](#motive)
+  * [Is IoT and Blockchain a game changer?](#is-iot-and-blockchain-a-game-changer?)
+  * [Market](#market)
+  * [Current Sharing Economy Industry Problems](#current-sharing-economy-industry-problems)
+* [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
+  * [Actors](#actors)
+  * [Low Fee Structure](#low-fee-structure)
+  * [Security and Trust](#security-and-trust)
+    * [Smart Contract Controlled Smart Lock](#smart-contract-controlled-smart-lock)
+    * [Smart Lock Implementations](#smart-lock-implementations)
+  * [Incentivized Review/Rating System](#incentivized-review/rating-system)
+  * [Arbitration : Dispute Resolution](#arbitration-:-dispute-resolution)
+* [Technical Overview](#technical-overview)
+  * [System Architecture](#system-architecture)
+  * [Smart Contracts as Database](#smart-contracts-as-database)
+  * [Internet of Things Interaction](#internet-of-things-interaction)
+    * [Device Integration Framework](#device-integration-framework)
+* [Smart Contracts](#smart-contracts)
+  * [System Module](#system-module)
+  * [Platform Interactions](#platform-interactions)
+  * [IoT Smart Locks](#iot-smart-locks)
+  * [Marketplace](#marketplace)
+  * [Incentivized Review/Rating](#incentivized-review/rating)
+  * [Arbitration](#arbitration)
+  * [KEY Tokens](#key-tokens)
+    * [Flow of Funds](#flow-of-funds)
+    * [Token Value Stabilization](#token-value-stabilization)
+* [Road Map and Milestones](#road-map-and-milestones)
+* [OkeyDokey Team](#okeydokey-team)
+* [ICO and Token Distribution](#ico-and-token-distribution)
 
 # Disclaimer
 
-This document is a technical whitepaper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Co., Ltd., (OkeyDokey). 
-
+This document is a technical whitepaper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Co., Ltd., (OkeyDokey).  
+ 
 This paper is for information purposes only and is not a statement of future intent. Unless expressly specified otherwise, the products and innovations set out in this paper are currently under development and are not currently in deployment. OkeyDokey makes no warranties or representations as to the successful development or implementation of such technologies and innovations, or achievement of any other activities noted in the paper, and disclaims any warranties implied by law or otherwise, to the extent permitted by law. 
 
 No person is entitled to rely on the contents of this paper or any inferences drawn from it, including in relation to any interactions with OkeyDokey or the technologies mentioned in this paper. OkeyDokey disclaims all liability for any loss or damage of whatsoever kind (whether foreseeable or not) which may arise from any person acting on any information and opinions relating to OkeyDokey, the OkeyDokey Platform or the OkeyDokey Ecosystem contained in this paper or any information which is made available in connection with any further enquiries, notwithstanding any negligence, default or lack of care.
@@ -51,3 +50,5 @@ Neither OkeyDokey nor its advisors has independently verified any of the informa
 OkeyDokey may provide hyperlinks to websites of entities mentioned in this paper, however the inclusion of a link does not imply that OkeyDokey endorses, recommends or approves any material on the linked page or accessible from it. Such linked websites are accessed entirely at your own risk. OkeyDokey does not accept responsibility whatsoever for any such material, nor for consequences of its use. 
 
 This paper is not directed to, or intended for distribution to or use by, any person or entity who is a citizen or resident of or located in any state, country or other jurisdiction where such distribution, publication, availability or use would be contrary to law or regulation. This paper is only available on www.okeydokey.com and may not be redistributed, reproduced or passed on to any other person or published, in part or in whole, for any purpose, without the prior, written consent of OkeyDokey. The manner of distributing this paper may be restricted by law or regulation in certain countries. Persons into whose possession this paper may come are required to inform themselves about and to observe such restrictions. By accessing this paper, a recipient hereof agrees to be bound by the foregoing limitations.
+
+
