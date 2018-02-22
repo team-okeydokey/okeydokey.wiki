@@ -29,7 +29,7 @@
   * [KEY Tokens](#key-tokens)
     * [Flow of Funds](#flow-of-funds)
     * [Token Value Stabilization](#token-value-stabilization)
-* [Road Map and Milestones](#road-map-and-milestones)
+* [Roadmap and Milestones](#roadmap-and-milestones)
 * [OkeyDokey Team](#okeydokey-team)
 * [ICO and Token Distribution](#ico-and-token-distribution)
 
@@ -215,6 +215,7 @@ Every vesting user can upvote on reviews. Every upvote is proportional to the st
 * The only way the curator, in this case potential guest, is incentivized with KEY Token is by upvoting the review before booking. If he or she doesn’t book, no KEY Tokens will be distributed.
 
 * For the reviewer, this review system  incentivizes the reviewer (who have previously booked the host’s room, vehicle, venue, etc.) to post most up-to-date, quality information in order for his or her review to be upvoted.
+
 The real-world phenomena of short head and long tail exist. There will always be top review content creators that receive higher frequency of upvotes. Nonetheless, 80% of the population belongs to the long tail. Just because the top 20% is hard to reach, it does not mean it is not achievable to human psychology. OkeyDokey encourages people to write good contents not only by providing tools to produce content have become easier according to Moore’s Law, but also by bringing direct economic benefits.
 
 ### Review Content Voting Abuse 
@@ -222,3 +223,85 @@ Any user who joined OkeyDokey also have the most to lose by attempting to game t
 
 ### Payout Distribution and Inflation 
 Primary goal of OkeyDokey’s reward system is to produce the best review system on the internet. Starting from 5% inflation yearly inflation rate, the inflation rate will decreased as value of OkeyDokey Ecosystem increases. This fixed fund will be distributed to users submitting and voting on reviews. The actual distribution will depend upon the voting patterns of users, but we suspect that the vast majority of the rewards will be distributed to the reviews that lead a user to book certain rooms, vehicles, venues, etc.
+
+## Arbitration : Dispute Resolution
+When there is a dispute between parties over damaged property and goods, the host has the option to fill out a claim form and send the issue for arbitration. The dispute will be sent to arbitration platform. The case can be selected by prospective jurors who are randomly chosen using a sequential proof of work seed mechanism. These jurors are shown evidence that is kept private via a hash encryption in order to protect the sensitive information of the users and provide a proof to the blockchain without revealing the data.
+
+Within the arbitration platform, prospective jurors must stake their tokens, which makes them eligible to vote on active disputes. Staking more token increases their chances of being selected as one the jurors. If they are selected more than once in the spectrum of prospective jurors, their vote will carry a corresponding weight when making a decision for the case
+
+Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on parameters set in the arbitration smart contract as to how to settle the conflict of settling the security deposit.
+
+The voting system works by having the jurors analyze the evidence of the case and commit their votes by submitting vote and value hash and when all votes are in, jurors reveal their votes and values. The smart contract verifies nothing has been tampered with. Any jurors doesn’t reveal their votes are penalized. Furthermore, committed votes are immutable and are not revealed to other jurors to prevent voting influence.
+
+Jurors are compensated by fee schedules which will be relative to the various disputes as coded into the smart contract. Only hosts who have requested the security deposit from the guest will be able to process the dispute through arbitration platform once the host makes a deposit. These parameters will be embedded in the smart contracts so that both parties will be responsible covering the arbitration fee.
+
+## KEY Tokens
+Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of cryptocurrencies or KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
+
+### Flow of Funds 
+The flow of funds within the platform is realized by the use of cryptocurrency called KEY Tokens. KEY Token is the sole cryptocurrency used on the platform to transfer value between hosts and guests. KEY Tokens can be exchanged for fiat currencies or vice versa (subject to exchange rates), and the well established cryptocurrencies such as Bitcoin and Ethereum, and withdrawn from the platform.
+
+Guests and hosts meet in the OkeyDokey ecosystem, more specifically the marketplace. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. OkeyDokey ecosystem receives 2.9% of the amount of a smart contract as a commission. The host receives transactions for rent in KEY Tokens from a temporary wallet. 
+The economic model of OkeyDokey is based on the constant circulation of KEY Tokens in the system, as well as the stable demand for cryptocurrency from users side. The received commission, first of all, should cover the company's operating expenses, ensure development and stimulate active expansion in the market. For buyers and holders of KEY Tokens, the economic benefit is formed by the growth in value of the token. 
+
+### Token Value Stabilization 
+The limited availability of tokens will help to support the rate of the crypto-currency. What determines the growth in value of OkeyDokey is constant inflow of funds to the marketplace where users use KEY Tokens to pay the rent. These users will be the driving force of the OkeyDokey Ecosystem.
+
+When there is an upside, there is always a downside. This is caused by volatility of the market (exchange). Because there is direct correlation of the value of the KEY Token to the trading aspect of the speculative market (exchange), during the early growth stages when the trading volume is low, KEY Token values will likely follow the its speculative values. Due to this OkeyDokey will provide the turnover of KEY Tokens in the ecosystem to partially stabilize the OkeyDokey ecosystem. OkeyDokey will track the number of offers for the "sale" of KEY Tokens. Stabilization fund formed from 30% of the received commission will be directed primarily to stabilize the supply and demand of KEY Tokens. This measure will exist for a short time, until actual practical utility aspect of the volume gets stronger.
+ 
+The stabilization fund will unlikely be able to protect OkeyDokey users (KEY Token) holders  during large price fluctuations, but in case of a large deficit it will be able to offer the market KEY Token at a fair price. This measure will be applied in case of sudden growth or currency rates. Upon in-platform trading volume of KEY Token displaying over 50% percentage of total trading volume, stabilization measure will be completely canceled and KEY Token will be able to take off its training wheels.
+
+# Roadmap and Milestones
+### Q1-Q2 2018 
+* White paper release and ICO
+* Token Distribution and OkeyDokey Wallet
+* Alpha prototype launch on Ethereum Testnet 
+* Upcoming partnership announcement with major door lock manufacturing companies
+* Upcoming partnership announcement with major building development and construction firms 
+
+### Q3 2018 
+* OkeyDokey incentivized review module update
+* OkeyDokey KYC and Arbitration module update
+* Partnership announcement with automotive manufacturing companies.
+* Beta prototype on Ethereum Testnet
+* OkeyDokey KEY Token valuation report release
+
+### Q4 2018 
+* OkeyDokey Conference in Seoul and Singapore
+* IoT device implementation in Seoul and Singapore
+* OkeyDokey live on Ethereum Mainnet
+* 2018 annual report release
+
+### Q1 2019 
+* OkeyDokey Conference in London, Berlin, and San Francisco
+* IoT device implementation in key cities worldwide.
+* iOS and Android App launch
+* OkeyDokey Wallet update: integration with a third party currency conversion protocols to allow payment and payout in ETH and all ERC20 Tokens, as well as BTC and fiat. 
+
+### Q2 2019 + 
+* OkeyDokey further expands in key cities worldwide
+
+# Advisors and Team
+## Standing Advisor
+### Yeonju Chung
+For seven years since 2003, he served as the CEO of Samsung Engineering. Though facing difficulties of Korean financial crisis, his management skills brought the company’s competitiveness to the global level. In 2010, he was appointed CEO of Samsung C&T Co., Ltd., and he was evaluated as having built a foundation for global growth by strengthening development projects and tapping into overseas markets. He also served as vice chairman of Samsung Group.
+
+## Adivisors
+### Dr. Bong Lee
+Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
+
+### Robin Chase
+Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars.
+
+### Daniel Zhang
+Daniel graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture. Daniel is co-founder and director of P8 Spark Hub located in Changsha, China, a social enterprise incubating startups bringing social and environmental values. He is also  a nomad learner, measuring all over China, Singapore, USA, India and Berlin.
+
+## Team
+### Chang-Yong Boo
+Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as business development manager for Zero Energy Design Group in South Korea. He then pursued his entrepreneurship with Dr. Bong Lee as a co-founder of Villim, a service that activates automated home sharing access through IoT smart locks. With this resource in hand, Chang-Yong and the development team is currently pursuing onto tackle on the idea of enhancing the peer-to-peer sharing economy through IoT and blockchain technology. 
+
+### Ryan Park
+Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Ryan was a lead software engineer for Villim as well as a software developer for Carnegie Mellon University Center for Machine Learning and Health. He was also a researcher at WiseLab at Carnegie Mellon University and worked on OpenChirp project, a LoRa LPWAN management framework. Ryan is the lead embedded systems developer OkeyDokey.
+
+### Seongmin Park
+Seongmin has majored in Electrical and Computer Engineering at Carnegie Mellon University. He has worked as software engineer for Villim, developing front-end user application interface for Android and iOS. Seongmin is also a self-taught blockchain engineer. He has developed small mining rigs for mining Bitcoin and Ethereum, and currently is the lead blockchain developer for OkeyDokey.
