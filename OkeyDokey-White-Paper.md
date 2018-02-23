@@ -80,7 +80,7 @@ Due to these factors, no one needs to have faith or trust in another party, henc
 
 Blockchains can be thought of as a decentralized autonomous system that cannot be manipulated and is there to empower the users of the system. Due to its decentralized and autonomous nature it eliminates the need for middlemen for peer-to-peer transactions to be performed. This allows the users to be in the driver seat and take control of their own information and transactions.
 
-This notion is captured by  idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions without the intermediaries. By addressing security, identity, automation, and privacy coordination peer-to-peer sharing economy transaction operations can be further improved through IoT Device interaction.
+This notion is captured by the idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions without the intermediaries. By addressing security, identity, automation, and privacy coordination peer-to-peer sharing economy transaction operations can be further improved through IoT Device interaction.
 
 Deploying sharing economy applications on top of blockchain network will provide decentralization could eliminate the distrust in the system, intermediaries taking large fees with unjustified benefits, loss of control over privacy, data & future direction/updates. Secondly by integrating IoT devices that connect physical assets (homes, cars, office space, drones, 3D printers, etc.) to the blockchain network to share, it further improves the sharing operation by addressing and providing solutions to automation, identity, security, and privacy issues.
 
