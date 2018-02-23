@@ -188,7 +188,7 @@ Modules can be described as a systematic series of smart contracts to provide fu
 ## IoT based Smart Access
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Ecosystem is designed to allow integration with an expandable catalogue of smart devices. Smart contract embedded smart door locks act as parallel nodes of host’s assets (homes, vehicles, bike locks, storage, etc.) to verify its identity and automate unnecessary manual processes. Security or assurance is provided to the guest through authentication of host’s smart door lock device identity stored in immutable blockchain ledger system.
 
-[image]
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smart_contract.png)
 
 Any smart devices integrated with OkeyDokey Ecosystem will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart door locks become the autonomous door keeper/manager. The smart contract will be able to control who will be able to access the door for the duration of booked stay. Moreover, other user friendly function such as allowing tenant or guest to change the door lock passcode is also available.
 
