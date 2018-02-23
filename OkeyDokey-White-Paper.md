@@ -127,7 +127,8 @@ Guests : Users can register as a guest on the platform to rent homes, cars, bike
 OTAs charge high commission fees (15~25%). OkeyDokey will only be charging 2.9% booking service fee. This is made possible through smart contracts automating transactions that bypass commission-based platforms, financial institutions, and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
 
 ### Commission Distribution in OkeyDokey Ecosystem
-![]()
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/commission_distribution.png)
+
 50% of the commission will cover for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 30% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages. 20% of the commission will be utilized for long-term incentive packages to employees of the company.
 
 ## IoT Integration in Sharing Economy
