@@ -297,7 +297,8 @@ The stabilization fund will unlikely be able to protect OkeyDokey users (KEY Tok
 # Team and Advisors
 ## Standing Advisor
 #### Yeonju Chung
-For seven years since 2003, he served as the CEO of Samsung Engineering. Though facing difficulties of Korean financial crisis, his management skills brought the company’s competitiveness to the global level. In 2010, he was appointed CEO of Samsung C&T Co., Ltd., and he was evaluated as having built a foundation for global growth by strengthening development projects and tapping into overseas markets. He also served as vice chairman of Samsung Group.
+Former vice chairman of Samsung Group
+Former CEO of Samsung Engineering and CECO of Samsung C&T Co., Ltd.
 
 ## Team
 #### Chang-Yong Boo
