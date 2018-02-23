@@ -32,7 +32,7 @@ Sharing economy platform powered by IoT blockchain, featuring smart contract enm
     * [Flow of Funds](#flow-of-funds)
     * [Token Value Stabilization](#token-value-stabilization)
 * [Roadmap and Milestones](#roadmap-and-milestones)
-* [Team and Advisors](#okeydokey-team)
+* [Team and Advisors](#team-and-advisors)
 * [ICO and Token Distribution](#ico-and-token-distribution)
 
 # Disclaimer
