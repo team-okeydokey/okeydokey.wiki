@@ -1,11 +1,13 @@
 # OkeyDokey
-Sharing economy platform powered by IoT blockchain, featuring smart contract enmbedded smart locks to enable fully automated rental experience
+OkeyDokey is a sharing economy platform powered by IoT blockchain, featuring smart contract embedded smart device to enable fully automated rental experience. 
+
+OkeyDokey in principle is a system for granting access via blockchain integrated smart devices without any intermediaries. For example, when a guest pays such smart lock, it can grant time based access to homes, cars, bikes, drones, etc. When an energy consumer pays a smart meter, it grants consumption based access to prosumer’s clean energy.
 
 # Contents
 * [Disclaimer](#disclaimer)
 * [Summary](#summary)
 * [Motive](#motive)
-  * [Is IoT and Blockchain a Game Changer](#is-iot-and-blockchain-a-game-changer)
+  * [Is IoT Smart Lock and Blockchain a Game Changer](#is-iot-smart-lock-and-blockchain-a-game-changer)
   * [Sharing Economy Market Analysis](#sharing-economy-market-analysis)
   * [Current Sharing Economy Industry Problems](#current-sharing-economy-industry-problems)
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
@@ -55,22 +57,27 @@ This paper is not directed to, or intended for distribution to or use by, any pe
 # Summary
 Blockchain is an immutable digital ledger of economic transactions. It’s a global network of computers autonomously manage so each and every transaction ledger/database are identical. If anyone attempts to corrupt a transaction, the nodes will not arrive at a consensus and hence will refuse to incorporate the transaction in the blockchain. Due to this mechanism, there is no need for a centralized intermediary; the ecosystem framework itself is the single shared source of truth and transparently available to every user within the network. This technology eliminate the need for middleman and data silos, where users are in control of their own information and transactions. 
 
-### Enabling Sharing Economy through IoT Interaction 
-Sharing economy is a very powerful idea where peers can come together to create and share wealth. The Internet has allowed us to share things with people around world. As the internet becomes more widely available, Internet of Things seems to be getting closer and closer as machines and things beginning to reduce the manual mode of operations remotely. Smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it. Through this type automation sharing economy can become more universal, efficient and user-friendly.
+### Sharing Economy Evolution through IoT Smart Lock and blockchain 
+Sharing economy is a very powerful idea where peers can come together to create and share wealth. Internet has allowed sharing economy to prosper via communication. Blockchain is now allowing us to transfer money over the internet without the need of intermediaries. Yet, blockchain itself does not guarantee reliable access to a physical object because these objects are not connected to the internet and therefore, are not direct part of the transaction. It neglects security, identity, coordination and even privacy issues across physical objects.
 
-OkeyDokey provides security, identity, coordination and privacy across millions of devices by making them autonomous. OkeyDokey gives connected devices an identity and the ability to receive payments, enter into complex agreements and transact without intermediary, leading to cost savings, while sharing the access to the connected physical asset to anyone or any device around the world. When someone wants rent out a room, car or even drones, they can just pay the connected smart lock directly through OkeyDokey Platform and be granted an access. For example, an office door can open itself or autonomous vehicle can be accessed when it is paid in KEY Tokens (utility token used in OkeyDokey). The smart contracts on the blockchain will automatically assist with identifying the parties, digital payment with KEY Tokens, and unlock smart locks or give access to the renter who has received confirmation from the blockchain. This IoT-based smart lock access system eliminates any unidentified user scams and reduces any unnecessary overhead costs and unjustified benefits of large fees charged by the intermediaries. 
+OkeyDokey integrates blockchain and Internet of Things to enable transfer of digital money directly to smart locks, in return, granting an access to a physical object. This system features smart contract embedded smart devices to provide security, identity, coordination and privacy when granting access to millions of physical objects and enable fully automated rental experience. 
+
+OkeyDokey system gives connected devices an identity and the ability to receive payments, enter into complex agreements and transact eliminating any unjustified benefits of intermediaries, leading to cost savings. For example, when a guest pays such smart lock, it can grant time based access to homes, cars, offices, bikes, drones, etc. When an energy consumer pays a smart meter, it grants consumption based access to prosumer’s clean energy. Smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it. Providing security and automation, and removal of intermediaries will revolutionize the sharing economy experience.
 
 ### Economic Incentives for Values Users Create for the Ecosystem
-Sharing economy companies like Airbnb and Uber provide nearly no economic incentives for its users, in fact they are successful because they precisely aggregate services and data in silos and sell them. This centralized system allows the intermediaries taking large fees and benefits. One of the major benefits that these companies value are reviews, because reviews provide certain amount of assurance for the users when booking. Nevertheless, the creator of these reviews are not really incentivize although the provide millions of dollars in value.
+One of the major benefits that these companies value are reviews, because reviews provide certain amount of assurance for the users when booking. Nevertheless, the creator of these reviews are not really incentivize although the provide millions of dollars in value.
+
 Let’s assume there is an incentivized review system that also empowers the users of the network. OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. OkeyDokey accurately and transparently rewards an unbounded number of individuals who make subjective contributions to its community by employing a fair accounting system reflecting user contribution.
 
 ### OkeyDokey Token Utility
-KEY Token mainly serves as a usage token that gives access to users to participate in sharing of physical assets within OkeyDokey Ecosystem. KEY Token is what operates the smart contracts that confirm identities, gives access, and even settle security deposits when disputes arise. 
-KEY Tokens also serve as work tokens. OkeyDokey’s incentivized review system is not like any other review system. OkeyDokey’s incentivized review and curation mechanism is described by the community providing incentive for users that are bringing booking assurance value for the users of the ecosystem. 
+KEY Token mainly serves as a usage token that gives access to users to participate in sharing of physical assets within OkeyDokey Ecosystem. KEY Token is what operates the smart contracts that confirm identities, gives access, and even settle security deposits when disputes arise.
+
+KEY Tokens also serve as work tokens. OkeyDokey’s incentivized review system is not like any other review system. OkeyDokey’s incentivized review and curation mechanism is described by the community providing incentive for users that are bringing booking assurance value for the users of the ecosystem.
+ 
 This token system works to better align the incentives of the individual users with the overall value of the network. OkeyDokey’s vision is to create a sustainable ecosystem to provide social and economic benefits to all users engaged in activities of sharing economy.
 
 # Motive
-## Is IoT and Blockchain a Game Changer
+## Is IoT Smart Lock and Blockchain a Game Changer
 The blockchain is an immutable distribute ledger of economic transactions that can be programmed to record not just financial transactions but virtually everything of value.[1] Blockchain technology is decentralized by design. It’s a global network of computers managing a single source of truth ledger/database by storing blocks of information that can be viewed transparently by all computers within the network, and any individual or group that is willing to tamper with the ledger will be disincentivized due to shear economic loss when performing such tasks.
 Characteristics of blockchain can be simply described as the following.
 - Can’t be controlled by any single entity
@@ -81,9 +88,7 @@ Due to these factors, no one needs to have faith or trust in another party, henc
 
 Blockchains can be thought of as a decentralized autonomous system that cannot be manipulated and is there to empower the users of the system. Due to its decentralized and autonomous nature it eliminates the need for middlemen for peer-to-peer transactions to be performed. This allows the users to be in the driver seat and take control of their own information and transactions.
 
-This notion is captured by the idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions without the intermediaries. By addressing security, identity, automation, and privacy coordination peer-to-peer sharing economy transaction operations can be further improved through IoT Device interaction.
-
-Deploying sharing economy applications on top of blockchain network will provide decentralization could eliminate the distrust in the system, intermediaries taking large fees with unjustified benefits, loss of control over privacy, data & future direction/updates. Secondly by integrating IoT devices that connect physical assets (homes, cars, office space, drones, 3D printers, etc.) to the blockchain network to share, it further improves the sharing operation by addressing and providing solutions to automation, identity, security, and privacy issues.
+This notion is captured by the idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions. Deploying sharing economy applications on top of blockchain network will eliminate any unjustified benefits of intermediaries, loss of control over privacy, data & future direction/updates. Secondly by integrating IoT devices that connect physical assets (homes, cars, office space, drones, 3D printers, etc.) to the blockchain network, will further improves the sharing operation by addressing automation, identity, security, and privacy issues.
 
 ## Sharing Economy Market Analysis
 ### Market
@@ -92,8 +97,8 @@ Sharing economy is a very powerful idea where peers can come together to create 
 ### Projected Compound Annual Growth Rate CAGR
 In the sharing economy, peer-to-peer (P2P) accommodation and car sharing services have been among the fastest-growing sectors. These two sharing economy sectors have been growing much faster than any traditional rental sectors with CAGR of 29%. Moreover, China has China has witnessed explosive growth in its sharing economy, whose market trade volume topped 3.45 trillion yuan ($501 billion) in 2016.[3]
 
-### IoT Devices will change and shape the Landscape of Sharing Economy
-Today, sharing economy platforms use smartphone and web applications to communicate between the service provider, the platform, and the customer. Even recently developments through internet of things devices, smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it. This kind of automation will make the sharing economy even more universal, efficient and user-friendly.
+### IoT Smart Locks Will Change and Shape the Landscape of Sharing Economy
+Today, sharing economy platforms use smartphone and web applications to communicate between the service provider, the platform, and the customer. Recent developments through internet of things devices, smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it.
 
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
@@ -102,20 +107,16 @@ For now, AirBnB hosts still have to clean their rental units (or pay another per
 Online reservation industries currently sits in between the host and guests of hospitality services, automobiles, etc. They provide an extremely well-designed interface, which allows millions of guests to find & book hotels and homeowners homes. In return, they charge a guest and hosts service fee (15 to 25%) and charge a transaction fee (up to 3%) for every booking.
 
 ### Value of Review is Underappreciated
-Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. Nevertheless, current OTAs and Review/Rating Applications monetize this value by providing advertising subscription model to the suppliers of services. This method only provide economic benefits to the company that runs these applications and no incentives for the actual users, content providers (reviews/rating) of the application. Basically users create valuable contents and the investors of the company taking all of economic value generated from these contents.
-
-### Lack of User Control
-Airbnb & similar companies like HomeAway (recently bought by Expedia for over $3bn), Uber and Lyft control over 90% of all bookings in their respective sharing economy industries. This oligopoly allows these companies to increase fees & buy out any competition who threatens them. Users are reluctantly dependent on these marketplaces and are at the mercy of continually changing terms and structure.
+Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. Nevertheless, there has yet to be a platform service where users who create and curate the review contents are incentivized in any form. 
 
 ### Lack of Trust and Security Between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
 
 # OkeyDokey Platform Value Proposition
-OkeyDokey is a decentralized peer-to-peer universal sharing platform that empowers the users of the network through blockchain technology. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
-* IoT interaction in sharing economy
-* Low booking fees (2.9%)
-* Economically incentivized review system : community incentives for creators and curators of review content.
-* Users as KEY Token holders are essentially the owners of the network, thus as the network value increase so do the value of individual KEY Token.
+OkeyDokey is a decentralized peer-to-peer sharing mechanism that empowers the users of the network through blockchain technology. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
+* IoT smart locking device interaction in sharing economy. When you pay the smart lock it will give you access, the system will take care of everything automatically.
+* Low fee covering automated rental process: booking, payment, automated time-based access
+* Economically incentivized review system: community incentives for creators and curators of review content.
 
 OkeyDokey platform is run by multiple smart contracts that operate autonomously in Ethereum blockchain network to bring frictionless, low-cost and secure transactions to its users.
 
@@ -125,12 +126,12 @@ Hosts (IoT Smart Access Device) : Users can register as hosts to list homes, car
 Guests : Users can register as a guest on the platform to rent homes, cars, bikes, etc. The guest must always use supported cryptocurrency or KEY Tokens to make booking transactions.
 
 ## Low Fee Structure
-OTAs charge high commission fees (15~25%). OkeyDokey will only be charging 2.9% booking service fee. This is made possible through smart contracts automating transactions that bypass commission-based platforms, financial institutions, and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
+OkeyDokey will only be charging 2.9% service fee. This is made possible through smart contracts automating transactions that bypass financial institutions and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
 
 ### Commission Distribution in OkeyDokey Ecosystem
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/commission_distribution.png)
 
-50% of the commission will cover for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 30% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages. 20% of the commission will be utilized for long-term incentive packages to employees of the company.
+80% of the commission will cover for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 20% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages.
 
 ## IoT Integration in Sharing Economy
 ### IoT Smart Lock Based Access Control
@@ -138,11 +139,11 @@ In order to provide additional security in transaction for guest and the host, s
 Booking transaction is confirmed when the guest requests and books through OkeyDokey user interface. Identification of both parties are authenticated in the blockchain. Once the transaction is confirmed, guests will be able to unlock the smart lock for the duration of his or her reservation via smartphone application.
 
 ### Smart Lock Applications
-OkeyDokey provides security, identity, coordination and privacy accross millions of devices by making them autonomous. OkeyDokey gives connected devices an identity and the ability to receive payments, enter into complex agreements and transact without intermediary, leading to cost savings.
+OkeyDokey provides security, identity, coordination and privacy accross millions of devices by making them autonomous. OkeyDokey gives connected devices an identity and the ability to receive payments, enter into complex agreements and transact eliminating unjustified benefits of the intermediaries, leading to cost savings.
 Smart locks can be implemented to major sharing economy assets. From accommodations such as apartments, single-family homes, offices, hotels, and B&Bs to transportations such as car sharing applications and rentals, and even self-driving vehicles in the future, smart locks will provide additional security and trust in terms of identification.
 
 ## Incentivized Review and Rating
-OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. A single vote provides little curation value, but billions of votes is very effective curation. Because every user looking to reserve a room can benefit from well curated reviews, everyone should pay. In OkeyDokey platform any individual should be paid for everything they do that brings value back to the ecosystem, in this case, curated reviews. Through Furthermore, along with economic incentives provided by the community, proper mechanism is implemented to find out for certain which user contributions bring value to the network and which ones don’t.[4]
+OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. A single vote provides little curation value, but billions of votes is very effective curation. Because every user looking to reserve a room can benefit from well curated reviews, everyone should pay. In OkeyDokey any individual should be paid for everything they do that brings value back to the ecosystem, in this case, curated reviews. Through Furthermore, along with economic incentives provided by the community, proper mechanism is implemented to find out for certain which user contributions bring value to the network and which ones don’t.[4]
 
 ## Arbitration for Dispute Resolution
 Any offline/off-chain exchange of physical goods and services needs a system to mitigate misbehavior. OkeyDokey’s arbitration protocol will acts as the hub for dispute resolution. Participants of arbitration will stake KEY Tokens to the arbitration protocol contract in order to participate in the arbitration network. Arbitration smart contracts will give parties who might have a conflict over the terms of off-chain contract fulfillment an opportunity to have impartial jurors from across the global Ethereum Network weigh evidence, vote, and select a resolution to be carried out by the contract.
@@ -177,6 +178,7 @@ OkeyDokey is not a manufacturing company rather we are a software platform that 
 Blockchain is itself a major enabler of increased efficiency, reduced risk of fraud, and lower costs in booking transactions. The use of smart contracts to carry out booking transactions without a need to trusted third-party intermediaries represents a bold evolution that is being actively explored by a few today. Smart contracts are self-executing computer codes that automatically carry out functions once a triggering event has taken place. 
 For example, if a smart contract is written between the host and the guest to say that once the guest has made a booking transaction, the funds will be released from the guest’s wallet address and the smart contract would automatically disburse payment to the host’s wallet address once confirmation is entered into a distributed ledger that the booking transaction process as closed. The confirmation of approval by the booking process is not a triggering event requiring action by any third-party payment processors or intermediaries; the payment is moves directly from guest’s wallet to host’s wallet automatically, once confirmation has been entered into the system.
 Furthermore, let’s assume that all hosting homes, cars, bikes are also controlled by smart contract enabled smart locks. Once the booking transaction has been completed, the smart contracts embedded smart locks will receive the data. If the guest approaches the smart lock and opens with his or her mobile application, smart lock will automatically verify via blockchain the authenticity of the transaction between this particular guest’s and host’s wallet address. If authentication is approved door will open, and vice versa.
+
 With a smart contract, legal stipulations are also embedded in the computer code, which enables the automatic execution of functions defined by a legal contract. It also provides protection against duplicate transactions, as the contract will not allow for a booking that has already been made to receive additional booking. 
 The development of smart contracts is already being deployed as applications and readily available through globally known as Ethereum Virtual Machine in a number of countries. Some see smart contracts as the future, as they enable more efficiencies in legal contracts through a decrease in manual processing and initiation of contract terms, elimination of manual errors and double spending.
 
@@ -214,7 +216,7 @@ OkeyDokey recognizes that the value of all user contributions of reviews and rat
 There are two ways people can get involved with a crypto-currency community: they can buy in, or they can work in. In both cases users are adding value to the currency. Distributing a currency to as many people as possible in a manner that is generally perceived as fair is a challenging task. In the case of Bitcoin, there is PoW mining, resulting in the production of specialized hardware and cause people to invest time developing more efficient algorithms or just buying Bitcoins. 
 In order to give the users of OkeyDokey network an opportunity to get involved to create value for the OkeyDokey Ecosystem and in return earn currency, people must be given an opportunity to work. The challenge is how to judge the relative quality and quantity of work that individuals provide and to do so in a way that efficiently allocates rewards to users of the ecosystem. This requires the introduction of a scalable voting process or in OkeyDokey upvoting reviews.
 
-Within OkeyDokey platform, well curated reviews are valuable asset for every user when renting out rooms, cars, bikes, etc. because they want assurance when booking. Because value is created, it should be incentivized. Nevertheless, new challenges will arise because no one authority control the blockchain network, hence requiring a system to allocate funds and be distributed in decentralized manner.
+Within OkeyDokey review system, well curated reviews are valuable asset for every user when renting out rooms, cars, bikes, etc. because they want assurance when booking. Because value is created, it should be incentivized. Nevertheless, new challenges will arise because no one authority control the blockchain network, hence requiring a system to allocate funds and be distributed in decentralized manner.
 
 The first step in rewarding OkeyDokey users who bring curation value is to commit to distributing a fixed amount of currency regardless of how much work is actually done or how users vote and signals to the market that money is being distributed and is being auctioned off to whoever “bids” the most work. This is similar to Bitcoin committing to reward 50 BTC (Reward Era 1 in 2009-2011) to whoever finds the most difficult hashes. Like Bitcoin, OkeyDokey will implement PoW system that all review and voting work must be done prior-to payout and nothing should be paid speculatively on the promise to do work in the future. The next step is to reward everyone who does anything even remotely positive with something. This is accomplished by ranking all work done and distributing proportionally to its value. The more competitive the market becomes, the more difficult (higher quality or quantity) it becomes to earn the same payout.
 
