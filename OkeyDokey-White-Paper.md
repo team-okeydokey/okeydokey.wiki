@@ -27,7 +27,7 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
   * [System Modules](#system-modules)
   * [Platform Interactions](#platform-interactions)
   * [IoT based Smart Access](#iot-based-smart-access)
-  * [Marketplace](#marketplace)
+  * [Booking-Payment-Access](#booking-payment-access)
   * [Incentivized Review and Curation](#incentivized-review-and-curation)
   * [Arbitration](#arbitration)
   * [KEY Tokens](#key-tokens)
@@ -194,24 +194,26 @@ IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey
 
 Any smart devices integrated with OkeyDokey Ecosystem will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart door locks become the autonomous door keeper/manager. The smart contract will be able to control who will be able to access the door for the duration of booked stay. Moreover, other user friendly function such as allowing tenant or guest to change the door lock passcode is also available.
 
-## Marketplace
+## Booking-Payment-Access
 Configuration
 When the host registers, he or she must provide information about his or her personal details and house information along with the attached IoT smart lock device in order to list on the platform. Upon receiving a new smart door lock device, the user will connect the door lock to the local wireless network. After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device. Through this process, the administrator either approves or places a hold on the account based on the provided information.
 
-### Booking and Access
+### Booking-Payment-Access
 Guest can browse the rooms, vehicles, and bikes on the marketplace page and make reservations. Payment is processed in the following manner. Guest pay host after the host delivers the proper goods or services to the guest, or after some predefined time in the future. Blockchain doesn’t require any third-party payment processors, hence guests pay hosts for bookings through cryptocurrency or KEY Tokens. 
 The guest finds a suitable accommodation option in the OkeyDokey Ecosystem and pays for a reservation in KEY Tokens. KEY Tokens are transferred to a temporary wallet. A smart contract containing all the terms is concluded between the guest and the property owner. If there is a security deposit involved in the booking, amount of KEY Tokens accounted for security deposit will held in the security deposit address.
 Upon check-in, the guest accesses the host’s smart door lock by using the mobile application to open the door. The system perceives this as "check-in" and KEY Tokens are transferred from a temporary wallet to the wallet of the property owner. The guest receives the right to use the property for the duration of the contract. 
 
 ### Returns
-When a guest leaves the rented property, the guest can tap the checkout button by using mobile application. If there is a security deposit involved in the booking, and if no conflicts arise, the contract dispatches the KEY Tokens held in the security deposit address to the appropriate guest wallet addresses. 
+When a guest leaves the rented property, the guest can tap the checkout button by using mobile application. If there is a security deposit involved in the booking, and if no conflicts arise, the contract dispatches the KEY Tokens held in the security deposit address to the appropriate guest wallet addresses.
+
 In case of a conflict such as damaged goods or property, the host can request an arbitration to take place. During this process, KEY Tokens held in the security deposit will be kept in the security deposit wallet address. Both guest and hosts will go through the arbitration proceedings. Upon the closure of arbitration, the funds will be transferred to the winning party’s wallet address.
 
 ## Incentivized Review and Curation
 OkeyDokey recognizes that the value of all user contributions of reviews and rating bring real values to users of the ecosystem. The cumulation of reviews create very effective curation value for its users. OkeyDokey accurately and transparently rewards an unbounded number of individuals who make subjective contributions to its community. Users who create content are rewarded for their review and ratings. Users who upvote content are also rewarded for helping to curate the best content available on the site. KEY Tokens are rewarded for sharing quality voices and curations.
 
 ### How it works
-There are two ways people can get involved with a crypto-currency community: they can buy in, or they can work in. In both cases users are adding value to the currency. Distributing a currency to as many people as possible in a manner that is generally perceived as fair is a challenging task. In the case of Bitcoin, there is PoW mining, resulting in the production of specialized hardware and cause people to invest time developing more efficient algorithms or just buying Bitcoins. 
+There are two ways people can get involved with a crypto-currency community: they can buy in, or they can work in. In both cases users are adding value to the currency. Distributing a currency to as many people as possible in a manner that is generally perceived as fair is a challenging task. In the case of Bitcoin, there is PoW mining, resulting in the production of specialized hardware and cause people to invest time developing more efficient algorithms or just buying Bitcoins.
+ 
 In order to give the users of OkeyDokey network an opportunity to get involved to create value for the OkeyDokey Ecosystem and in return earn currency, people must be given an opportunity to work. The challenge is how to judge the relative quality and quantity of work that individuals provide and to do so in a way that efficiently allocates rewards to users of the ecosystem. This requires the introduction of a scalable voting process or in OkeyDokey upvoting reviews.
 
 Within OkeyDokey review system, well curated reviews are valuable asset for every user when renting out rooms, cars, bikes, etc. because they want assurance when booking. Because value is created, it should be incentivized. Nevertheless, new challenges will arise because no one authority control the blockchain network, hence requiring a system to allocate funds and be distributed in decentralized manner.
