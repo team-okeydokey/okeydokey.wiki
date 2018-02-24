@@ -1,4 +1,4 @@
-# O**KEY**DO**KEY**
+# **OKEYDOKEY**
 OkeyDokey is IoT smart lock system powered by blockchain technology for sharing economy. It features smart contract embedded smart locks to enable fully automated rental experience. 
 
 OkeyDokey in principle is a system for granting access via blockchain integrated smart locks for rental of physical objects. For example, when a guest pays such smart lock directly, bypassing financial institutions and currency denominations, it grants time based access to homes, cars, offices, bikes, drones, etc.
@@ -8,8 +8,8 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
 * [Summary](#summary)
 * [Motive](#motive)
   * [Is IoT Smart Lock and Blockchain a Game Changer](#is-iot-smart-lock-and-blockchain-a-game-changer)
-  * [Sharing Economy Market Analysis](#sharing-economy-market-analysis)
-  * [Current Sharing Economy Industry Problems](#current-sharing-economy-industry-problems)
+  * [Market Analysis](#market-analysis)
+  * [Current Problems](#current-problems)
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
   * [Actors](#actors)
   * [Low Fee Structure](#low-fee-structure)
@@ -57,7 +57,7 @@ This paper is not directed to, or intended for distribution to or use by, any pe
 # Summary
 Blockchain is an immutable digital ledger of economic transactions. It’s a global network of computers autonomously manage so each and every transaction ledger/database are identical. If anyone attempts to corrupt a transaction, the nodes will not arrive at a consensus and hence will refuse to incorporate the transaction in the blockchain. Due to this mechanism, there is no need for a centralized intermediary; the ecosystem framework itself is the single shared source of truth and transparently available to every user within the network. This technology eliminate the need for middleman and data silos, where users are in control of their own information and transactions. 
 
-### Sharing Economy through IoT Smart Lock and Blockchain 
+### IoT Smart Lock and Blockchain 
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. Internet has allowed sharing economy to prosper via communication. Blockchain is now allowing us to transfer money over the internet without the need of intermediaries. Yet, blockchain itself does not guarantee reliable access to a physical object because these objects are not connected to the internet and therefore, are not direct part of the transaction. It neglects security, identity, coordination and even privacy issues across physical objects.
 
 OkeyDokey integrates blockchain and Internet of Things to enable transfer of digital money directly to smart locks, in return, granting an access to a physical object. This system features smart contract embedded smart devices to provide security, identity, coordination and privacy when granting access to millions of physical objects and enable fully automated rental experience. 
@@ -90,7 +90,7 @@ Blockchains can be thought of as a decentralized system that cannot be manipulat
 
 This notion is captured by the idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions. Deploying sharing economy applications on top of blockchain network will eliminate any unjustified benefits of intermediaries, loss of control over privacy, data & future direction/updates. Secondly by integrating IoT devices that connect physical assets (homes, cars, office space, drones, 3D printers, etc.) to the blockchain network, will further improves the sharing operation by addressing automation, identity, security, and privacy issues.
 
-## Sharing Economy Market Analysis
+## Market Analysis
 ### Market
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. According to PWC. By 2025, sharing economy market will grow to $335 billion US Dollars.[2]
 
@@ -102,7 +102,7 @@ Today, sharing economy platforms use smartphone and web applications to communic
 
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
-## Current Sharing Economy Industry Problems
+## Current Problems
 ### Lack of Trust and Security Between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
 
