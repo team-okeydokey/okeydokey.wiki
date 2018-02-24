@@ -1,7 +1,7 @@
 # OkeyDokey
 OkeyDokey is IoT smart lock system powered by blockchain technology for sharing economy. It features smart contract embedded smart locks to enable fully automated rental experience. 
 
-OkeyDokey in principle is a system for granting access via blockchain integrated smart locks that eliminates unjustified benefits of intermediaries. For example, when a guest pays such smart lock, it grants time based access to homes, cars, offices, bikes, drones, etc.
+OkeyDokey in principle is a system for granting access via blockchain integrated smart locks in a sharing economy ecosystem. For example, when a guest pays such smart lock directly, bypassing financial institutions and currency denominations, it grants time based access to homes, cars, offices, bikes, drones, etc.
 
 # Contents
 * [Disclaimer](#disclaimer)
@@ -86,7 +86,7 @@ Characteristics of blockchain can be simply described as the following.
 
 Due to these factors, no one needs to have faith or trust in another party, hence creating a trustless environment.
 
-Blockchains can be thought of as a decentralized autonomous system that cannot be manipulated and is there to empower the users of the system. Due to its decentralized and autonomous nature it eliminates the need for middlemen for peer-to-peer transactions to be performed. This allows the users to be in the driver seat and take control of their own information and transactions.
+Blockchains can be thought of as a decentralized system that cannot be manipulated and is there to empower the users of the system. Implementing IoT smart locks on top of blockchain network streamlines the process by automating booking, payment and access to physical objects. Furthermore, it addresses the issue of identity, which provides security to peer-to-peer transactions.
 
 This notion is captured by the idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions. Deploying sharing economy applications on top of blockchain network will eliminate any unjustified benefits of intermediaries, loss of control over privacy, data & future direction/updates. Secondly by integrating IoT devices that connect physical assets (homes, cars, office space, drones, 3D printers, etc.) to the blockchain network, will further improves the sharing operation by addressing automation, identity, security, and privacy issues.
 
@@ -103,14 +103,11 @@ Today, sharing economy platforms use smartphone and web applications to communic
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
 ## Current Sharing Economy Industry Problems
-### Booking Fee Structure
-Online reservation industries currently sits in between the host and guests of hospitality services, automobiles, etc. They provide an extremely well-designed interface, which allows millions of guests to find & book hotels and homeowners homes. In return, they charge a guest and hosts service fee (15 to 25%) and charge a transaction fee (up to 3%) for every booking.
-
-### Value of Review is Underappreciated
-Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. Nevertheless, there has yet to be a platform service where users who create and curate the review contents are incentivized in any form. 
-
 ### Lack of Trust and Security Between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
+
+### Value of Review is Under-appreciated
+Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. Nevertheless, there has yet to be a platform service where users who create and curate the review contents are incentivized in any form. 
 
 # OkeyDokey Platform Value Proposition
 OkeyDokey is a decentralized peer-to-peer sharing mechanism that empowers the users of the network through blockchain technology. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
