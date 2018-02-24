@@ -1,7 +1,7 @@
 # OkeyDokey
-OkeyDokey is a sharing economy platform powered by IoT blockchain, featuring smart contract embedded smart device to enable fully automated rental experience. 
+OkeyDokey is IoT smart lock system powered by blockchain technology for sharing economy. It features smart contract embedded smart locks to enable fully automated rental experience. 
 
-OkeyDokey in principle is a system for granting access via blockchain integrated smart devices without any intermediaries. For example, when a guest pays such smart lock, it can grant time based access to homes, cars, bikes, drones, etc. When an energy consumer pays a smart meter, it grants consumption based access to prosumer’s clean energy.
+OkeyDokey in principle is a system for granting access via blockchain integrated smart locks that eliminates unjustified benefits of intermediaries. For example, when a guest pays such smart lock, it grants time based access to homes, cars, offices, bikes, drones, etc.
 
 # Contents
 * [Disclaimer](#disclaimer)
