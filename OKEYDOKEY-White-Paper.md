@@ -192,12 +192,14 @@ IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey
 Any smart devices integrated with OkeyDokey Ecosystem will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart door locks become the autonomous door keeper/manager. The smart contract will be able to control who will be able to access the door for the duration of booked stay. Moreover, other user friendly function such as allowing tenant or guest to change the door lock passcode is also available.
 
 ## Booking-Payment-Access
-Configuration
+### Configuration
 When the host registers, he or she must provide information about his or her personal details and house information along with the attached IoT smart lock device in order to list on the platform. Upon receiving a new smart door lock device, the user will connect the door lock to the local wireless network. After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device. Through this process, the administrator either approves or places a hold on the account based on the provided information.
 
 ### Booking-Payment-Access
-Guest can browse the rooms, vehicles, and bikes on the marketplace page and make reservations. Payment is processed in the following manner. Guest pay host after the host delivers the proper goods or services to the guest, or after some predefined time in the future. Blockchain doesn’t require any third-party payment processors, hence guests pay hosts for bookings through cryptocurrency or KEY Tokens. 
+Guest can browse the rooms, vehicles, and bikes on the marketplace page and make reservations. Payment is processed in the following manner. Guest pay host after the host delivers the proper goods or services to the guest, or after some predefined time in the future. Blockchain doesn’t require any third-party payment processors, hence guests pay hosts for bookings through cryptocurrency or KEY Tokens.
+
 The guest finds a suitable accommodation option in the OkeyDokey Ecosystem and pays for a reservation in KEY Tokens. KEY Tokens are transferred to a temporary wallet. A smart contract containing all the terms is concluded between the guest and the property owner. If there is a security deposit involved in the booking, amount of KEY Tokens accounted for security deposit will held in the security deposit address.
+
 Upon check-in, the guest accesses the host’s smart door lock by using the mobile application to open the door. The system perceives this as "check-in" and KEY Tokens are transferred from a temporary wallet to the wallet of the property owner. The guest receives the right to use the property for the duration of the contract. 
 
 ### Returns
@@ -266,7 +268,7 @@ The stabilization fund will unlikely be able to protect OkeyDokey users (KEY Tok
 # Roadmap and Milestones
 ### Q1-Q2 2018 
 * White paper release and ICO
-* Token Distribution and OkeyDokey Wallet
+* Token Distribution
 * Alpha prototype launch on Ethereum Testnet 
 * Upcoming partnership announcement with major door lock manufacturing companies
 * Upcoming partnership announcement with major building development and construction firms 
@@ -274,7 +276,7 @@ The stabilization fund will unlikely be able to protect OkeyDokey users (KEY Tok
 ### Q3 2018 
 * OkeyDokey incentivized review module update
 * OkeyDokey KYC and Arbitration module update
-* Partnership announcement with automotive manufacturing companies.
+* Partnership announcement with car, space, office sharing companies.
 * Beta prototype on Ethereum Testnet
 * OkeyDokey KEY Token valuation report release
 
