@@ -13,17 +13,48 @@ All token sale information contained in this document is intended to be indicati
 | Rate | 1 ETH = 40,000 KEY |
  
 1,000,000,000 KEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
-* 600,000,000 tokens distributed for public sale to develop user network 
-   * 588,000,000 for reservation, pre and public sale event
-   * 12,000,000 towards the bounty campaign
-* 220,000,000 tokens allocated as company reserve for future use when needed
+
+![]()
+
+* 620,000,000 tokens distributed for public sale to develop user network 
+   * 600,000,000 for reservation, pre and public sale event
+   * 20,000,000 towards the bounty campaign
+* 200,000,000 tokens allocated as company reserve for future use when needed
 * 180,000,000 tokens allocated under OkeyDokey team and advisors
 
-### Token Distribution: Public Sale
-KEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDOkey has allocated a total of 600,000,000 tokens towards this in which 5880,000,000 tokens will be available at the time of the token sale, and the remaining 12,000,000 tokens will be provided in the bounty program.
+### Public Sale
+KEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDOkey has allocated a total of 600,000,000 tokens towards this in which 588,000,000 tokens will be available at the time of the token sale, and the remaining 12,000,000 tokens will be provided in the bounty program.
 
-### Company Reserve Allocation
+### Company Reserve
 A further 220,000,000 tokens will be retained for any future funding needs of OkeyDokey and the platform, including development or on-boarding future participants when it is needed.
 
-### Team and Advisor Allocation
+### Team and Advisor
 Tokens allocated for team and advisors will be distributed to OkeyDokey directors, employees and advisors engaged in the building of the platform. All of the tokens allocated in this category will be subject vesting period between 12 to 24 months, with their release linked to performance variables. The vesting period in respect of these tokens will commence at the completion of the Token Sale.
+
+# 3. Allocation of proceeds from token sale
+KEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
+
+![]()
+
+* 45 percent of funds will be used to fund OkeyDokey platform development.
+* 30 percent of funds will be used to fund marketing and sales expenses to form strong alliance of partnership and raise OkeyDokey profile and attract participants.
+* 15 percent of funds will be used to meet other general operational costs
+* 5 percent of funds will be used for legal and auditing
+* 5 percent of funds will be used for general administration purpose.
+
+OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale.
+
+# 4. Token Sale
+OkeyDokey will perform token sale in the following schedule. All participants in the token sale will be offered a discount in the following manner.
+
+| Event | Time | Tokens for Sale | Bonus |
+| --- | --- | --- | --- |
+| Reservation Sale | TBA | 30,000,000 KEY | 50% |
+| Pre-sale | TBA | 210,000,000 KEY | 25% |
+| Public Sale | TBA | 360,000,000 KEY | 0% |
+
+Only Ether will be accepted as payment for the sale. All purchases of KEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
+
+# 5. Distribution of KEY Tokens
+The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, KEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
+purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of KEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
