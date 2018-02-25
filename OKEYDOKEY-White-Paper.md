@@ -105,7 +105,7 @@ For now, AirBnB hosts still have to clean their rental units (or pay another per
 ## Current Problems
 
 ### Unnecessary cost of booking, payment, and granting access process
-Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Nevertheless, blockchain makes these processes unnecessary, furthermore, through IoT smart devices, physical world can now be controlled directly with smart contracts. Therefore, there is a real potential to reduce the unnecessary cost of transacting, managing, and operating rental services.
+Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Nevertheless, blockchain makes these processes unnecessary, furthermore, by applying IoT smart devices on top of the blockchain network, physical objects can now be controlled directly with smart contracts. In other words, when you pay the smart lock, it will grant time-based access. We are in a stage where there is a real potential to reduce the unnecessary cost of transacting and efficiently managing and operating rental services.
 
 ![]()
 
