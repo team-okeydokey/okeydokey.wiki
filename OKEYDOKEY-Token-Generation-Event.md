@@ -34,7 +34,7 @@ Tokens allocated for team and advisors will be distributed to OkeyDokey director
 # 3. Allocation of proceeds from token sale
 KEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
 
-![]()
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/fundallocation.png)
 
 * 45 percent of funds will be used to fund OkeyDokey platform development.
 * 30 percent of funds will be used to fund marketing and sales expenses to form strong alliance of partnership and raise OkeyDokey profile and attract participants.
