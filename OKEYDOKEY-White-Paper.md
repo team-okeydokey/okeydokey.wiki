@@ -88,14 +88,14 @@ Due to these factors, no one needs to have faith or trust in another party, henc
 
 Blockchains can be thought of as a decentralized system that cannot be manipulated and is there to empower the users of the system. Implementing IoT smart locks on top of blockchain network streamlines the process by automating booking, payment and access to physical objects. Furthermore, it addresses the issue of identity, which provides security to peer-to-peer transactions.
 
-This notion is captured by the idea of a decentralized applications and it extends this concept to real-life function in operating peer-to-peer transactions. Deploying sharing economy applications on top of blockchain network will eliminate any unjustified benefits of intermediaries, loss of control over privacy, data & future direction/updates. Secondly by integrating IoT devices that connect physical assets (homes, cars, office space, drones, 3D printers, etc.) to the blockchain network, will further improves the sharing operation by addressing automation, identity, security, and privacy issues.
+Deploying smart contract embedded IoT based smart locks on top of blockchain network will eliminate any unnecessary cost of operation, loss of control over privacy, and provide security through identification of connected smart devices. This notion is captured by the idea of a decentralized applications and it extends this concept to connecting the physical world functions in operating peer-to-peer transactions.
 
 ## Market Analysis
 ### Market
-Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. According to PWC. By 2025, sharing economy market will grow to $335 billion US Dollars.[2]
+Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. By 2025, sharing economy market will grow to $335 billion US Dollars.[2]
 
 ### Projected Compound Annual Growth Rate CAGR
-In the sharing economy, peer-to-peer (P2P) accommodation and car sharing services have been among the fastest-growing sectors. These two sharing economy sectors have been growing much faster than any traditional rental sectors with CAGR of 29%. Moreover, China has China has witnessed explosive growth in its sharing economy, whose market trade volume topped 3.45 trillion yuan ($501 billion) in 2016.[3]
+In the sharing economy, peer-to-peer (P2P) accommodation and car sharing services have been among the fastest-growing sectors. These two sharing economy sectors have been growing much faster than any traditional rental sectors with CAGR of 29%. Moreover, China has witnessed explosive growth in its sharing economy, whose market trade volume topped 3.45 trillion yuan ($501 billion) in 2016.[3]
 
 ### IoT Smart Locks Will Change and Shape the Landscape of Sharing Economy
 Today, sharing economy platforms use smartphone and web applications to communicate between the service provider, the platform, and the customer. Recent developments through internet of things devices, smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it.
@@ -103,17 +103,23 @@ Today, sharing economy platforms use smartphone and web applications to communic
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
 ## Current Problems
+
+### Unnecessary cost of booking, payment, and granting access process
+Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication, booking, payment, and granting access are only compatible but not fully integrated with each other. There is yet to be a system that integrates and streamlines all of these processes. 
+
+![]()
+
 ### Lack of Trust and Security Between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
 
 ### Value of Review is Under-appreciated
-Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. Nevertheless, there has yet to be a platform service where users who create and curate the review contents are incentivized in any form. 
+Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. However, there has yet to be a platform service where users who create and curate the review contents are incentivized in any form. 
 
 # OkeyDokey Platform Value Proposition
 OkeyDokey is a decentralized peer-to-peer sharing mechanism that empowers the users of the network through blockchain technology. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
 * IoT smart locking device interaction in sharing economy. When you pay the smart lock it will give you access, the system will take care of everything automatically.
 * Low fee covering automated rental process: booking, payment, automated time-based access
-* Economically incentivized review system: community incentives for creators and curators of review content.
+* Incentivized review system: community incentives for creators and curators of review content.
 
 OkeyDokey platform is run by multiple smart contracts that operate autonomously in Ethereum blockchain network to bring frictionless, low-cost and secure transactions to its users.
 
@@ -126,11 +132,12 @@ Guests : Users can register as a guest on the platform to rent homes, cars, bike
 OkeyDokey will only be charging 2.9% service fee. This is made possible through smart contracts automating transactions that bypass financial institutions and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
 
 ### Commission Distribution in OkeyDokey Ecosystem
-80% of the commission will cover for employee salaries, marketing, developing new solutions and supporting existing OkeyDokey Ecosystem. 20% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages.
+80% of the commission will cover for research and development, marketing and sales, employee salaries and incentives and supporting existing OkeyDokey Ecosystem. 20% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages.
 
 ## IoT Integration in Sharing Economy
 ### IoT Smart Lock Based Access Control
-In order to provide additional security in transaction for guest and the host, smart contract integrated smart locks should be utilized. Each smart lock identification is registered with OkeyDokey and device’s terms are signed on the smart contract. This system provides assurance to guest that the host’s room actually exist. For hosts, smart locks provide more freedom and efficiency in managing rooms. 
+In order to provide additional security in transaction for guest and the host, smart contract integrated smart locks should be utilized. Each smart lock identification is registered with OkeyDokey and device’s terms are signed on the smart contract. This system provides assurance to guest that the host’s room actually exist. For hosts, smart locks provide more freedom and efficiency in managing rooms.
+ 
 Booking transaction is confirmed when the guest requests and books through OkeyDokey user interface. Identification of both parties are authenticated in the blockchain. Once the transaction is confirmed, guests will be able to unlock the smart lock for the duration of his or her reservation via smartphone application.
 
 ### Smart Lock Applications
