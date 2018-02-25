@@ -105,7 +105,7 @@ For now, AirBnB hosts still have to clean their rental units (or pay another per
 ## Current Problems
 
 ### Unnecessary cost of booking, payment, and granting access process
-Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication, booking, payment, and granting access are only compatible but not fully integrated with each other. There is yet to be a system that integrates and streamlines all of these processes. 
+Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Nevertheless, blockchain makes these processes unnecessary, furthermore, through IoT smart devices, physical world can now be controlled directly with smart contracts. Therefore, there is a real potential to reduce the unnecessary cost of transacting, managing, and operating rental services.
 
 ![]()
 
@@ -153,9 +153,10 @@ Any offline/off-chain exchange of physical goods and services needs a system to 
 # Technical Overview
 ## System Architecture 
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tech_overview.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/technical_overview.png)
 
 OkeyDokey maintains the standard web frontend/smart contract backend structure of a decentralized application.  For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. The OkeyDokey team decided that, at its current state, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the first time user experience. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore we opted to connect to a public ethereum node to communicate with the Ethereum mainnet. The team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client in our DApp, OkeyDokey will offer the option to run a local node.
+
 There are certain trade-offs involved in relying on public nodes. Public nodes often do not provide (for good reason, since it would not make sense to hand over our users’ private keys to centralized public nodes) security-sensitive functionalities. One such limitation is the ability to sign transactions. The Okeydokey team will release a Javascript library, OKDKjs, along with the reference OkeyDokey DApp. The Javascript library serves two purposes: first, features limited by the aforementioned limitations in public nodes will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. The second purpose of the library is to provide an API endpoint for third party developers to engage in development in the OkeyDokey ecosystem. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.  
 To utilize the Javascript system stack, the OkeyDokey team chose to implement our mobile client using Facebook’s React Native framework.
 
@@ -189,7 +190,7 @@ Modules can be described as a systematic series of smart contracts to provide fu
 
 ## Platform Interactions
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/platform_interaction.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/platforminteraction.png)
 
 ## IoT based Smart Access
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Ecosystem is designed to allow integration with an expandable catalogue of smart devices. Smart contract embedded smart door locks act as parallel nodes of host’s assets (homes, vehicles, bike locks, storage, etc.) to verify its identity and automate unnecessary manual processes. Security or assurance is provided to the guest through authentication of host’s smart door lock device identity stored in immutable blockchain ledger system.
