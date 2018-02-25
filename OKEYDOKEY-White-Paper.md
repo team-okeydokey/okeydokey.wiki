@@ -153,7 +153,7 @@ Any offline/off-chain exchange of physical goods and services needs a system to 
 # Technical Overview
 ## System Architecture 
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/technical_overview.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/technicaloverview.png)
 
 OkeyDokey maintains the standard web frontend/smart contract backend structure of a decentralized application.  For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. The OkeyDokey team decided that, at its current state, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the first time user experience. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore we opted to connect to a public ethereum node to communicate with the Ethereum mainnet. The team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client in our DApp, OkeyDokey will offer the option to run a local node.
 
