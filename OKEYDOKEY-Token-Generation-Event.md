@@ -14,7 +14,7 @@ All token sale information contained in this document is intended to be indicati
  
 1,000,000,000 KEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/token_distribution.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokensale.png)
 
 * 620,000,000 tokens distributed for public sale to develop user network 
    * 600,000,000 for reservation, pre and public sale event
