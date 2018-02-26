@@ -14,33 +14,30 @@ All token sale information contained in this document is intended to be indicati
  
 1,000,000,000 KEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokendistribute.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokdistribute.png)
 
-* 620,000,000 tokens distributed for public sale to develop user network 
-   * 600,000,000 for reservation, pre and public sale event
-   * 20,000,000 towards the bounty campaign
+* 600,000,000 tokens distributed for public sale to develop user network
 * 200,000,000 tokens allocated as company reserve for future use when needed
-* 180,000,000 tokens allocated under OkeyDokey team and advisors
+* 200,000,000 tokens allocated under OkeyDokey team and advisors
 
 ### Public Sale
-KEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDOkey has allocated a total of 600,000,000 tokens towards this in which 588,000,000 tokens will be available at the time of the token sale, and the remaining 12,000,000 tokens will be provided in the bounty program.
+KEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDokey has allocated a total of 600,000,000 tokens towards reservation, pre and public sale event.
 
 ### Company Reserve
-A further 220,000,000 tokens will be retained for any future funding needs of OkeyDokey and the platform, including development or on-boarding future participants when it is needed.
+A further 200,000,000 tokens will be retained for any future funding needs of OkeyDokey and the platform, including development or on-boarding future participants when it is needed.
 
 ### Team and Advisor
 Tokens allocated for team and advisors will be distributed to OkeyDokey directors, employees and advisors engaged in the building of the platform. All of the tokens allocated in this category will be subject vesting period between 12 to 24 months, with their release linked to performance variables. The vesting period in respect of these tokens will commence at the completion of the Token Sale.
 
-# 3. Allocation of proceeds from token sale
+## Allocation of proceeds from token sale
 KEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/fundallocation.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/allocation.png)
 
 * 45 percent of funds will be used to fund OkeyDokey platform development.
-* 30 percent of funds will be used to fund marketing and sales expenses to form strong alliance of partnership and raise OkeyDokey profile and attract participants.
+* 35 percent of funds will be used to fund marketing and sales expenses to form strong alliance of partnership and raise OkeyDokey profile and attract participants.
 * 15 percent of funds will be used to meet other general operational costs
-* 5 percent of funds will be used for legal and auditing
-* 5 percent of funds will be used for general administration purpose.
+* 5 percent of funds will be used for legal and general administration purpose.
 
 OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale.
 
