@@ -91,8 +91,6 @@ For now, AirBnB hosts still have to clean their rental units (or pay another per
 ### Unnecessary cost of booking, payment, and granting access process
 Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Nevertheless, blockchain makes these processes unnecessary, furthermore, by applying IoT smart devices on top of the blockchain network, physical objects can now be controlled directly with smart contracts. In other words, when you pay the smart lock, it will grant time-based access. We are in a stage where there is a real potential to reduce the unnecessary cost of transacting and efficiently managing and operating rental services.
 
-![]()
-
 ### Lack of Trust and Security Between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
 
@@ -100,8 +98,9 @@ In the eyes of most booking platform users, intermediaries are trustworthy, espe
 Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. However, there has yet to be a platform service where users who create and curate the review contents are incentivized in any form. 
 
 # OkeyDokey Platform Value Proposition
-OkeyDokey is a decentralized peer-to-peer sharing mechanism that empowers the users of the network through blockchain technology. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
-* IoT smart locking device interaction in sharing economy. When you pay the smart lock it will give you access, the system will take care of everything automatically.
+OkeyDokey is IoT smart lock system powered by blockchain technology, featuring smart contract embedded smart locks to enable fully secured and automated rental experience. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
+
+* IoT smart locking device interaction for more efficient rental process. When you pay the smart lock it will give you access, the system will take care of everything automatically.
 * Low fee covering automated rental process: booking, payment, automated time-based access
 * Incentivized review system: community incentives for creators and curators of review content.
 
