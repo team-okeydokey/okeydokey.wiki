@@ -328,7 +328,6 @@ Dr. Bong Lee graduated from Stanford and worked for 12 years at New York Univers
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokdistribute.png)
 
 * 600,000,000 tokens distributed for public sale to develop user network 
-   * 600,000,000 for reservation, pre and public sale event
 * 200,000,000 tokens allocated as company reserve for future use when needed
 * 200,000,000 tokens allocated under OkeyDokey team and advisors
 
