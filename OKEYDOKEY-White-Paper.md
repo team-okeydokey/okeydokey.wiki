@@ -53,7 +53,7 @@ Interoperability of IoT smart lock devices means building a single global ecosys
 
 OkeyDokey turns what is now "Intranet of Things" into "Internet of Things." Any listings with smart locks that is connect to the OkeyDokey Ecosystem will be ubiquitously available to any application that is built on top of Ethereum blockchain.
 
-### Well Curated Reviews for Transaction Assurance
+### Curated Reviews for Booking Assurance
 Well curated reviews provide certain amount of assurance for the users when making reservations. Nevertheless, the creator of these reviews are not really incentivize although the provide millions of dollars in value to a platform.
 
 Let’s assume there is an incentivized review system that also empowers the users of the network. OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. OkeyDokey accurately and transparently rewards an unbounded number of individuals who make subjective contributions to its community by employing a fair accounting system reflecting user contribution.
@@ -76,7 +76,7 @@ Characteristics of blockchain can be simply described as the following.
 
 Due to these factors, no one needs to have faith or trust in another party, hence creating a trustless environment.
 
-Blockchains can be thought of as a decentralized system that cannot be manipulated and is there to empower the users of the system. Implementing IoT smart locks on top of blockchain network streamlines the process by automating booking, payment and access to physical objects. Furthermore, it addresses the issue of identity, which provides security to peer-to-peer transactions.
+Blockchain can be thought of as a decentralized system that cannot be manipulated and is there to empower the users of the system. Implementing IoT smart locks on top of blockchain network streamlines the process by automating booking, payment and access to physical objects. Furthermore, it addresses the issue of identity, which provides security to peer-to-peer transactions.
 
 Deploying smart contract embedded IoT based smart locks on top of blockchain network will eliminate any unnecessary cost of operation, loss of control over privacy, and provide security through identification of connected smart devices. This notion is captured by the idea of a decentralized applications and it extends this concept to connecting the physical world functions in operating peer-to-peer transactions.
 
@@ -95,11 +95,11 @@ Decentralized peer-to-peer transaction in principle is about providing direct tr
 ### Lack of Interoperability
 The Internet of Things (IoT) has promised a future where everything gets connected. Nevertheless, IoT has essentially become a collection of isolated and vertical silos, in other words, “Intranet of Things” which is not interoperable with each other.
 
-### Lack of Trust and Security Between Parties
+### Lack of Trust and Security between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
 
-### Current Review System is not Helpful
-When renting or buying a product reviews serve to provide assurance to the consumers of the product and services. Nevertheless, review systems implemented in many platforms today mostly provide good opinions favoring the suppliers. First, it is due businesses paying like advertisements the customers or bloggers to write good reviews for them. Second, in peer-to-peer reviews between hosts and guest, reviews are not very honest due to the fear of the counter-party giving bad ratings, hence both giving each other good ratings, which doesn't provide true assurance value for the users.
+### Lack of Truth in Reviews
+When renting or buying a product reviews serve to provide assurance to the consumers of the product and services. Nevertheless, review systems implemented in many platforms today mostly provide good opinions favoring the suppliers. First, it is due businesses paying like advertisements the customers or bloggers to write good reviews for them. Second, in peer-to-peer reviews system, peers trade high ratings with each other rather than providing honest review, which in return doesn't provide assurance value for the users.
 
 # OkeyDokey Platform Value Proposition
 OkeyDokey is IoT smart lock system powered by blockchain technology, featuring smart contract embedded smart locks to enable fully secured and automated rental experience. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
@@ -130,7 +130,7 @@ Booking transaction is confirmed when the guest requests and books through OkeyD
 ### Interoperability Across All Physical Objects and Platforms 
 OkeyDokey provides security, identity, coordination and privacy accross millions of devices by making them autonomous. OkeyDokey also turns what is now "Intranet of Things" into "Internet of Things." Any listings with smart locks that is connect to the OkeyDokey Ecosystem will be ubiquitously available and synchronized to any application that is built on top of Ethereum blockchain.
 
-Smart locks can be implemented to basically any objects for rent that needs locking mechanism. From accommodations such as apartments, single-family homes, offices, hotels, and B&Bs to transportations such as car sharing applications and rentals, and even self-driving vehicles in the future, smart locks will provide additional security and trust in terms of identification.
+Smart locks can be implemented to basically any objects for rent that needs locking mechanism. From accommodations such as apartments, single-family homes, offices, hotels, and B&Bs to transportations such as car sharing applications and rentals, and even self-driving vehicles in the future. Integration of smart locks to the blockchain network will breaks the boundaries of vertical silos and allow barrier-less transfer of data across platforms. Furthermore, such integration will provide ubiquitous utilization of physical objects across all applications built on top of Ethereum blockchain. 
 
 ## Incentivized Review and Rating
 OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. A single vote provides little curation value, but billions of votes is very effective curation. Because every user looking to reserve a room can benefit from well curated reviews, everyone should pay. In OkeyDokey any individual should be paid for everything they do that brings value back to the ecosystem, in this case, curated reviews. Through Furthermore, along with economic incentives provided by the community, proper mechanism is implemented to find out for certain which user contributions bring value to the network and which ones don’t.[4]
