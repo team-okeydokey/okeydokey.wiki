@@ -1,13 +1,4 @@
-# 1. Disclaimer
-This paper is for information purposes only and is not a statement of future intent. OkeyDokey makes no warranties or representations as to the successful launch of the token sale, or achievement of any other activities noted in this paper, and disclaims any warranties implied by law or otherwise, to the extent permitted by law. No person is entitled to rely on the contents of this paper or any inferences drawn from it, including in relation to any interactions with OkeyDokey, the token sale or the technologies mentioned in this paper. OkeyDokey disclaims all liability for any loss or damage of whatsoever kind (whether foreseeable or not) which may arise from any person acting on any information and opinions relating to OkeyDokey or the token sale contained in this paper or any information which is made available in connection with any further enquiries, notwithstanding any negligence, default or lack of care. Whilst every effort is made to ensure that statements of facts made in this paper are accurate, all estimates, projections, forecasts, prospects, expressions of opinion and other subjective judgments contained in this paper are based on assumptions considered to be reasonable as of the date of the document in which they are contained and must not be construed as a representation that the matters referred to therein will occur. Any plans, projections or forecasts mentioned in this paper may not be achieved due to multiple risk factors including without limitation defects in technology developments, legal or regulatory exposure, market volatility, sector volatility, corporate actions, or the unavailability of complete and accurate information. 
-
-All token sale information contained in this document is intended to be indicative only and is not a statement of OkeyDokey's intentions. Any such information may be varied by OkeyDokey prior to the Token Sale. If so, any new documentation will supersede this document and be available at okeydokey.network. The terms and conditions of the token sale will also be set out in a comprehensive information memorandum prior to the time of the token sale to ensure the highest levels of transparency, disclosure and compliance are maintained throughout OkeyDokey token sale event.
-
-|**This token generation event is not open to residents or citizens of the United States of America and People's Republic of China.**|
-| --- |
-
-
-# 2. Token Supply and Distribution
+# 1. Token Supply and Distribution
 | Total supply | 1,000,000,000 KEY Tokens |
 | --- | --- |
 | Rate | 1 ETH = 40,000 KEY |
@@ -41,7 +32,7 @@ KEY Tokens sold during the token sale will be used to fund toward development an
 
 OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale.
 
-# 4. Token Sale
+# 2. Token Sale
 OkeyDokey will perform token sale in the following schedule. All participants in the token sale will be offered a discount in the following manner.
 
 | Event | Time | Tokens for Sale | Bonus |
@@ -52,6 +43,15 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 
 Only Ether will be accepted as payment for the sale. All purchases of KEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
 
-# 5. Distribution of KEY Tokens
+# 3. Distribution of KEY Tokens
 The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, KEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
 purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of KEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
+
+# 4. Disclaimer
+
+|**This token generation event is not open to residents or citizens of the United States of America and People's Republic of China.**|
+| --- |
+
+This paper is for information purposes only and is not a statement of future intent. OkeyDokey makes no warranties or representations as to the successful launch of the token sale, or achievement of any other activities noted in this paper, and disclaims any warranties implied by law or otherwise, to the extent permitted by law. No person is entitled to rely on the contents of this paper or any inferences drawn from it, including in relation to any interactions with OkeyDokey, the token sale or the technologies mentioned in this paper. OkeyDokey disclaims all liability for any loss or damage of whatsoever kind (whether foreseeable or not) which may arise from any person acting on any information and opinions relating to OkeyDokey or the token sale contained in this paper or any information which is made available in connection with any further enquiries, notwithstanding any negligence, default or lack of care. Whilst every effort is made to ensure that statements of facts made in this paper are accurate, all estimates, projections, forecasts, prospects, expressions of opinion and other subjective judgments contained in this paper are based on assumptions considered to be reasonable as of the date of the document in which they are contained and must not be construed as a representation that the matters referred to therein will occur. Any plans, projections or forecasts mentioned in this paper may not be achieved due to multiple risk factors including without limitation defects in technology developments, legal or regulatory exposure, market volatility, sector volatility, corporate actions, or the unavailability of complete and accurate information. 
+
+All token sale information contained in this document is intended to be indicative only and is not a statement of OkeyDokey's intentions. Any such information may be varied by OkeyDokey prior to the Token Sale. If so, any new documentation will supersede this document and be available at okeydokey.network. The terms and conditions of the token sale will also be set out in a comprehensive information memorandum prior to the time of the token sale to ensure the highest levels of transparency, disclosure and compliance are maintained throughout OkeyDokey token sale event.
