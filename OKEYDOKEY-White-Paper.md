@@ -12,7 +12,7 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
   * [Actors](#actors)
   * [Low Fee Structure](#low-fee-structure)
-  * [Benefits of IoT and Blockchain](#benefits of IoT and Blockchain)
+  * [Benefits of IoT and Blockchain](#benefits-of-iot-and-blockchain)
     * [IoT Smart Lock Based Access Control](#iot-smart-lock-based-access-control)
     * [Interoperability Across All Physical Objects and Platforms](#interoperability-across-all-physical-objects-and-platforms)
   * [Incentivized Review and Rating](#incentivized-review-and-rating)
