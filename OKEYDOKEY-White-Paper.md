@@ -1,5 +1,5 @@
 # **OKEYDOKEY**
-OkeyDokey is IoT smart lock operating system powered by blockchain technology. It features smart contract to enable fully secured and automated rental experience. 
+OkeyDokey is IoT smart device operating system powered by blockchain technology, featuring smart contracts to enable fully secured automation of transacting physical objects. 
 
 OkeyDokey in principle is a system for granting access via blockchain integrated smart locks for rental of physical objects. For example, when a guest pays smart lock directly, it grants time based access to homes, cars, offices, bikes, drones, etc., bypassing financial institutions, currency denominations and any unnecessary cost involved in process of booking, payment, and rental service management and operations. 
 
@@ -12,9 +12,9 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
   * [Actors](#actors)
   * [Low Fee Structure](#low-fee-structure)
-  * [IoT Integration in Sharing Economy](#iot-integration-in-sharing-economy)
+  * [Benefits of IoT and Blockchain](#benefits of IoT and Blockchain)
     * [IoT Smart Lock Based Access Control](#iot-smart-lock-based-access-control)
-    * [Smart Lock Applications](#smart-lock-applications)
+    * [Interoperability Across All Physical Objects and Platforms](#interoperability-across-all-physical-objects-and-platforms)
   * [Incentivized Review and Rating](#incentivized-review-and-rating)
   * [Arbitration for Dispute Resolution](#arbitration-for-dispute-resolution)
 * [Technical Overview](#technical-overview)
@@ -43,9 +43,15 @@ Blockchain is an immutable digital ledger of economic transactions. It’s a glo
 ### IoT Smart Lock and Blockchain Interaction
 Internet has allowed rental access to prosper globally via communication. Blockchain is now allowing us to transfer money over the internet without the need of intermediaries. Yet, blockchain itself does not guarantee reliable access to a physical object because these objects are not connected to the internet and therefore, are not direct part of the transaction. It neglects security, identity, coordination and even privacy issues across physical objects.
 
-OkeyDokey integrates blockchain and Internet of Things to enable transfer of digital money directly to smart locks, in return, granting an access to a physical object. This system features smart contract embedded smart devices to provide security, identity, coordination and privacy when granting access to millions of physical objects and enable fully secured environment for automated rental experience. 
+OkeyDokey integrates blockchain and Internet of Things to enable transfer of digital money directly to smart locks, in return, granting an access to a physical object. This system features smart contract embedded smart devices to provide security, identity, coordination and privacy when granting access to millions of physical objects and enable fully secured environment for automated rental experience.
 
+#### Cost Saving
 OkeyDokey system gives connected devices an identity and the ability to receive payments, enter into complex agreements and transact eliminating any unjustified benefits of intermediaries, leading to cost savings. For example, guest will be able to pay directly to smart locks. Once transaction has been made, smart lock will automatically grant time based access to homes, cars, offices, bikes, drones, etc. Smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it. Providing security and automation, and removal of unnecessary cost will revolutionize the sharing economy experience.
+
+#### Interoperability
+Interoperability of IoT smart lock devices means building a single global ecosystem of Things that communicate with each other seamlessly and it is becoming possible with blockchain technology. The Internet of Things (IoT) has promised a future where everything gets connected. Unfortunately, IoT has essentially become a collection of isolated silos where data and access to the smart devices are controlled and cannot be shared, creating "Intranet of Things" rather than "Internet of Things."
+
+OkeyDokey turns what is now "Intranet of Things" into "Internet of Things." Any listings with smart locks that is connect to the OkeyDokey Ecosystem will be ubiquitously available to any application that is built on top of Ethereum blockchain.
 
 ### Well Curated Reviews for Transaction Assurance
 Well curated reviews provide certain amount of assurance for the users when making reservations. Nevertheless, the creator of these reviews are not really incentivize although the provide millions of dollars in value to a platform.
@@ -53,7 +59,7 @@ Well curated reviews provide certain amount of assurance for the users when maki
 Let’s assume there is an incentivized review system that also empowers the users of the network. OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. OkeyDokey accurately and transparently rewards an unbounded number of individuals who make subjective contributions to its community by employing a fair accounting system reflecting user contribution.
 
 ### OkeyDokey Token Utility
-KEY Token mainly serves as a usage token that gives access to users to participate in sharing of physical assets. KEY Token is what operates the smart contracts that confirm identities, gives access, and even settle security deposits when disputes arise.
+KEY Token mainly serves as a usage token that gives access to users to participate in sharing of physical assets. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
 
 KEY Tokens also serve as work tokens. OkeyDokey’s incentivized review system is unlike any other review system. OkeyDokey’s incentivized review and curation mechanism is described by the community providing incentive for users that are bringing booking assurance value for the users of the ecosystem.
  
@@ -84,22 +90,16 @@ For now, AirBnB hosts still have to clean their rental units (or pay another per
 
 ## Current Problems
 ### Unnecessary cost of booking, payment, and granting access process
-Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Nevertheless, blockchain makes these processes unnecessary, furthermore, by applying IoT smart devices on top of the blockchain network, physical objects can now be controlled directly with smart contracts. In other words, when you pay the smart lock, it will grant time-based access. We are in a stage where there is a real potential to reduce the unnecessary cost of transacting and efficiently managing and operating rental services.
+Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Blockchain makes these processes unnecessary, furthermore, by applying IoT smart devices on top of the blockchain network, physical objects can now be controlled directly with smart contracts. In other words, when you pay the smart lock, it will grant time-based access. We are in a stage where there is a real potential to reduce the unnecessary cost of transacting and efficiently managing and operating physical objects.
 
 ### Lack of Interoperability
-The Internet of Things (IoT) has promised a future where everything gets connected. Unfortunately, building a single global ecosystem of Things that communicate with each other
-seamlessly is virtually impossible today. The reason is that the IoT is essentially a collection of
-isolated “Intranets of Things”, also referred to as “vertical silos”, which cannot easily and efficiently
-interact with each other. Smart cities are perhaps the most striking examples of this problem since
-they comprise a wide range of stakeholders and service providers who must work together, including
-urban planners, financial organisations, public and private service providers, telecommunication
-providers, industries, citizens, and so forth.
+The Internet of Things (IoT) has promised a future where everything gets connected. Nevertheless, IoT has essentially become a collection of isolated and vertical silos, in other words, “Intranet of Things” which is not interoperable with each other.
 
 ### Lack of Trust and Security Between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
 
 ### Current Review System is not Helpful
-When renting or buying a product reviews serve to provide assurance to the consumers of the product and services. Nevertheless, review systems implemented in many platforms today mostly provide good opinions favoring the suppliers. First, it is due businesses paying like advertisements the customers or bloggers to write good reviews for them. Second, in peer-to-peer reviews between hosts and guest, reviews are not very honest due to the fear of the counter-party giving bad ratings, hence both giving each other good ratings, which doesn't really help in improving the ecosystem.
+When renting or buying a product reviews serve to provide assurance to the consumers of the product and services. Nevertheless, review systems implemented in many platforms today mostly provide good opinions favoring the suppliers. First, it is due businesses paying like advertisements the customers or bloggers to write good reviews for them. Second, in peer-to-peer reviews between hosts and guest, reviews are not very honest due to the fear of the counter-party giving bad ratings, hence both giving each other good ratings, which doesn't provide true assurance value for the users.
 
 # OkeyDokey Platform Value Proposition
 OkeyDokey is IoT smart lock system powered by blockchain technology, featuring smart contract embedded smart locks to enable fully secured and automated rental experience. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
@@ -116,20 +116,21 @@ IoT Smart Device : Users can register their IoT smart lock installed homes, cars
 Guests : Users can register as a guest on the platform to rent homes, cars, bikes, etc. The guest must always use supported cryptocurrency or KEY Tokens to make booking transactions.
 
 ## Low Fee Structure
-OkeyDokey will only be charging 2.9% service fee. This is made possible through smart contracts automating transactions that bypass financial institutions and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
+OkeyDokey will only be charging 1.5 - 2.9% service fee. This is made possible through smart contracts automating transactions that bypass financial institutions and currency denominations. As the OkeyDokey token is used for all transactions, there are no foreign transaction fees or currency conversion fees, and all savings are passed back to the hosts and guests holding the token. Furthermore, it will ensure a stable development of the platform, assist in marketing programs to attract new users and increase the loyalty of existing users.
 
 ### Commission Distribution in OkeyDokey Ecosystem
 80% of the commission will cover for research and development, marketing and sales, employee salaries and incentives and supporting existing OkeyDokey Ecosystem. 20% of the commission will be accumulated in the ecosystem stabilization fund, due to volatility of the market during the early stages.
 
-## IoT Integration in Sharing Economy
+## Benefits of IoT and Blockchain
 ### IoT Smart Lock Based Access Control
 In order to provide additional security in transaction for guest and the host, smart contract integrated smart locks should be utilized. Each smart lock identification is registered with OkeyDokey and device’s terms are signed on the smart contract. This system provides assurance to guest that the host’s room actually exist. For hosts, smart locks provide more freedom and efficiency in managing rooms.
  
 Booking transaction is confirmed when the guest requests and books through OkeyDokey user interface. Identification of both parties are authenticated in the blockchain. Once the transaction is confirmed, guests will be able to unlock the smart lock for the duration of his or her reservation via smartphone application.
 
-### Smart Lock Applications
-OkeyDokey provides security, identity, coordination and privacy accross millions of devices by making them autonomous. OkeyDokey gives connected devices an identity and the ability to receive payments, enter into complex agreements and transact eliminating unjustified benefits of the intermediaries, leading to cost savings.
-Smart locks can be implemented to major sharing economy assets. From accommodations such as apartments, single-family homes, offices, hotels, and B&Bs to transportations such as car sharing applications and rentals, and even self-driving vehicles in the future, smart locks will provide additional security and trust in terms of identification.
+### Interoperability Across All Physical Objects and Platforms 
+OkeyDokey provides security, identity, coordination and privacy accross millions of devices by making them autonomous. OkeyDokey also turns what is now "Intranet of Things" into "Internet of Things." Any listings with smart locks that is connect to the OkeyDokey Ecosystem will be ubiquitously available and synchronized to any application that is built on top of Ethereum blockchain.
+
+Smart locks can be implemented to basically any objects for rent that needs locking mechanism. From accommodations such as apartments, single-family homes, offices, hotels, and B&Bs to transportations such as car sharing applications and rentals, and even self-driving vehicles in the future, smart locks will provide additional security and trust in terms of identification.
 
 ## Incentivized Review and Rating
 OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. A single vote provides little curation value, but billions of votes is very effective curation. Because every user looking to reserve a room can benefit from well curated reviews, everyone should pay. In OkeyDokey any individual should be paid for everything they do that brings value back to the ecosystem, in this case, curated reviews. Through Furthermore, along with economic incentives provided by the community, proper mechanism is implemented to find out for certain which user contributions bring value to the network and which ones don’t.[4]
@@ -144,7 +145,8 @@ Any offline/off-chain exchange of physical goods and services needs a system to 
 
 OkeyDokey maintains the standard web frontend/smart contract backend structure of a decentralized application.  For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. The OkeyDokey team decided that, at its current state, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the first time user experience. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore we opted to connect to a public ethereum node to communicate with the Ethereum mainnet. The team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client in our DApp, OkeyDokey will offer the option to run a local node.
 
-There are certain trade-offs involved in relying on public nodes. Public nodes often do not provide (for good reason, since it would not make sense to hand over our users’ private keys to centralized public nodes) security-sensitive functionalities. One such limitation is the ability to sign transactions. The Okeydokey team will release a Javascript library, OKDKjs, along with the reference OkeyDokey DApp. The Javascript library serves two purposes: first, features limited by the aforementioned limitations in public nodes will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. The second purpose of the library is to provide an API endpoint for third party developers to engage in development in the OkeyDokey ecosystem. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.  
+There are certain trade-offs involved in relying on public nodes. Public nodes often do not provide (for good reason, since it would not make sense to hand over our users’ private keys to centralized public nodes) security-sensitive functionalities. One such limitation is the ability to sign transactions. The Okeydokey team will release a Javascript library, OKDKjs, along with the reference OkeyDokey DApp. The Javascript library serves two purposes: first, features limited by the aforementioned limitations in public nodes will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. The second purpose of the library is to provide an API endpoint for third party developers to engage in development in the OkeyDokey ecosystem. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.
+  
 To utilize the Javascript system stack, the OkeyDokey team chose to implement our mobile client using Facebook’s React Native framework.
 
 ## Smart Contracts as Databases
