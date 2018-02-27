@@ -1,13 +1,13 @@
 # **OKEYDOKEY**
-OkeyDokey is IoT smart lock system powered by blockchain technology. It features smart contract embedded smart locks to enable fully secured automated rental experience. 
+OkeyDokey is IoT smart lock operating system powered by blockchain technology. It features smart contract to enable fully secured and automated rental experience. 
 
 OkeyDokey in principle is a system for granting access via blockchain integrated smart locks for rental of physical objects. For example, when a guest pays smart lock directly, it grants time based access to homes, cars, offices, bikes, drones, etc., bypassing financial institutions, currency denominations and any unnecessary cost involved in process of booking, payment, and rental service management and operations. 
 
 # Contents
 * [Summary](#summary)
 * [Motive](#motive)
-  * [Is IoT Smart Lock and Blockchain a Game Changer](#is-iot-smart-lock-and-blockchain-a-game-changer)
-  * [Market Analysis](#market-analysis)
+  * [Is IoT and Blockchain a Game Changer](#is-iot-and-blockchain-a-game-changer)
+  * [Industry Analysis](#industry-analysis)
   * [Current Problems](#current-problems)
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
   * [Actors](#actors)
@@ -47,7 +47,7 @@ OkeyDokey integrates blockchain and Internet of Things to enable transfer of dig
 
 OkeyDokey system gives connected devices an identity and the ability to receive payments, enter into complex agreements and transact eliminating any unjustified benefits of intermediaries, leading to cost savings. For example, guest will be able to pay directly to smart locks. Once transaction has been made, smart lock will automatically grant time based access to homes, cars, offices, bikes, drones, etc. Smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it. Providing security and automation, and removal of unnecessary cost will revolutionize the sharing economy experience.
 
-### Well curated review system
+### Well Curated Reviews for Transaction Assurance
 Well curated reviews provide certain amount of assurance for the users when making reservations. Nevertheless, the creator of these reviews are not really incentivize although the provide millions of dollars in value to a platform.
 
 Let’s assume there is an incentivized review system that also empowers the users of the network. OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. OkeyDokey accurately and transparently rewards an unbounded number of individuals who make subjective contributions to its community by employing a fair accounting system reflecting user contribution.
@@ -60,7 +60,7 @@ KEY Tokens also serve as work tokens. OkeyDokey’s incentivized review system i
 This token system works to better align the incentives of the individual users with the overall value of the network. OkeyDokey’s vision is to create a sustainable ecosystem to provide more efficient ways for all users to engaged in activities of sharing economy through IoT and blockchain technology.
 
 # Motive
-## Is IoT Smart Lock and Blockchain a Game Changer
+## Is IoT and Blockchain a Game Changer
 The blockchain is an immutable distribute ledger of economic transactions that can be programmed to record not just financial transactions but virtually everything of value.[1] Blockchain technology is decentralized by design. It’s a global network of computers managing a single source of truth ledger/database by storing blocks of information that can be viewed transparently by all computers within the network, and any individual or group that is willing to tamper with the ledger will be disincentivized due to shear economic loss when performing such tasks.
 
 Characteristics of blockchain can be simply described as the following.
@@ -74,28 +74,32 @@ Blockchains can be thought of as a decentralized system that cannot be manipulat
 
 Deploying smart contract embedded IoT based smart locks on top of blockchain network will eliminate any unnecessary cost of operation, loss of control over privacy, and provide security through identification of connected smart devices. This notion is captured by the idea of a decentralized applications and it extends this concept to connecting the physical world functions in operating peer-to-peer transactions.
 
-## Market Analysis
-### Market
-Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. By 2025, sharing economy market will grow to $335 billion US Dollars.[2]
+## Industry Analysis
+### IoT will Change the Landscape of P2P Transaction of Physical Objects.
+Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [2–3]. This evolution opens up the way for new applications that leverage ubiquitous connectivity and analytics in a wide range of sectors (e.g., transportation, energy, manufacturing, healthcare, cities, etc.), as well as innovation and business models that reduce costs for societies, foster a sustainable economic growth, and improve the quality of user-oriented services.
 
-### Projected Compound Annual Growth Rate CAGR
-In the sharing economy, peer-to-peer (P2P) accommodation and car sharing services have been among the fastest-growing sectors. These two sharing economy sectors have been growing much faster than any traditional rental sectors with CAGR of 29%. Moreover, China has witnessed explosive growth in its sharing economy, whose market trade volume topped 3.45 trillion yuan ($501 billion) in 2016.[3]
-
-### IoT Smart Locks Will Change and Shape the Landscape of Sharing Economy
-Today, sharing economy platforms use smartphone and web applications to communicate between the service provider, the platform, and the customer. Recent developments through internet of things devices, smartphones could communicate directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it.
+Today, sharing is becoming more ubiquitous through utilization of smartphone and web applications to communicate between the service provider, the platform, and the customer. Recent development includes smartphones communicating directly with smart devices that help provide the services without the involvement of the owner of the physical asset be present to manage or operate it.
 
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
 ## Current Problems
-
 ### Unnecessary cost of booking, payment, and granting access process
 Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Nevertheless, blockchain makes these processes unnecessary, furthermore, by applying IoT smart devices on top of the blockchain network, physical objects can now be controlled directly with smart contracts. In other words, when you pay the smart lock, it will grant time-based access. We are in a stage where there is a real potential to reduce the unnecessary cost of transacting and efficiently managing and operating rental services.
+
+### Lack of Interoperability
+The Internet of Things (IoT) has promised a future where everything gets connected. Unfortunately, building a single global ecosystem of Things that communicate with each other
+seamlessly is virtually impossible today. The reason is that the IoT is essentially a collection of
+isolated “Intranets of Things”, also referred to as “vertical silos”, which cannot easily and efficiently
+interact with each other. Smart cities are perhaps the most striking examples of this problem since
+they comprise a wide range of stakeholders and service providers who must work together, including
+urban planners, financial organisations, public and private service providers, telecommunication
+providers, industries, citizens, and so forth.
 
 ### Lack of Trust and Security Between Parties
 In the eyes of most booking platform users, intermediaries are trustworthy, especially with verified accounts, insurance policies & peer-to-peer reviews to ensure hosts and guests can trust one another. Peer-to-peer reviews tend to be falsely positive because individuals are aware they themselves are being reviewed. Furthermore, with the recent increase in online scammers, and in the midst of wavering trust, many service providers have gone out its way to acquire background checking companies, ultimately increasing cost to its operations.
 
-### Value of Review is Under-appreciated
-Value of all user contributions toward reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. However, there has yet to be a platform service where users who create and curate the review contents are incentivized in any form. 
+### Current Review System is not Helpful
+When renting or buying a product reviews serve to provide assurance to the consumers of the product and services. Nevertheless, review systems implemented in many platforms today mostly provide good opinions favoring the suppliers. First, it is due businesses paying like advertisements the customers or bloggers to write good reviews for them. Second, in peer-to-peer reviews between hosts and guest, reviews are not very honest due to the fear of the counter-party giving bad ratings, hence both giving each other good ratings, which doesn't really help in improving the ecosystem.
 
 # OkeyDokey Platform Value Proposition
 OkeyDokey is IoT smart lock system powered by blockchain technology, featuring smart contract embedded smart locks to enable fully secured and automated rental experience. Following are the highlights of user benefits provided by OkeyDokey ecosystem.
@@ -107,7 +111,7 @@ OkeyDokey is IoT smart lock system powered by blockchain technology, featuring s
 OkeyDokey platform is run by multiple smart contracts that operate autonomously in Ethereum blockchain network to bring frictionless, low-cost and secure transactions to its users.
 
 ## Actors
-Hosts (IoT Smart Access Device) : Users can register as hosts to list homes, cars, bikes, etc. on the platform. The host must be reviewed and approved, before he or she can list and sell on the platform. 
+IoT Smart Device : Users can register their IoT smart lock installed homes, cars, bikes, etc. on the platform. The host must be reviewed and approved, before he or she can list and sell on the platform. 
 
 Guests : Users can register as a guest on the platform to rent homes, cars, bikes, etc. The guest must always use supported cryptocurrency or KEY Tokens to make booking transactions.
 
