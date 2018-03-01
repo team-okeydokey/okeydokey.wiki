@@ -1,5 +1,5 @@
 # **OKEYDOKEY**
-OkeyDokey is IoT smart lock operating system powered by blockchain technology, featuring smart contracts controlled smart locks to secure and automate renting of physical object.
+IoT smart lock operating system powered by blockchain technology, featuring smart contract controlled smart locks to enable secured and automated sharing of physical objects.
 
 OkeyDokey in principle is a system for granting access via blockchain integrated smart locks for rental of physical objects. For example, when a guest pays smart lock directly, it grants time based access to homes, cars, offices, bikes, drones, etc., bypassing financial institutions, currency denominations and any unnecessary cost involved in process of booking, payment, and rental service management and operations. 
 
@@ -300,16 +300,16 @@ Former CEO of Samsung Engineering and CEO of Samsung C&T Co., Ltd.
 
 ## Team
 #### Chang-Yong Boo
-Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as business development manager for Zero Energy Design Group in South Korea. He then pursued his entrepreneurship with Dr. Bong Lee as a co-founder of Villim, a service that activates automated home sharing access through IoT smart locks. With this resource in hand, Chang-Yong and the development team is currently pursuing onto tackle on the idea of enhancing the peer-to-peer sharing economy through IoT and blockchain technology. 
+Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as business development manager for architecture/construction firm in South Korea. He pursued his entrepreneurship career with Dr. Bong Lee as a co-founder of Villim, a service that activates automated home sharing access through IoT smart locks. With this resource in hand, he and the development team is integrating blockchain technology for OkeyDokey development. 
 
 #### Ryan Park
-Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Ryan was a lead software engineer for Villim as well as a software developer for Carnegie Mellon University Center for Machine Learning and Health. He was also a researcher at WiseLab at Carnegie Mellon University and worked on OpenChirp project, a LoRa LPWAN management framework. Ryan is the lead embedded systems developer OkeyDokey.
+Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Having comprehensive knowledge about web technologies, Ryan has worked as lead software engineer for Villim and researcher at Carnegie Mellon University Center for Machine Learning and Health, where he worked on various web applications ranging from social network to commercial applications. He was also an embedded systems researcher at WiseLab at Carnegie Mellon University and worked on a LoRaWan project. Currently, he is blockchain/web engineer at OkeyDokey.
 
 #### Seongmin Park
-Seongmin has majored in Electrical and Computer Engineering at Carnegie Mellon University. He has worked as software engineer for Villim, developing front-end user application interface for Android and iOS. Seongmin is also a self-taught blockchain engineer. He has developed small mining rigs for mining Bitcoin and Ethereum, and currently is the lead blockchain developer for OkeyDokey.
+Seongmin is a smart contract developer. He oversees OkeyDokey’s backend, from smart contracts to developer APIs. He is also responsible for the mobile client of OkeyDokey, thanks to his past experiences as a mobile developer. Seongmin majored in Electrical and Computer Engineering at Carnegie Mellon University.
 
 #### David Song
-Seongmin has majored in Computer Science at Carnegie Mellon University. Along with Seongmin, his roommate at Carnegie Mellon University, David first got into crypto-space by mining for Bitcoins and Ethereum. David is in charge of security, enhancing encryption and data hashing for IoT devices that will be integrated into OkeyDokey platform/network.
+David has majored in Computer Science at Carnegie Mellon University. David is in charge of security, enhancing encryption of hash algorithms which IoT devices can securely send messages between them.
 
 ## Adivisors
 #### Robin Chase
