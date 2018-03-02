@@ -8,6 +8,7 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
 * [Motive](#motive)
   * [Is IoT and Blockchain a Game Changer](#is-iot-and-blockchain-a-game-changer)
   * [Industry Analysis](#industry-analysis)
+  * [Market Analysis](#market-analysis)
   * [Current Problems](#current-problems)
 * [OkeyDokey Platform Value Proposition](#okeydokey-platform-value-proposition)
   * [Actors](#actors)
@@ -17,6 +18,7 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
     * [Interoperability Across All Physical Objects and Platforms](#interoperability-across-all-physical-objects-and-platforms)
   * [Incentivized Review and Rating](#incentivized-review-and-rating)
   * [Arbitration for Dispute Resolution](#arbitration-for-dispute-resolution)
+* [Business Implementation](#business-implementation)
 * [Technical Overview](#technical-overview)
   * [System Architecture](#system-architecture)
   * [Smart Contracts as Databases](#smart-contracts-as-databases)
@@ -88,6 +90,12 @@ Today, sharing is becoming more ubiquitous through utilization of smartphone and
 
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
+## Market Analsysis
+### Accomodations and Co-Living Apartments
+### Car Sharing and Rentals
+### Co-Working Spaces
+### Bike Industry
+
 ## Current Problems
 ### Unnecessary cost of booking, payment, and granting access process
 Decentralized peer-to-peer transaction in principle is about providing direct transaction between parties. While internet provides communication and functionalities to book, pay, and manage access, it requires involvement of numerous intermediaries to perform and secure these tasks, which increases cost. Blockchain makes these processes unnecessary, furthermore, by applying IoT smart devices on top of the blockchain network, physical objects can now be controlled directly with smart contracts. In other words, when you pay the smart lock, it will grant time-based access. We are in a stage where there is a real potential to reduce the unnecessary cost of transacting and efficiently managing and operating physical objects.
@@ -137,6 +145,14 @@ OkeyDokey recognizes that the value of all user contributions of reviews and rat
 
 ## Arbitration for Dispute Resolution
 Any offline/off-chain exchange of physical goods and services needs a system to mitigate misbehavior. OkeyDokey’s arbitration protocol will acts as the hub for dispute resolution. Participants of arbitration will stake KEY Tokens to the arbitration protocol contract in order to participate in the arbitration network. Arbitration smart contracts will give parties who might have a conflict over the terms of off-chain contract fulfillment an opportunity to have impartial jurors from across the global Ethereum Network weigh evidence, vote, and select a resolution to be carried out by the contract.
+
+# Business Implementation
+## Partnership
+### Lock Manufacturer
+### Accomodations and Co-Living Apartments
+### Car Sharing and Rentals
+### Co-Working Spaces
+### Bike Industry
 
 # Technical Overview
 ## System Architecture 
