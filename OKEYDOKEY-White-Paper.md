@@ -18,7 +18,6 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
     * [Interoperability Across All Physical Objects and Platforms](#interoperability-across-all-physical-objects-and-platforms)
   * [Incentivized Review and Rating](#incentivized-review-and-rating)
   * [Arbitration for Dispute Resolution](#arbitration-for-dispute-resolution)
-* [Business Implementation](#business-implementation)
 * [Technical Overview](#technical-overview)
   * [System Architecture](#system-architecture)
   * [Smart Contracts as Databases](#smart-contracts-as-databases)
@@ -90,11 +89,13 @@ Today, sharing is becoming more ubiquitous through utilization of smartphone and
 
 For now, AirBnB hosts still have to clean their rental units (or pay another person to do so) and Uber drivers still need to be behind the wheel. As more physical assets come online by integrating as IoT smart devices, and artificial intelligence achieves greater sophistication, these interactions will likely become unnecessary, allowing for seamless sharing and more freedom on the part of the owner of shareable physical asset such as homes, cars, 3D printers, drones, etc. This will enable people to generate a passive income stream with assets they already own, either as a primary or secondary source of income.
 
-## Market Analsysis
-### Accomodations and Co-Living Apartments
-### Car Sharing and Rentals
-### Co-Working Spaces
-### Bike Industry
+## Market Analysis
+### Market
+Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a new sharing economy – one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. According to PwC. By 2025, sharing economy market will grow to $335 billion US Dollars.
+
+### Projected Compound Annual Growth Rate CAGR
+In the sharing economy, peer-to-peer (P2P) accommodation and car sharing services have been among the fastest-growing sectors. These two sharing economy sectors have been growing much faster than any traditional rental sectors with CAGR of 29%. Moreover, China has China has witnessed explosive growth in its sharing economy, whose market trade volume topped 3.45 trillion yuan ($501 billion) in 2016.
+
 
 ## Current Problems
 ### Unnecessary cost of booking, payment, and granting access process
@@ -145,14 +146,6 @@ OkeyDokey recognizes that the value of all user contributions of reviews and rat
 
 ## Arbitration for Dispute Resolution
 Any offline/off-chain exchange of physical goods and services needs a system to mitigate misbehavior. OkeyDokey’s arbitration protocol will acts as the hub for dispute resolution. Participants of arbitration will stake KEY Tokens to the arbitration protocol contract in order to participate in the arbitration network. Arbitration smart contracts will give parties who might have a conflict over the terms of off-chain contract fulfillment an opportunity to have impartial jurors from across the global Ethereum Network weigh evidence, vote, and select a resolution to be carried out by the contract.
-
-# Business Implementation
-## Partnership
-### Lock Manufacturer
-### Accomodations and Co-Living Apartments
-### Car Sharing and Rentals
-### Co-Working Spaces
-### Bike Industry
 
 # Technical Overview
 ## System Architecture 
