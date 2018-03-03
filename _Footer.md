@@ -7,6 +7,10 @@
 3. Perera, C., Zaslavsky, A., Christen, P., Georgakopoulos, D., Context Aware Computing for The Internet of
 Things, (IEEE Communication Survey Tutorrial, 2014) p16
 
-4. Steem White Paper, (August, 2017) p27
+4. “The Sharing Economy: Sizing the Revenue Opportunity”, PwC, 2014
 
-5. Clement Lesaege, Federico Ast, Kleros White Paper, (January, 2018) pp6-7
+5. James Pennington, “The numbers that make China the world’s largest sharing economy”, World Economic Forum, 25 June 2017 <https://www.weforum.org/agenda/2017/06/china-sharing-economy-in-numbers/>
+
+6. Steem White Paper, (August, 2017) p27
+
+7. Clement Lesaege, Federico Ast, Kleros White Paper, (January, 2018) pp6-7
