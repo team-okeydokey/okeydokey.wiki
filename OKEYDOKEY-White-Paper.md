@@ -149,7 +149,7 @@ OkeyDokey recognizes that the value of all user contributions of reviews and rat
 Any offline/off-chain exchange of physical goods and services needs a system to mitigate misbehavior. OkeyDokey’s arbitration protocol will acts as the hub for dispute resolution. Participants of arbitration will stake KEY Tokens to the arbitration protocol contract in order to participate in the arbitration network. Arbitration smart contracts will give parties who might have a conflict over the terms of off-chain contract fulfillment an opportunity to have impartial jurors from across the global Ethereum Network weigh evidence, vote, and select a resolution to be carried out by the contract.
 
 # Customer Acquisition Strategy
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/partnership.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/acquisition.png)
 
 # Technical Overview
 ## System Architecture 
