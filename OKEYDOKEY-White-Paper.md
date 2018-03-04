@@ -61,7 +61,7 @@ Well curated reviews provide certain amount of assurance for the users when maki
 Let’s assume there is an incentivized review system that also empowers the users of the network. OkeyDokey recognizes that the value of all user contributions of reviews and rating are essentially worth millions and even billions of dollars because these cumulation of reviews create very effective curation value for its users. OkeyDokey accurately and transparently rewards an unbounded number of individuals who make subjective contributions to its community by employing a fair accounting system reflecting user contribution.
 
 ### OkeyDokey Token Utility
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility.jpg)
 
 KEY Token mainly serves as a usage token that gives access to users to participate in sharing of physical assets. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
 
