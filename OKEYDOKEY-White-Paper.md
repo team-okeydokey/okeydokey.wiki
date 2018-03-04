@@ -151,6 +151,19 @@ Any offline/off-chain exchange of physical goods and services needs a system to 
 # Customer Acquisition Strategy
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/acquisition.png)
 
+OkeyDokey's smart lock integrated booking system provides value through lowered management and operations cost through automation and reduction of any unnecessary intermediary procedures in a booking-payment-access process. OkeyDokey will be providing blockchain based SaaS (software as a service) modules that integrates into existing platforms in order to provide cost effective and more efficient solutions for rental/sharing economy businesses and online travel agencies (OTAs) to provide better customer experience when going through booking, payment, and check-in process.
+
+Such value proposition will assist OkeyDokey in achieving strong partnerships with lock manufacturers, distributors, potential smart lock buyers i.e.) accommodation, office, car, bike rental/sharing businesses. Furthermore, OkeyDokey will form partnership with online travel agencies, such as Airbnb, Homeway, Expedia, etc. to promote better customer experience and acquire smart lock users. These partnerships will allow OkeyDokey to penetrate the market and acquire user to scale at a faster pace.
+
+### Lock OEM (Original Equipment Manufacturer) Partnership
+
+### Distribution Channel Partnership
+
+### Partnership with Online Rental/Sharing Economy Businesses
+
+### Partnership with OTAs
+
+
 # Technical Overview
 ## System Architecture 
 
