@@ -18,6 +18,7 @@ OkeyDokey in principle is a system for granting access via blockchain integrated
     * [Interoperability Across All Physical Objects and Platforms](#interoperability-across-all-physical-objects-and-platforms)
   * [Incentivized Review and Rating](#incentivized-review-and-rating)
   * [Arbitration for Dispute Resolution](#arbitration-for-dispute-resolution)
+* [Customer Acquisition Strategy](#customer-acquisition-strategy)
 * [Technical Overview](#technical-overview)
   * [System Architecture](#system-architecture)
   * [Smart Contracts as Databases](#smart-contracts-as-databases)
@@ -146,6 +147,9 @@ OkeyDokey recognizes that the value of all user contributions of reviews and rat
 
 ## Arbitration for Dispute Resolution
 Any offline/off-chain exchange of physical goods and services needs a system to mitigate misbehavior. OkeyDokey’s arbitration protocol will acts as the hub for dispute resolution. Participants of arbitration will stake KEY Tokens to the arbitration protocol contract in order to participate in the arbitration network. Arbitration smart contracts will give parties who might have a conflict over the terms of off-chain contract fulfillment an opportunity to have impartial jurors from across the global Ethereum Network weigh evidence, vote, and select a resolution to be carried out by the contract.
+
+# Customer Acquisition Strategy
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/partnership.png)
 
 # Technical Overview
 ## System Architecture 
