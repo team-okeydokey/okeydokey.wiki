@@ -1,7 +1,9 @@
 # **OKEYDOKEY**
-IoT smart device operating system powered by blockchain technology, featuring smart contract controlled smart locks to enable secured and automated sharing of physical objects.
+IoT based Smart Access System Powered by Blockchain Technology
 
-OkeyDokey in principle is a system for granting access via blockchain integrated smart locks for rental of physical objects. For example, when a guest pays smart lock directly, it grants time based access to homes, cars, offices, bikes, drones, etc., bypassing financial institutions, currency denominations and any unnecessary cost involved in process of booking, payment, and rental service management and operations. 
+Most of us tend to think people trying to open the door when we’re away want to steal stuff. OkeyDokey is trying to change that assumption, it is about letting the right people in at the right time through IoT based smart access system powered by blockchain technology.
+
+OkeyDokey in principle is a system for granting access via blockchain integrated smart locks. For example, when a guest pays smart lock directly, it grants time based access to homes, cars, offices, bikes, etc., bypassing financial institutions, currency denominations and any unnecessary cost involved in process of booking, payment, and access management.  
 
 # Contents
 * [Summary](#summary)
