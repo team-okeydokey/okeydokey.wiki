@@ -328,7 +328,7 @@ Former CEO of Samsung Engineering and CEO of Samsung C&T Co., Ltd.
 
 ## Team
 #### Chang-Yong Boo
-Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as business development manager for architecture/construction firm in South Korea. He pursued his entrepreneurship career with Dr. Bong Lee as a co-founder of Villim, a service that activates automated home sharing access through IoT smart locks. With this resource in hand, he and the development team is integrating blockchain technology for OkeyDokey development. 
+Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as a business development manager for Zero Energy Design Group, energy efficient systems integrated architecture design/consulting firm in South Korea. Chang-Yong, Ryan, Seongmin, and Dr. Bong Lee co-created IoT based smart lock management system, which was implemented in various Airbnb homes and GreenCar car sharing platform.
 
 #### Ryan Park
 Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Having comprehensive knowledge about web technologies, Ryan has worked as lead software engineer for Villim and researcher at Carnegie Mellon University Center for Machine Learning and Health, where he worked on various web applications ranging from social network to commercial applications. He was also an embedded systems researcher at WiseLab at Carnegie Mellon University and worked on a LoRaWan project. Currently, he is blockchain/web engineer at OkeyDokey.
@@ -342,10 +342,7 @@ David has majored in Computer Science at Carnegie Mellon University. David is in
 #### Ruiqi Wang
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
-## Advisors
-#### Robin Chase
-Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars. 
-
+## Advisors 
 #### Dr. Bong Lee
 Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
 
