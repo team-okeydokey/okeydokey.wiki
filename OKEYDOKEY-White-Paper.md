@@ -1,5 +1,5 @@
 # **OKEYDOKEY**
-IoT based building security system powered by blockchain technology.   
+IoT based smart security system for buildings powered by blockchain technology.   
 
 # Contents
 * [Summary](#summary)
