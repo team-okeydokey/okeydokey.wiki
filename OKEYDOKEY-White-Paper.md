@@ -344,13 +344,13 @@ Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree 
 
 ## Advisors
 #### Robin Chase
-Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars.
-
-#### Daniel Zhang
-Daniel graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture. Daniel is co-founder and director of P8 Spark Hub located in Changsha, China, a social enterprise incubating startups bringing social and environmental values. He is also  a nomad learner, measuring all over China, Singapore, USA, India and Berlin.
+Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars. 
 
 #### Dr. Bong Lee
 Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
+
+#### Daniel Zhang
+Having been trained as an architect at Carnegie Mellon University, and with his doctorates in India and Germany, Daniel is a founder of P8, a top education and cultural incubator in Hunan Changsha, gross value of companies 3 billion Rmb located in SkyUniversity, 57 Floor of industry, research and education ecosystem. J57 is a state of art modular low carbon skyscraper in Broad Town. With his productions of a series of viral internet videos of Broad Sustainable Buildings (rapid high-rise construction technologies), Daniel Zhang introduced to the world his father, Zhang Yue’s invention, they are the world's fastest, largest and tallest steel modular housing constructions to date, with sustainability, they together believe these are the only solutions to the challenges of human urbanization on every continent. 
 
 # ICO and Token Distribution
 
