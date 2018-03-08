@@ -6,7 +6,7 @@ IoT home & building security platform powered by blockchain technology. It featu
   * [Motive](#motive)
     * [Security Risk in Connected Homes and Buildings](#security-risk-in-connected-homes-and-buildings)
     * [Lack of Interoperability in Connected Devices](#lack-of-interoperability-in-connected-devices)
-    * [Smart Lock Usage in Sharing and On-Demand Economy}(#smart-lock-usage-in-sharing-and-on-demand economy)
+    * [Sharing Keys to Guests](#sharing-keys-to-guests)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [Blockchain IoT Security for Homes and Buildings](#blockchain-iot-security-for-homes-and-buildings)
   * [Smart Device Interoperability](#smart-device-interoperability)
@@ -50,7 +50,7 @@ Over the past decade, economic shifts through implementation of technological co
 
 In the next decade IoT has the potential to represent 11% of the global economy. One significant caveat is the fact that roughly 40% of this economic value is unobtainable without full interoperability between IoT systems [6]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, movement sensors, etc. and these devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. Adopting open standards  is the best way to accomplish interoperability. This also allows public stress testing of open protocols to explore and remove all potential weaknesses. 
 
-### Smart Lock Usage in Sharing and On-Demand Economy
+### Sharing Keys to Guests
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a sharing economy; one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. By 2025, sharing economy market will grow to $335 billion US Dollars [7].
 
 On-demand service providers have long seen the typical low-tech door as an impediment to expansion. Smart-lock developers and home security companies also have been putting resources into the space, alongside a number of venture investors. Many legitimate businesses also want an easier way to get through the door. After all, delivering things to customers’ doors, either inside or out, constitutes an industry with a collective valuation in the trillions of dollars. Amazon.com alone is valued at more than $700 billion.
