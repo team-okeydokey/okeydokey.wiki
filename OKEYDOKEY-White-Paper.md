@@ -77,13 +77,17 @@ OkeyDokey is a open-source smart contract library platform built on top of open 
 
 OkeyDokey Network is equipped with following features to provide world’s strongest IoT network security for home and building security.
 
-#### Device Firmware Hashing Device firmware can be hashed into the blockchain on a continual basis. If a malware alters the firmware code, can the hash failure will alert the device owners to foul play. This is not dissimilar to an immune system flagging a foreign body.
+#### Device Firmware Hashing
+ Device firmware can be hashed into the blockchain on a continual basis. If a malware alters the firmware code, can the hash failure will alert the device owners to foul play. This is not dissimilar to an immune system flagging a foreign body.
 
-#### Device Identity Protocol Each device has a Blockchain public key. Devices encrypt messages to each other (challenge/responses) to ensure the device is in control of its own identity. Is it best to require a universal identity protocol for all devices?
+#### Device Identity Protocol
+ Each device has a Blockchain public key. Devices encrypt messages to each other (challenge/responses) to ensure the device is in control of its own identity. Is it best to require a universal identity protocol for all devices?
 
-#### Verifying Transaction Each transaction is made through smart contract signed with transacting parties’ private keys. This transaction becomes part of the encrypted block. In the case of user transacting with the smart lock to receive access, user will sign the smart contract with his or her private key. In order opening the lock, the blockchain will verify the transaction whether user’s private key matches the private key signed in the smart contract.
+#### Verifying Transaction 
+Each transaction is made through smart contract signed with transacting parties’ private keys. This transaction becomes part of the encrypted block. In the case of user transacting with the smart lock to receive access, user will sign the smart contract with his or her private key. In order opening the lock, the blockchain will verify the transaction whether user’s private key matches the private key signed in the smart contract.
 
-#### Device Reputation Systems Devices develop reputations in the same of Keybase.io - each device has a public key. Cryptographic reputation systems are overlaid over devices. There could be, for instance, a certification agency for devices which audits the device and then gives it an identity on the Blockchain. So once the device is historically 'born on the Blockchain' the device’s identity will be irreversible. Can the environmental inputs that are unique to an individual sensor, such as GPS, temperature/humidity, etc., be used in conjunction with IMEI & OEM firmware hashes create the ultimate in tamper-resistant unique device identification?
+#### Device Reputation Systems
+ Devices develop reputations in the same of Keybase.io - each device has a public key. Cryptographic reputation systems are overlaid over devices. There could be, for instance, a certification agency for devices which audits the device and then gives it an identity on the Blockchain. So once the device is historically 'born on the Blockchain' the device’s identity will be irreversible. Can the environmental inputs that are unique to an individual sensor, such as GPS, temperature/humidity, etc., be used in conjunction with IMEI & OEM firmware hashes create the ultimate in tamper-resistant unique device identification?
 
 ## Smart Device Interoperability
 In the next decade IoT has the potential to represent 11% of the global economy. Without full interoperability roughly 40% of this economic value is unobtainable [9]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, movement sensors, etc. and these devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. Adopting open standards  is the best way to accomplish interoperability. This also allows public stress testing of open protocols to explore and remove all potential weaknesses. 
