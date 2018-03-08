@@ -6,7 +6,7 @@ IoT home & building security platform powered by blockchain technology. It featu
   * [Motive](#motive)
     * [Security Risk in Connected Homes and Buildings](#security-risk-in-connected-homes-and-buildings)
     * [Lack of Interoperability in Connected Devices](#lack-of-interoperability-in-connected-devices)
-    * [Smart Lock Usage in Sharing Economy}(#smart-lock-usage-in-sharing-economy)
+    * [Smart Lock Usage in Sharing Economy](#smart-lock-usage-in-sharing-economy)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [Blockchain IoT Security for Homes and Buildings](#blockchain-iot-security-for-homes-and-buildings)
   * [Smart Device Interoperability](#smart-device-interoperability)
