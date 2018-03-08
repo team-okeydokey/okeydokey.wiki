@@ -66,14 +66,14 @@ The shear number of connected devices will be much greater than smart phones. Po
 
 OkeyDokey is a open-source smart contract library platform built on top of open protocol to protect business, government and consumer building security systems. Problems present IoT network in home and building security sector may face listed below.
 
-| * Secure device connectivity
+* Secure device connectivity
 * Corruptible/spoofable individual device identity and reputation
 * Possibility to watch or steal information from devices
 * Hacking into devices and spoofing output data (Stuxnet)
 * Physical tampering and malware manipulation
 * Corruption resistant sensor impression history - need for a tamper-resistant distributed 'digital alibi'
 * Danger of hub device collecting information from connected devices being hacked
-* How does an actuating device prove the instructions it is receives are valid? | [8]
+* How does an actuating device prove the instructions it is receives are valid? [8]
 
 OkeyDokey Network is equipped with following features to provide world’s strongest IoT network security for home and building security.
 
