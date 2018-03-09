@@ -263,7 +263,7 @@ The flow of funds within the platform is realized by the use of KEY Tokens. KEY 
 
 #### Payment for Smart Lock Management Use
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility.jpg)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility_manager.png)
 
 Users of smart lock device will pay in KEY Tokens for products and services provides device manufacturers and OkeyDokey. Users will pay manufacturers for the device, as monthly plan or full amount upfront, similar to going into a contract for buying a mobile device and telecommunication plan. Additionally, monthly usage fee will be charged for using OkeyDokey IoT network security management software. In this process funds will flow between device manufacturer and user wallets.
 
