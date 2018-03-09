@@ -170,11 +170,10 @@ Modules can be described as a systematic series of smart contracts to provide fu
 ## Smart Access Module
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Ecosystem is designed to allow integration with an expandable catalogue of smart devices. Smart contract embedded smart door locks act as parallel nodes of host’s assets (homes and buildings) to verify its identity and secure through authentication of host’s smart door lock device identity stored in immutable blockchain ledger system.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smart_contract.png)
-
 Any smart devices integrated with OkeyDokey Ecosystem will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart security system become the ultimate door keeper/manager. The smart contract will be able to control who will be able to access the door for the duration of booked stay. Moreover, other user friendly function such as allowing tenant or guest to change the door lock passcode is also available.
 
 ### Smart Lock Management 
+
 ![]()
 
 OkeyDokey smart lock management system will provide a simple to use application that makes it easy to manage and maintain access control. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their home and building lock operation settings. 
@@ -191,7 +190,8 @@ OkeyDokey smart lock management system will provide a simple to use application 
   * All events relating to the operation of the software (Logins etc.)
 * Different levels for operators. (For building administrators)
 
-### System Settings Interface #### Door Settings
+### System Settings Interface
+ #### Door Settings
 [Add Zone] > [Add Floor] > [Add Room] 
 By choosing [Common Door] and [Common Door Type] to define the room property. If not, the room property will be define as normal room. After the latest guests open the door, the previous guest cannot open again. 
 * Room: All the cards that choose this room can open. 
