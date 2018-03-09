@@ -1,7 +1,7 @@
 # **OKEYDOKEY**
 IoT home & building security platform powered by blockchain technology. It features smart contract controlled smart devices built on top of crypto-economic consensus algorithm that addresses security, identity, privacy, and coordination to provide world's most secure IoT network for home and building access management.
 
-OkeyDokey Network’s Business Model
+#### OkeyDokey Network’s Business Model
 * Blockchain integrated smart lock and security management software what provide world’s most secure access control systems for homes, office, banks, commercial and industrial facilities, and government agency building.
 * Peer-to-peer accommodation rental marketplace that provides fully secured and automated rental experience through blockchain integrated IoT smart locks.
 
