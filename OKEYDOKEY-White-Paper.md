@@ -28,7 +28,7 @@ IoT home & building security platform powered by blockchain technology. It featu
   * [System Modules](#system-modules)
   * [Smart Lock Manager DApp Module](#smart-access-module)
   * [Sharing Economy DApp Module](#sharing-economy-application-module)
-  * [KEY Tokens](#key-tokens)
+  * [Wallet Moduel](#wallet-module)
     * [Token Utility and Flow of Funds](#token-utility-and-flow-of-funds)
 * [Customer Acquisition Strategy](#customer-acquisition-strategy)
 * [Roadmap and Milestones](#roadmap-and-milestones)
