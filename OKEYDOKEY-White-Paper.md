@@ -5,6 +5,9 @@ IoT home & building security platform powered by blockchain technology. It featu
 * Blockchain integrated smart lock and security management software what provide world’s most secure access control systems for homes, office, banks, commercial and industrial facilities, and government agency building.
 * Peer-to-peer accommodation rental marketplace that provides fully secured and automated rental experience through blockchain integrated IoT smart locks.
 
+#### Overall Business Model Framework
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/bmframework.png)
+
 # Contents
 * [Summary](#summary)
   * [Motive](#motive)
@@ -268,7 +271,6 @@ Users of smart lock device will pay in KEY Tokens for products and services prov
 Guests and hosts meet in the sharing economy marketplace application. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. OkeyDokey receives 3% of the amount of a smart contract as a commission. The host receives transactions for rent in KEY Tokens from a temporary wallet. 
 
 # Customer Acquisition Strategy
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/acquisition.png)
 
 OkeyDokey's smart lock integrated booking system provides value through lowered management and operations cost through automation and reduction of any unnecessary intermediary procedures in a booking-payment-access process. OkeyDokey will be providing blockchain based SaaS (software as a service) modules that integrates into existing platforms in order to provide cost effective and more efficient solutions for rental/sharing economy businesses and online travel agencies (OTAs) to provide better customer experience when going through booking, payment, and check-in process.
 
