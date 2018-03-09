@@ -6,7 +6,7 @@ IoT home & building security platform powered by blockchain technology. It featu
 * Peer-to-peer accommodation rental marketplace that provides fully secured and automated rental experience through blockchain integrated IoT smart locks.
 
 #### Overall Business Model Framework
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/bmframework.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/bmframework.png)
 
 # Contents
 * [Summary](#summary)
