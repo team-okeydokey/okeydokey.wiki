@@ -1,5 +1,4 @@
 # **OKEYDOKEY**
-### Abstract
 IoT home & building security platform powered by blockchain technology. It features smart contract controlled smart devices built on top of crypto-economic consensus algorithm that addresses security, identity, privacy, and coordination to provide world's most secure IoT network for home and building access management.
 
 OkeyDokey Network’s Business Model
@@ -59,7 +58,7 @@ In the next decade IoT has the potential to represent 11% of the global economy.
 ### Smart Lock Usage in Sharing Economy
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a sharing economy; one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. By 2025, sharing economy market will grow to $335 billion US Dollars [7].
 
-On-demand service providers have long seen the typical low-tech door as an impediment to expansion. Smart-lock developers and home security companies also have been putting resources into the space, alongside a number of venture investors. Many legitimate businesses also want an easier way to get through the door. After all, delivering things to customers’ doors, either inside or out, constitutes an industry with a collective valuation in the trillions of dollars. Amazon alone is valued at more than $700 billion.
+On-demand service providers have long seen the typical low-tech door as an impediment to expansion. Smart-lock developers and home security companies also have been putting resources into the space, alongside a number of venture investors. Many legitimate businesses also want an easier way to get through the door. After all, delivering things to customers’ doors, either inside or out, constitutes an industry with a collective valuation in the trillions of dollars.
 
 Connected devices and smart locks have a great potential to leverage sharing economy experience to new heights. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and eliminate unnecessary costs involved when sharing their homes, offices, etc.
 
@@ -78,7 +77,6 @@ OkeyDokey is a open-source smart contract library platform built on top of open 
 * Physical tampering and malware manipulation
 * Corruption resistant sensor impression history - need for a tamper-resistant distributed 'digital alibi'
 * Danger of hub device collecting information from connected devices being hacked
-* How does an actuating device prove the instructions it is receives are valid? [8]
 
 OkeyDokey Network is equipped with following features to provide world’s strongest IoT network security for home and building security.
 
@@ -95,7 +93,7 @@ Each transaction is made through smart contract signed with transacting parties�
 Devices develop reputations in the same of Keybase.io - each device has a public key. Cryptographic reputation systems are overlaid over devices. There could be, for instance, a certification agency for devices which audits the device and then gives it an identity on the Blockchain. So once the device is historically 'born on the Blockchain' the device’s identity will be irreversible. Can the environmental inputs that are unique to an individual sensor, such as GPS, temperature/humidity, etc., be used in conjunction with IMEI & OEM firmware hashes create the ultimate in tamper-resistant unique device identification?
 
 ## Smart Device Interoperability
-In the next decade IoT has the potential to represent 11% of the global economy. Without full interoperability roughly 40% of this economic value is unobtainable [9]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, movement sensors, etc. and these devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. Adopting open standards  is the best way to accomplish interoperability. This also allows public stress testing of open protocols to explore and remove all potential weaknesses. 
+In the next decade IoT has the potential to represent 11% of the global economy. Without full interoperability roughly 40% of this economic value is unobtainable [8]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, movement sensors, etc. and these devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. Adopting open standards  is the best way to accomplish interoperability. This also allows public stress testing of open protocols to explore and remove all potential weaknesses. 
 
 OkeyDokey’s blockchain technology promotes Business Process Interoperability (BPI) without the need for a complex infrastructure. BPI lets various companies share authentication information with each other. For example, a surveillance camera manufacturer can authenticate a user with  using a single shared identity data. Sadly, the lack of shared identity stacks prevent companies from identifying and authenticating users with other businesses. The blockchain technology will enable different companies to keep a shared identity stack for user identity authentication through biometric data.
 
@@ -242,7 +240,7 @@ There is a fixed amount of KEY Tokens to distribute to those create quality revi
 
 * For the reviewer, this review system  incentivizes the reviewer (who have previously booked the host’s room, vehicle, venue, etc.) to post most up-to-date, quality information in order for his or her review to be upvoted.
 
-The real-world phenomena of short head and long tail exist. There will always be top review content creators that receive higher frequency of upvotes. Nonetheless, 80% of the population belongs to the long tail. Just because the top 20% is hard to reach, it does not mean it is not achievable to human psychology. OkeyDokey encourages people to write good contents not only by providing tools to produce content have become easier according to Moore’s Law [10], but also by bringing direct economic benefits.
+The real-world phenomena of short head and long tail exist. There will always be top review content creators that receive higher frequency of upvotes. Nonetheless, 80% of the population belongs to the long tail. Just because the top 20% is hard to reach, it does not mean it is not achievable to human psychology. OkeyDokey encourages people to write good contents not only by providing tools to produce content have become easier according to Moore’s Law [9], but also by bringing direct economic benefits.
 
 #### Payout Distribution and Inflation 
 Primary goal of OkeyDokey’s reward system is to produce the best review system on the internet. Starting from 3% inflation yearly inflation rate, the inflation rate will decreased as value of OkeyDokey Ecosystem increases. This fixed fund will be distributed to users who create and curate reviews.
@@ -250,7 +248,7 @@ Primary goal of OkeyDokey’s reward system is to produce the best review system
 ### Arbitration
 When there is a dispute between parties over damaged property and goods, the host has the option to fill out a claim form and send the issue for arbitration. Only hosts who have requested the security deposit from the guest will be able to process the arbitration. The dispute will be sent to a third-party arbitration platform. The case can be selected by prospective jurors who are randomly chosen using a sequential proof of work seed mechanism. These jurors are shown evidence that is kept private via a hash encryption in order to protect the sensitive information of the users and provide a proof to the blockchain without revealing the data.
 
-Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [11]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
+Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [10]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
 
 ## Wallet Module
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
