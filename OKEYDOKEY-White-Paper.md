@@ -257,17 +257,20 @@ Within the arbitration platform, prospective jurors are chosen through random se
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
 
 ### Token Utility and Flow of Funds
-
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility.jpg)
-
 KEY Token mainly serves as a usage token for any homeowners and building owners to pay in KEY Tokens for using the building access and security management services provided by manufacturers. KEY Token also serves as a usage token to participate in sharing economy. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
 
 The flow of funds within the platform is realized by the use of KEY Tokens. KEY Token is a usage token used on the platform to transfer value between lock users to its manufacturers and guests to hosts. KEY Tokens can be exchanged for fiat currencies or vice versa (subject to exchange rates), and the well established cryptocurrencies such as Bitcoin and Ether.
 
 #### Payment for Smart Lock Management Use
+
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility.jpg)
+
 Users of smart lock device will pay in KEY Tokens for products and services provides device manufacturers and OkeyDokey. Users will pay manufacturers for the device, as monthly plan or full amount upfront, similar to going into a contract for buying a mobile device and telecommunication plan. Additionally, monthly usage fee will be charged for using OkeyDokey IoT network security management software. In this process funds will flow between device manufacturer and user wallets.
 
 #### Payment in Sharing Economy
+
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility.jpg)
+
 Guests and hosts meet in the sharing economy marketplace application. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. OkeyDokey receives 3% of the amount of a smart contract as a commission. The host receives transactions for rent in KEY Tokens from a temporary wallet. 
 
 # Customer Acquisition Strategy
