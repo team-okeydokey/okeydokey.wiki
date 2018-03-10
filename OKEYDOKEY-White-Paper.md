@@ -340,9 +340,6 @@ David has majored in Computer Science at Carnegie Mellon University. David is in
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
 ## Advisors
-#### Robin Chase
-Robin Chase is a transportation entrepreneur. She is co-founder and former CEO of Zipcar, the largest car sharing company in the world; as well as co-founder of Veniam, a network company that moves terabytes of data between vehicles and the cloud. Her current passion is working with cities to maximize the transformation possible with the introduction of self driving cars.
-
 #### Daniel Zhang
 Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a founder of P8, a top education and cultural incubator in Hunan Changsha with gross value of companies 3billion Rmb. His current work also includes, SkyUniversity J57, a 57 story building filled with Industry, research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention, . With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent.  
 
