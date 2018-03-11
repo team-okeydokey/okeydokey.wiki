@@ -1,4 +1,4 @@
-# **OKEYDOKEY**
+# **OKEYDOKEY One Page Summary**
 IoT home & building security platform powered by blockchain technology. It features crypto-economic consensus algorithm controlled smart lock and surveillance device network and management software to provide world's most secure connected home and building security system.
 
 #### OkeyDokey Business Model
