@@ -21,7 +21,7 @@ IoT home & building security platform powered by blockchain technology. It featu
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/bmframework.png)
 
 # Contents
-* [Summary](#summary)
+* [Introduction](#summary)
   * [Motive](#motive)
     * [Security Risk in Connected Homes and Buildings](#security-risk-in-connected-homes-and-buildings)
     * [Lack of Interoperability in Connected Devices](#lack-of-interoperability-in-connected-devices)
@@ -49,7 +49,7 @@ IoT home & building security platform powered by blockchain technology. It featu
 * [ICO and Token Distribution](#ico-and-token-distribution)
 * [Disclaimer](#disclaimer)
 
-# Summary
+# Introduction
 Internet of Things is becoming a large portion of our life. With the exponential growth of IoT devices, security is becoming important. In particular, security of smart lock system is extremely important because it is closely related to the safety of the user. But there are problems when it comes to connected door locks.
 
 A smart lock connected to a centralized network has a single point of failure, where digital keys can be forged. Making privacy and security a huge concern. OkeyDokey provides solution to this problem. OkeyDokey is a platform for protecting network security of IoT based smart locks with blockchain technology. It’s a global network of computers managing a single source of truth ledger/database by storing blocks of information that can be viewed transparently by all computers within the network, and any individual or group that is willing to tamper with the ledger will be disincentivized due to shear economic loss when performing such tasks.
