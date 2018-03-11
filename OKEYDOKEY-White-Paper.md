@@ -356,7 +356,6 @@ Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree 
 #### Daniel Zhang
 Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a founder of P8, a top education and cultural incubator in Hunan Changsha with gross value of companies 3billion Rmb. His current work also includes, SkyUniversity J57, a 57 story building filled with Industry, research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention, . With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent.  
 
-
 #### Dr. Bong Lee
 Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
 
