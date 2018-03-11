@@ -1,8 +1,8 @@
 # **OKEYDOKEY One Page Summary**
-IoT home & building security platform powered by blockchain technology. It features a network of crypto-economic consensus algorithm controlled smart lock and surveillance device to provide world's most secure connected home and building security system.
+IoT home & building security platform powered by blockchain technology. It features a network of crypto-economic consensus algorithm controlled smart locks and surveillance devices to provide world's most secure connected home and building access control management service.
 
 ### OkeyDokey Products and Services
-#### Blockchain integrated connected home and building security management service
+#### Blockchain secured connected home and building access control management service
 * Features
   * Connected device network security through blockchain technology.
   * Blockchain network based smart locks and surveillance device management software.
