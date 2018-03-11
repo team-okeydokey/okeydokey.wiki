@@ -116,8 +116,8 @@ OkeyDokey’s blockchain technology promotes Business Process Interoperability (
 By providing security device integration network platform on an underlying blockchain protocol, OkeyDokey turns what was "Intranet of Things" into "Internet of Things." OkeyDokey will provide platform for various security system smart devices such as smart locks, surveillance cameras, movement sensors, etc. and these devices to communicate amongst each other in a trustless environment.
 
 ## Applications
-### Home and Building Smart Lock Manager
-Blockchain integrated smart lock network security application to provides world’s most secure homes, office, commercial and government building access control systems.
+### Home and Building Access Control Software
+Blockchain integrated smart lock management software to provides world’s most secure homes, office, commercial and government building access control systems.
 
 #### Actors
 * Smart Lock Manufacturers and OkeyDokey to provide IoT smart devices and network security.
@@ -125,6 +125,7 @@ Blockchain integrated smart lock network security application to provides world�
 
 #### Benefits
 * Provide security for IoT home and building smart lock (access control) network.
+* Automated access granting process
 * Cost reduction for operating system
 
 ### Sharing Economy Application
