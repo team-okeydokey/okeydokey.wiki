@@ -339,7 +339,7 @@ Former CEO of Samsung Engineering and CEO of Samsung C&T Co., Ltd.
 
 ## Team
 #### Chang-Yong Boo
-Chang-Yong graduated from Carnegie Mellon University with Bachelor’s Degree in Architecture and received MBA at Seoul National University. He worked as business development manager for architecture/construction firm in South Korea. He pursued his entrepreneurship career with Dr. Bong Lee as a co-founder of Villim, a service that activates automated home sharing access through IoT smart locks. With this resource in hand, he and the development team is integrating blockchain technology for OkeyDokey development. 
+Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he operated systems integration for Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes, and OkeyDokey, blockchain integrated home and building security solutions. 
 
 #### Ryan Park
 Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Having comprehensive knowledge about web technologies, Ryan has worked as lead software engineer for Villim and researcher at Carnegie Mellon University Center for Machine Learning and Health, where he worked on various web applications ranging from social network to commercial applications. He was also an embedded systems researcher at WiseLab at Carnegie Mellon University and worked on a LoRaWan project. Currently, he is blockchain/web engineer at OkeyDokey.
