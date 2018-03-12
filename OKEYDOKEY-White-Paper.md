@@ -348,7 +348,7 @@ Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon Unive
 Seongmin is a smart contract developer. He oversees OkeyDokey’s backend, from smart contracts to developer APIs. He is also responsible for the mobile client of OkeyDokey, thanks to his past experiences as a mobile developer. Seongmin majored in Electrical and Computer Engineering at Carnegie Mellon University.
 
 #### David Song
-David has majored in Computer Science at Carnegie Mellon University. David is in charge of security, enhancing encryption of hash algorithms which IoT devices can securely send messages between them.
+David song has always been interested in projects involving distributed systems. Before OkeyDokey, David's passion was Coffeesync, which was his take on synchronize file management on multiple clients. He is a Javascript enthusiast.
 
 #### Ruiqi Wang
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
