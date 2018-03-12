@@ -1,5 +1,5 @@
 # **OKEYDOKEY One Page Summary**
-IoT home & building security platform powered by blockchain technology. It features a network of crypto-economic consensus algorithm controlled smart devices to provide world's most secure connected home and building access security management service.
+IoT home & building security platform powered by blockchain technology. It features a network of crypto-economic consensus algorithm controlled smart devices to provide world's most secure connected home and building security management service.
 
 ### OkeyDokey Products and Services
 #### IoT home and building security SaaS (Software as a Service)
@@ -28,7 +28,7 @@ IoT home & building security platform powered by blockchain technology. It featu
     * [Smart Lock Usage in Sharing Economy](#smart-lock-usage-in-sharing-economy)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [Blockchain IoT Security for Homes and Buildings](#blockchain-iot-security-for-homes-and-buildings)
-  * [Smart Device Interoperability](#smart-device-interoperability)
+  * [Interoperability](#interoperability)
   * [Applications](#Applications)
     * [Home and Building Smart Lock Manager](#home-and-building-smart-lock-manager) 
     * [Sharing Economy Application](#sharing-economy-application)
@@ -79,7 +79,7 @@ On-demand service providers have long seen the typical low-tech door as an imped
 Connected devices and smart locks have a great potential to leverage sharing economy experience to new heights. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and eliminate unnecessary costs involved when sharing their homes, offices, etc.
 
 # OkeyDokey Value Proposition
-OkeyDokey is IoT home & building security platform powered by blockchain technology. It features smart contract controlled smart devices built on top of crypto-economic consensus algorithm that addresses security, identity, privacy, and coordination to provide world's most secure IoT network for home and building access management.
+OkeyDokey is IoT home and building security platform powered by blockchain technology. It features smart contract controlled smart devices built on top of crypto-economic consensus algorithm that addresses security, identity, privacy, and coordination to provide world's most secure IoT network for home and building access management.
 
 ## Blockchain IoT Security for Homes and Buildings
 The shear number of connected devices will be much greater than smart phones. Potential systemic failures will lead to catastrophic consequences. Without an openly stress tested baseline protocol standard for trusted IoT interaction, fundamental security risks will become exponentially worse.
@@ -88,7 +88,7 @@ OkeyDokey is a open-source smart contract library platform built on top of open 
 
 * Secure device connectivity
 * Corruptible/spoofable individual device identity and reputation
-* Possibility to watch or steal information from devices
+* Steal information from devices locally
 * Hacking into devices and spoofing output data (Stuxnet)
 * Physical tampering and malware manipulation
 * Corruption resistant sensor impression history - need for a tamper-resistant distributed 'digital alibi'
@@ -106,18 +106,20 @@ Each device has a Blockchain public key. Devices encrypt messages to each other 
 Each transaction is made through smart contract signed with transacting parties’ private keys. This transaction becomes part of the encrypted block. In the case of user transacting with the smart lock to receive access, user will sign the smart contract with his or her private key. In order opening the lock, the blockchain will verify the transaction whether user’s private key matches the private key signed in the smart contract.
 
 #### Device Reputation Systems
-Devices develop reputations in the same of Keybase.io - each device has a public key. Cryptographic reputation systems are overlaid over devices. There could be, for instance, a certification agency for devices which audits the device and then gives it an identity on the Blockchain. So once the device is historically 'born on the Blockchain' the device’s identity will be irreversible. Can the environmental inputs that are unique to an individual sensor, such as GPS, temperature/humidity, etc., be used in conjunction with IMEI & OEM firmware hashes create the ultimate in tamper-resistant unique device identification?
+Each device has a public address. Cryptographic authentication and reputation algorithms are encrypted into the devices. Then the device is audited and given its identity on the Blockchain and identity will be irreversible. 
 
-## Smart Device Interoperability
-In the next decade IoT has the potential to represent 11% of the global economy. Without full interoperability roughly 40% of this economic value is unobtainable [8]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, movement sensors, etc. and these devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. Adopting open standards  is the best way to accomplish interoperability. This also allows public stress testing of open protocols to explore and remove all potential weaknesses. 
+## Interoperability
+In the next decade IoT has the potential to represent 11% of the global economy. Without full interoperability roughly 40% of this economic value is unobtainable [8]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, movement sensors, etc. and these devices must be able to trust and communicate amongst each other. However, lack of shared identity stacks prevent companies from identifying and authenticating users with other businesses. 
 
-OkeyDokey’s blockchain technology promotes Business Process Interoperability (BPI) without the need for a complex infrastructure. BPI lets various companies share authentication information with each other. For example, a surveillance camera manufacturer can authenticate a user with  using a single shared identity data. Sadly, the lack of shared identity stacks prevent companies from identifying and authenticating users with other businesses. The blockchain technology will enable different companies to keep a shared identity stack for user identity authentication through biometric data.
+Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. Adopting open standards  is the best way to accomplish interoperability. This also allows public stress testing of open protocols to explore and remove all potential weaknesses. 
+
+OkeyDokey’s blockchain technology promotes Business Process Interoperability (BPI) without the need for a complex infrastructure. Interoperability lets various companies share authentication information with each other. For example, a surveillance camera manufacturer can authenticate a user with shared identity data. OkeyDokey will enable different companies to keep a shared identity stack for user identity authentication.
 
 By providing security device integration network platform on an underlying blockchain protocol, OkeyDokey turns what was "Intranet of Things" into "Internet of Things." OkeyDokey will provide platform for various security system smart devices such as smart locks, surveillance cameras, movement sensors, etc. and these devices to communicate amongst each other in a trustless environment.
 
 ## Applications
-### Home and Building Access Control Software
-Blockchain integrated smart lock management software to provides world’s most secure homes, office, commercial and government building access control systems.
+### IoT home and building security SaaS (Software as a Service)
+Blockchain integrated smart lock management software to provides world’s most secure homes, office, commercial and government building security systems.
 
 #### Actors
 * Smart Lock Manufacturers and OkeyDokey to provide IoT smart devices and network security.
@@ -157,13 +159,12 @@ Another option for data storage is the distributed file system. The OkeyDokey Ec
 
 ## Internet of Things Interaction
 The OkeyDokey Platform is designed to allow integration with an expandable catalogue of smart devices. OkeyDokey’s current working prototype of such IoT device is smart door lock. A user’s interaction with a smart device is a two-step process: the device is initially registered under the user’s public address, and the user can invoke several actions assigned to each particular device. A practical use case of a host’s smart door lock registration process would typically be as follows:
-Upon receiving a new smart door lock device, the user will connect the door lock to the local wireless network.
 
-After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device.
-After the registration process, the owner can grant any user access rights to manipulate the device. A transaction is sent to OkeyDokey smart contracts every time a new user is registered.
-
-Any authorized user can trigger a “open door lock” command. Once the user presses “open” in the DApp, a message will be sent over the Ethereum network directly from the user’s DApp client to the designated door lock. This message will follow the Whisper protocol, a messaging protocol part of the devp2p Ethereum standard.
-Once the door lock receives the Whisper message, it will verify the sender’s address with the deployed smart contract. Note the feeless nature of the process.
+* Upon receiving a new smart door lock device, the user will connect the door lock to the local wireless network.
+* After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device.
+* After the registration process, the owner can grant any user access rights to manipulate the device. A transaction is sent to OkeyDokey smart contracts every time a new user is registered.
+* Any authorized user can trigger a “open door lock” command. Once the user presses “open” in the DApp, a message will be sent over the Ethereum network directly from the user’s DApp client to the designated door lock. This message will follow the Whisper protocol, a messaging protocol part of the devp2p Ethereum standard.
+* Once the door lock receives the Whisper message, it will verify the sender’s address with the deployed smart contract. Note the fee-less nature of the process.
 
 ## Device Integration Framework
 OkeyDokey is not a manufacturing company rather we are a software platform that will allow the integration of various range of IoT hardware that will enhance the user experience when engaging in sharing activities in OkeyDokey applications. Thus, we have partnered and are currently expanding our partnership with major lock manufacturers around the globe. To our partners OkeyDokey will provide open source documentation for IoT device integration framework. This documentation will introduces flexible, dynamic, and software-developer friendly framework for developing and integrating smart locks and even multi-agent systems with OkeyDokey DApp domain.
@@ -178,13 +179,14 @@ For example, let’s assume a smart contract is written between the two parties 
 Let’s assume that a A’s home is equipped by smart contract enabled smart locks and B wants to rent out A’s home. B will complete the transaction by signing the smart contract along with funds transfer to A’s smart lock. When B requests door access the smart contract will automatically be verified via blockchain to check the authenticity of the transaction. If authentication is approved door will open.
 
 With a smart contract, legal stipulations are also embedded in the computer code, which enables the automatic execution of functions defined by a legal contract. It also provides protection against duplicate transactions, as the contract will not allow for a booking that has already been made to receive additional booking. Smart contracts enables more efficiencies in legal contracts through a decrease in manual processing and initiation of contract terms, elimination of manual errors and double spending.
+
 ## System Modules
-Modules can be described as a systematic series of smart contracts to provide functionable application for the users. OkeyDokey has three main modules that bring minimal viable product operations: smart lock management module, sharing economy application module and wallet module (Ethereum ERC 20 token standard). All of these modules working together (systematic web of smart contracts) will allow the users to interact with the OkeyDokey Platform. Parts of wallet module’s functionality are restricted (minting and destruction of tokens), while the functionality described in the ERC 20 specification is publicly accessible to every Ethereum address unbounded by OkeyDokey Platform.
+Modules can be described as a systematic series of smart contracts to provide functionable application for the users. OkeyDokey has three main modules that bring minimal viable product operations: smart lock management module, sharing economy application module and wallet module (Ethereum ERC 20 token standard). All of these modules working together (systematic web of smart contracts) will allow the users to interact with the OkeyDokey Platform. Parts of wallet module’s functionality are restricted (minting and destruction of tokens), while the functionality described in the ERC20 specification is publicly accessible to every Ethereum address unbounded by OkeyDokey Platform.
 
 ## Smart Access Module
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Ecosystem is designed to allow integration with an expandable catalogue of smart devices. Smart contract embedded smart door locks act as parallel nodes of host’s assets (homes and buildings) to verify its identity and secure through authentication of host’s smart door lock device identity stored in immutable blockchain ledger system.
 
-Any smart devices integrated with OkeyDokey Ecosystem will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart security system become the ultimate door keeper/manager. The smart contract will be able to control who will be able to access the door for the duration of booked stay. Moreover, other user friendly function such as allowing tenant or guest to change the door lock passcode is also available.
+Any smart devices integrated with OkeyDokey Network will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart security system become the ultimate door keeper/manager. The smart contract will be able to control who will be able to access the door for the duration of booked stay. Moreover, other user friendly function such as allowing tenant or guest to change the door lock passcode is also available.
 
 ### Smart Lock Management 
 
@@ -207,12 +209,15 @@ OkeyDokey smart lock management system will provide a simple to use application 
 ### System Settings Interface
  #### Door Settings
 [Add Zone] > [Add Floor] > [Add Room] 
-By choosing [Common Door] and [Common Door Type] to define the room property. If not, the room property will be define as normal room. After the latest guests open the door, the previous guest cannot open again. 
+By choosing [Common Door] and [Common Door Type] to define the room property. If not, the room property will be define as normal room. After the latest guests open the door, the previous guest cannot open again.
+
 * Room: All the cards that choose this room can open. 
 * Floor: All the opening cards of this floor can open. 
 * ALL: All opening card that issued by the systems can open. 
+
 #### User Access Settings
-OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions. 
+OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions.
+ 
 * Guest access: give the user access to their room number, duration of their stay.
 * Floor access: give the user access to the floor number, the validity period.
 * Zone access:  give the user access to the building number, the validity period.
