@@ -18,7 +18,7 @@ IoT home & building security platform powered by blockchain technology. It featu
   * Guests: anyone looking to rent out homes, offices, storage space, etc.
 
 ### Overall Business Model Framework
-![](https://github.com/team-okeydokey/okeydokey/blob/master/bmodelframework.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/bmodelframework.png)
 
 # Contents
 * [Introduction](#introduction)
