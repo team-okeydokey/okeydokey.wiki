@@ -43,7 +43,6 @@ IoT home & building security platform powered by blockchain technology. It featu
   * [Sharing Economy DApp Module](#sharing-economy-application-module)
   * [Wallet Moduel](#wallet-module)
     * [Token Utility and Flow of Funds](#token-utility-and-flow-of-funds)
-* [Customer Acquisition Strategy](#customer-acquisition-strategy)
 * [Roadmap and Milestones](#roadmap-and-milestones)
 * [Team and Advisors](#team-and-advisors)
 * [ICO and Token Distribution](#ico-and-token-distribution)
@@ -291,20 +290,6 @@ Users of smart lock device will pay in KEY Tokens for products and services prov
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokenutility.jpg)
 
 Guests and hosts meet in the sharing economy marketplace application. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. OkeyDokey receives 3% of the amount of a smart contract as a commission. The host receives transactions for rent in KEY Tokens from a temporary wallet. 
-
-# Customer Acquisition Strategy
-
-OkeyDokey's smart lock integrated booking system provides value through lowered management and operations cost through automation and reduction of any unnecessary intermediary procedures in a booking-payment-access process. OkeyDokey will be providing blockchain based SaaS (software as a service) modules that integrates into existing platforms in order to provide cost effective and more efficient solutions for rental/sharing economy businesses and online travel agencies (OTAs) to provide better customer experience when going through booking, payment, and check-in process.
-
-Such value proposition will assist OkeyDokey in achieving strong partnerships with lock manufacturers, distributors, potential smart lock buyers i.e.) accommodation, office, car, bike rental/sharing businesses. Furthermore, OkeyDokey will form partnership with online travel agencies, such as Airbnb, Homeway, Expedia, etc. to promote better customer experience and acquire smart lock users. These partnerships will allow OkeyDokey to penetrate the market and acquire user to scale at a faster pace.
-
-### Lock OEM (Original Equipment Manufacturer) Partnership
-
-### Distribution Channel Partnership
-
-### Partnership with Online Rental/Sharing Economy Businesses
-
-### Partnership with OTAs
 
 # Roadmap and Milestones
 ### Q1-Q2 2018 
