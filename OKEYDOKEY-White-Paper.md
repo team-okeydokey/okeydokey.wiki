@@ -1,5 +1,5 @@
 # **OKEYDOKEY One Page Summary**
-IoT home & building security platform powered by blockchain technology. It features a network of crypto-economic consensus algorithm controlled smart locks and surveillance devices to provide world's most secure connected home and building access control management service.
+IoT home & building security platform powered by blockchain technology. It features a network of crypto-economic consensus algorithm controlled smart devices to provide world's most secure connected home and building access security management service.
 
 ### OkeyDokey Products and Services
 #### IoT home and building security SaaS (Software as a Service)
@@ -21,7 +21,7 @@ IoT home & building security platform powered by blockchain technology. It featu
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/bmframework.png)
 
 # Contents
-* [Introduction](#summary)
+* [Introduction](#introduction)
   * [Motive](#motive)
     * [Security Risk in Connected Homes and Buildings](#security-risk-in-connected-homes-and-buildings)
     * [Lack of Interoperability in Connected Devices](#lack-of-interoperability-in-connected-devices)
@@ -50,26 +50,26 @@ IoT home & building security platform powered by blockchain technology. It featu
 * [Disclaimer](#disclaimer)
 
 # Introduction
-Internet of Things is becoming a large portion of our life. With the exponential growth of IoT devices, security is becoming important. In particular, security of smart lock system is extremely important because it is closely related to the safety of the user. But there are problems when it comes to connected door locks.
+Internet of Things is becoming a large portion of our life. With the exponential growth of IoT devices, security of IoT system in homes and buildings is becoming extremely important because it is closely related to the safety of the user.
 
-A smart lock connected to a centralized network has a single point of failure, where digital keys can be forged. Making privacy and security a huge concern. OkeyDokey provides solution to this problem. OkeyDokey is a platform for protecting network security of IoT based smart locks with blockchain technology. It’s a global network of computers managing a single source of truth ledger/database by storing blocks of information that can be viewed transparently by all computers within the network, and any individual or group that is willing to tamper with the ledger will be disincentivized due to shear economic loss when performing such tasks.
+A smart lock or any device connected to a centralized network via internet has a single point of failure, where authentication can be forged. Privacy and security becomes a huge concern. OkeyDokey provides solution to this problem. OkeyDokey is a platform for protecting network security of IoT based smart locks and building security devices with blockchain technology. It’s a global network of computers managing a single source of truth ledger/database by storing blocks of information that is authenticated by all computers within the network, and any individual or group that is willing to tamper with the ledger will be disincentivized due to shear economic loss when performing such tasks.
 
-OkeyDokey will be providing open-source smart contract library to various lock manufacturers globally along with two consumer applications released in 2018. The applications are home and building access management and sharing economy application for owners of homes with smart locks to rent out their idling assets.
+OkeyDokey will be providing open-source smart contract library to various lock manufacturers globally along with two consumer applications release in 2018. The applications are home/building access management solution and Peer-to-peer rental application for owners of homes with smart locks to rent out their idling assets.
 
-In the next decade IoT has the potential to represent 11% of the global economy, and building security market to reach over 200 billion dollars by 2022. OkeyDokey is the first company to provide security for connected buildings through blockchain technology. OkeyDokey will provide safety and comfort through our global community. 
+In the next decade IoT has the potential to represent 11% of the global economy, and building security market to reach over 200 billion dollars by 2022. OkeyDokey is the first company to provide security for connected homes buildings through blockchain technology. OkeyDokey will provide safety and comfort through our global network. 
 
 ## Motive
 ### Security Risk in Connected Homes and Buildings
-Internet of Things is becoming more prominent, and with the exponential growth of IoT devices , huge concerns arise for managing security for homes and buildings. Connected devices to a centralized network have single point of failure where digital keys can be forged, making privacy and security a huge concern.
+Internet of Things is becoming more prominent, and with the exponential growth of IoT devices, huge concerns arise when managing security for homes and buildings. Connected devices to a centralized network have single point of failur, making privacy and security a huge concern.
 
-Building and facility security market is expected to reach over 200 Billion USD by 2022, at a Compound Annual Growth Rate (CAGR) of 12.2% from 2017 to 2022 [1]. Smart lock market projected to reach 24.2 billion USD by 2024 [2]. Additionally, Internet of Things (IoT) security market expected to worth 29.02 Billion USD by 2022 [3]. 
+Home and building security market is expected to reach over 200 Billion USD by 2022, at a Compound Annual Growth Rate (CAGR) of 12.2% from 2017 to 2022 [1]. Smart lock market projected to reach 24.2 billion USD by 2024 [2]. Additionally, Internet of Things (IoT) security market expected to worth 29.02 Billion USD by 2022 [3]. 
 
-The growth of these markets is said to be propelled by the necessity to safeguard individuals from rapidly evolving threats. Consumers’ willingness to pay for security systems has increased as awareness for security. Demand for the IoT based security systems in homes and buildings along with its network security will become the most important aspect when it comes to the security of IoT ecosystem for building security sector.
+The growth of these markets is said to be propelled by the necessity to safeguard individuals from rapidly evolving threats. Consumers’ willingness to pay for security systems has increased as awareness for security. Demand for the IoT based security systems in homes and buildings along with its network security will become the most important aspect in dealing with the safety of the users.
 
 ### Lack of Interoperability in Connected Devices
-Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [4–5]. This evolution opens up the way for new applications that leverage ubiquitous connectivity and analytics. Though Internet of Things (IoT) has promised a future where everything gets connected. Unfortunately, IoT has essentially become a collection of isolated silos where data and access to the smart devices cannot be shared, creating "Intranet of Things" rather than "Internet of Things."
+Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [4–5]. This evolution opens up the way for new applications that leverage ubiquitous connectivity and analytics. Though Internet of Things (IoT) has promised a future where everything gets connected. Unfortunately, IoT has essentially become a collection of isolated silos where interaction cannot exist, creating "Intranet of Things" rather than "Internet of Things."
 
-In the next decade IoT has the potential to represent 11% of the global economy. One significant caveat is the fact that roughly 40% of this economic value is unobtainable without full interoperability between IoT systems [6]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, movement sensors, etc. and these devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. Adopting open standards  is the best way to accomplish interoperability. This also allows public stress testing of open protocols to explore and remove all potential weaknesses. 
+In the next decade IoT has the potential to represent 11% of the global economy. The problems is the fact that roughly 40% of this economic value is unobtainable without full interoperability between IoT systems [6]. Security system in buildings involves various smart device elements such as smart locks, surveillance cameras, sensors, etc. and these devices must be able to trust and communicate with each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices from different businesses to trust and communicate with one another. Adopting open standard is the best way to accomplish interoperability, which allows public stress testing to explore and remove all potential weaknesses. 
 
 ### Smart Lock Usage in Sharing Economy
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. Over the past decade, the world has witnessed the rise of a sharing economy; one where people use Internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. By 2025, sharing economy market will grow to $335 billion US Dollars [7].
