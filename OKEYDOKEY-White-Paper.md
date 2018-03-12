@@ -2,7 +2,7 @@
 IoT home & building security platform powered by blockchain technology. It features a network of crypto-economic consensus algorithm controlled smart locks and surveillance devices to provide world's most secure connected home and building access control management service.
 
 ### OkeyDokey Products and Services
-#### Blockchain secured connected home and building access control management service
+#### IoT home and building security SaaS (Software as a Service)
 * Features
   * Connected device network security through blockchain technology.
   * Blockchain network based smart locks and surveillance device management software.
