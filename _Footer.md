@@ -11,11 +11,11 @@
 5. Perera, C., Zaslavsky, A., Christen, P., Georgakopoulos, D., Context Aware Computing for The Internet of
 Things, (IEEE Communication Survey Tutorrial, 2014) p. 16
 
-6. Chaing of Things, Case Study 1: Chain of Security, [Blog Post], Retrieved from https://www.chainofthings.com/cs1chainofsecurity/
+6. Chain of Things, Case Study 1: Chain of Security, [Blog Post], Retrieved from https://www.chainofthings.com/cs1chainofsecurity/
 
 7. “The Sharing Economy: Sizing the Revenue Opportunity”, PwC, (2014)
 
-8. Chaing of Things, Case Study 1: Chain of Security, [Blog Post], Retrieved from https://www.chainofthings.com/cs1chainofsecurity/
+8. Ponomarev S., Voronkov A. E., Multi-agent systems and decentralized artificial superintelligence, p. 4
 
 9. Tom Simonite, “Moore’s Law Is Dead. Now What?”, MIT Technology REview, 13 May 2016 <https://www.technologyreview.com/s/601441/moores-law-is-dead-now-what/>
 
