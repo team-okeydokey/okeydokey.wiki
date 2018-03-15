@@ -3,23 +3,19 @@ OkeyDokey is a platform that provides security, safety and comfort to connected 
 
 ### OkeyDokey Products and Services
 #### Blockchain based IoT home and building systems
-
 * Features
   * Blockchain smart contract library for device control
   * Home and building security monitoring and management application
   * Smart agent
     * Machine learning to automatically recognize patterns of sensor activation.
     * Distributed Artificial Intelligence Software Agent System to controls and changes device processes on a real-time basis. Individual agents coordinate their knowledge and activities and reason about the processes of coordination.
-
 * Customers
   * B2C: Individual homeowners (residential apartments and houses)
   * B2B: Large institutions and commercial healthcare, education, retail, hospitality, housing rental property management, office, construction. Small and medium-sized offices and stores.
 
 #### Peer-to-peer accommodation rental marketplace application
-
 * Features
   * Fully decentralized peer-to-peer rental marketplace where guest pay to host’s smart agents to gain time-based access to accommodations.
-
 * Customers
   * Hosts: smart lock installed homeowners, office, storage managers, etc.
   * Guests: anyone looking to rent out homes, offices, storage space, etc.
