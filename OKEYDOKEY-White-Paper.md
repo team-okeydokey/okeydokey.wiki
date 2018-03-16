@@ -6,11 +6,11 @@ OkeyDokey is a platform that provides security, safety and comfort to connected 
 * Features
   * Blockchain smart contract library for device control
   * Home and building security monitoring and management application
-  * Smart agent
+  * Smart Agent
     * Machine learning to automatically recognize patterns of sensor activation.
-    * Distributed Artificial Intelligence Software Agent System to controls and changes device processes on a real-time basis. Individual agents coordinate their knowledge and activities and reason about the processes of coordination.
+    * Decentralized Artificial Intelligence Software Agent System that coordinates device processes on a real-time basis. Individual smart agents coordinate their knowledge and activities and reason about the processes of coordination.
 * Customers
-  * B2C: Individual homeowners (residential apartments and houses)
+  * B2C: Residential apartments and houses
   * B2B: Large institutions and commercial healthcare, education, retail, hospitality, housing rental property management, office, construction. Small and medium-sized offices and stores.
 
 #### Peer-to-peer accommodation rental marketplace application
@@ -37,15 +37,15 @@ OkeyDokey is a platform that provides security, safety and comfort to connected 
     * [P2P Accommodation Rental Marketplace Application](#p2p-accommodation-rental-marketplace-application)
     * [Overall Business Model Framework](#overall-business-model-framework)
 * [Technical Overview](#technical-overview)
-  * [DApp Layer](dapp-layer)
-  * [Machine Learning and AI Layer](#machine-learning-and-ai-layer)
-  * [Smart Contract Layer](#smart-contracts)
-  * [Smart Contracts, Swarm and Smart Agents as Databases](#smart-contracts,-swarm-and-smart-agents-as-databases)
+  * [Decentralized Application](#decentralized-application)
+  * [Machine Learning and Artificial Intelligence](#machine-learning-and-artificial-intelligence)
+  * [Smart Contracts](#smart-contracts)
+  * [Decentralized Databases](#decentralized-databases)
   * [Internet of Things Interaction](#internet-of-things-interaction)
 * [Use Cases](#use-cases)
-  * [Smart Lock Manager DApp Module](#smart-access-module)
-  * [Sharing Economy DApp Module](#sharing-economy-application-module)
-  * [Wallet Module](#wallet-module)
+  * [IoT Home and Building Systems Management Platform](#iot-home-and-building-systems-management-platform)
+  * [P2P Accommodation Rental Marketplace DApp](#p2p-accommodation-rental-marketplace-dapp)
+  * [OkeyDokey-Wallet](#okeydokey-wallet)
     * [Token Utility and Flow of Funds](#token-utility-and-flow-of-funds)
 * [Roadmap and Milestones](#roadmap-and-milestones)
 * [Team and Advisors](#team-and-advisors)
@@ -122,20 +122,18 @@ OkeyDokey is about preventing accidents and any security problems through optimi
 
 ### OkeyDokey Product and Services
 #### Blockchain based IoT home and building systems
-
 * Features
   * Blockchain smart contract library for device control
   * Home and building security monitoring and management application
   * Smart agent
     * Machine learning to automatically recognize patterns of sensor activation.
-    * Distributed Artificial Intelligence Software Agent System to controls and changes device processes on a real-time basis. Individual agents coordinate their knowledge and activities and reason about the processes of coordination.
+    * Decentralized Artificial Intelligence Software Agent System to controls and changes device processes on a real-time basis. Individual agents coordinate their knowledge and activities and reason about the processes of coordination.
 
 * Customers
-  * B2C: Individual homeowners (residential apartments and houses)
+  * B2C: Residential apartments and houses
   * B2B: Large institutions and commercial healthcare, education, retail, hospitality, housing rental property management, office, construction. Small and medium-sized offices and stores.
 
-#### Peer-to-peer accommodation rental marketplace application
-
+#### P2P Accommodation Rental Marketplace Application
 * Features
   * Fully decentralized peer-to-peer rental marketplace where guest pay to host’s smart agents to gain time-based access to accommodations.
 
@@ -146,7 +144,8 @@ OkeyDokey is about preventing accidents and any security problems through optimi
 ### Overall Business Model Framework
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/bmodelframework.png)
 
-### DApp Layer
+# Technical Overview
+### Decentralized Application
 OkeyDokey maintains the standard web frontend/smart contract backend structure of a decentralized application. For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. Nevertheless, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the user. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore decentralized applications will be connected to a public ethereum node to communicate with the Ethereum mainnet. 
 
 OkeyDokey team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client OkeyDokey will offer the option to run DApps on a local node.
@@ -155,7 +154,7 @@ There are certain trade-offs involved in relying on public nodes. Public nodes o
 
 The Javascript library will be provided to provide solution for aforementioned limitations in public nodes, and it will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. To utilize the Javascript system stack, Facebook’s React Native Framework was chose to implement the mobile client.
 
-### Machine Learning and AI Layer
+### Machine Learning and Artificial Intelligence
 Due to exponential growth in connected devices, security and coordination within the network where the smart device are connected is becoming a huge concern. Until now, IoT networks have yet to take an active approach to train, learn and find solutions autonomously to coordinate devices to provide better security and efficiency in an IoT home and building network. Assuming underlying basis of smart devices having been signed multi-sig smart contract, OkeyDokey will use machine learning and artificial intelligence (AI) to autonomously coordinate smart devices to operate building systems optimally and efficiently on a real-time basis.
 
 #### Machine Learning
@@ -174,10 +173,15 @@ Let’s assume that a A’s home is equipped by smart contract enabled smart loc
 
 With a smart contract, legal stipulations are also embedded in the computer code, which enables the automatic execution of functions defined by a legal contract. It also provides protection against duplicate transactions, as the contract will not allow for a booking that has already been made to receive additional booking. Smart contracts enables more efficiencies in legal contracts through a decrease in manual processing and initiation of contract terms, elimination of manual errors and double spending.
 
-### Smart Contracts, Swarm and Smart Agents as Databases
+### Decentralized Databases
+#### Smart Contracts as Database
 Contract-oriented software architecture introduces an added complexity compared to traditional object-oriented approaches, because contracts are not completely analogous to conventional classes - initialization and storage of contracts are much more expensive. Confronted with this predicament, the OkeyDokey smart contract employs the repository design pattern. Dedicated smart contracts store all data of each category, from Houses to Devices. 
 
+#### Swarm as Database
 Another option for data storage is the distributed file system. The OkeyDokey Ecosytem utilizes Ethereum's Swarm as a means for storing and handling of data that is too large for EVMs. Currently, Swarm is still in its beta stages, and does not allow file encryption or deletion of data. Recognizing this present limitation, the OkeyDokey network only stores images in the Swarm network. Hashes of images (or their bzz addresses) are stored as byte strings in the smart contracts, to be fetched by the client using the provided Web3 library.
+
+#### Smart Agents as Database
+For more private data it will be stored locally.
 
 ### Internet of Things Interaction
 The OkeyDokey Platform is designed to allow integration with an expandable catalogue of smart devices. OkeyDokey will be providing Javascript library as an API endpoint for third party developers to engage in development in the OkeyDokey platform. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.
@@ -200,7 +204,8 @@ IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey
 
 Any smart devices integrated with OkeyDokey Network will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart security system become the ultimate door keeper/manager. The smart contract will be able to control who will be able to access the door for the duration of booked stay. Moreover, other user friendly function such as allowing tenant or guest to change the door lock passcode is also available.
 
-#### Access and Security OkeyDokey smart lock management system will provide a simple to use application that makes it easy to manage and maintain access control. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their home and building lock operation settings. 
+#### Access and Security 
+OkeyDokey smart lock management system will provide a simple to use application that makes it easy to manage and maintain access control. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their home and building lock operation settings. 
 OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions.
 
 #### Energy
@@ -218,7 +223,7 @@ OkeyDokey has provide settings parameters that allow different type of users to 
 #### PEHV Charging
 
 
-### Accommodation Rental Marketplace DApp
+### P2P Accommodation Rental Marketplace DApp
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. However, online services such as Airbnb and HomeAway provide high fees when making reservations. OkeyDokey eliminates these unnecessary booking and payment intermediaries. Rather it gives smart locks the power to enter into complex agreements and receive payments. For example, guest will be able to pay directly to smart locks, and once the transaction is confirmed, smart lock will automatically grant time based access.
 
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Platform is designed to allow integration with an expandable catalogue of smart locks and auxiliary smart device such as surveillance cameras and sensors for additional security. Smart contract controlled smart door locks act as nodes to secure homes, offices, storage space, etc. When a guest node transacts with the smart lock node, full nodes of the blockchain network will authenticate both identities and verify the transaction before allowing the guest to open the door.
@@ -245,7 +250,7 @@ When there is a dispute between parties over damaged property and goods, the hos
 
 Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [10]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
 
-### Wallets
+### OkeyDokey Wallet
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
 
 #### Token Utility and Flow of Funds
@@ -312,17 +317,23 @@ Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon Unive
 Seongmin is a smart contract developer. He oversees OkeyDokey’s backend, from smart contracts to developer APIs. He is also responsible for the mobile client of OkeyDokey, thanks to his past experiences as a mobile developer. Seongmin majored in Electrical and Computer Engineering at Carnegie Mellon University.
 
 #### David Song
-David has always been interested in projects involving distributed systems. Before OkeyDokey, David's passion was Coffeesync, which was his take on synchronize file management on multiple clients. He is a Javascript enthusiast. His experience in distributed storage is invaluable to the team as we deal with blockchain optimized storage solutions in OkeyDokey.
+David majored in Computer Science at Carnegie Mellon University and has always been interested in projects involving distributed systems. Before OkeyDokey, David's passion was Coffeesync, which was his take on synchronize file management on multiple clients. He is a Javascript enthusiast. His experience in distributed storage is invaluable to the team as we deal with blockchain optimized storage solutions in OkeyDokey.
+
+#### Venessa Hwang
+Venessa studied Electrical and Computer Engineering and minored in Computer Science at Carnegie Mellon University. She worked as a software engineer at Fasoo in program analysis team and developed static code analysis tool. She is a Javascript enthusiast and currently a front-end web developer at OkeyDokey. 
+
+#### Benjamin Jung
+Benjamin studied at Purdue University with major in electrical engineering. He has worked at Duke Energy Indiana for a year. During his internship, his experiences various aspects of power generation/distribution operations, honing his knowledge of electrical engineering and learning new programs that are actually used in the industry.  Benjamin is a integrated circuitboard design engineer at OkeyDokey.    
 
 #### Ruiqi Wang
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
 ### Advisors
 #### Daniel Zhang
-Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a founder of P8, a top education and cultural incubator in Hunan Changsha with gross value of companies 3billion Rmb. His current work also includes, SkyUniversity J57, a 57 story building filled with Industry, research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention, . With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent.  
+Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a Founder of P8, a top education and cultural incubator in Hunan, Changsha, with gross value of companies 3 billion RMB. His current work also includes, Sky University J57, a 57 story building filled with industry research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention. With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent.  
 
-#### Dr. Bong Lee
-Dr. Bong Lee graduated from Stanford and worked for 12 years at New York University. Dr.Lee has been working as a car IT professional in the automotive field for 15 years. Established Xroad and achieved sales of 300 million USD by automobile telematics and listed on KOSDAQ. After that, Dr.Lee established Green Car, car sharing company, acquired by KT Kumho Rent-a-Car. At present, Green Car is operating more than 5,000 vehicles and is valued around 300 million USD.
+#### Sokho Jung
+Mr. Jung has over 25 years of investing and banking experiences in Asia and USA. His investing experiences encompass a variety of investing from private equity, venture capital, public equity and distressed debts. He is a Managing Director for Asia Growth Capital Advisors (“AGCA”), a Singapore-based private equity investment firm. Prior to AGCA, he worked with Credit Suisse Private Equity Asia Fund from 2008 to 2010 as the Managing Director for Korea and Standard Chartered Bank from 2002 to 2008 as Head of their Korean private equity business. He has also worked previously with Pacific Gemini Partners LLC in Los Angeles, Coopers & Lybrand LLP in New York and Bankers Trust in Seoul.  Mr. Jung holds a Bachelor's Degree from Seoul National University, Master of Science in Statistics and Operations Research and MBA from NYU, Leonard N. Stern School of Business.
 
 # ICO and Token Distribution
 
