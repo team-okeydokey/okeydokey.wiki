@@ -6,16 +6,14 @@ OkeyDokey is a platform that provides security, safety and comfort to connected 
 * Features
   * Blockchain smart contract library for device control
   * Home and building security monitoring and management application
-  * Smart Agent
-    * Machine learning to automatically recognize patterns of sensor activation.
-    * Decentralized Artificial Intelligence Software Agent System that coordinates device processes on a real-time basis. Individual smart agents coordinate their knowledge and activities and reason about the processes of coordination.
+  * Smart Agent: AI agent to coordinate device processes on a real-time basis.
 * Customers
   * B2C: Residential apartments and houses
   * B2B: Large institutions and commercial healthcare, education, retail, hospitality, housing rental property management, office, construction. Small and medium-sized offices and stores.
 
 #### Peer-to-peer accommodation rental marketplace application
 * Features
-  * Fully decentralized peer-to-peer rental marketplace where guest pay to host’s smart agents to gain time-based access to accommodations.
+  * Fully decentralized peer-to-peer accommodations rental marketplace.
 * Customers
   * Hosts: smart lock installed homeowners, office, storage managers, etc.
   * Guests: anyone looking to rent out homes, offices, storage space, etc.
@@ -125,18 +123,14 @@ OkeyDokey is about preventing accidents and any security problems through optimi
 * Features
   * Blockchain smart contract library for device control
   * Home and building security monitoring and management application
-  * Smart agent
-    * Machine learning to automatically recognize patterns of sensor activation.
-    * Decentralized Artificial Intelligence Software Agent System to controls and changes device processes on a real-time basis. Individual agents coordinate their knowledge and activities and reason about the processes of coordination.
-
+  * Smart Agent: AI agent to coordinate device processes on a real-time basis.
 * Customers
   * B2C: Residential apartments and houses
   * B2B: Large institutions and commercial healthcare, education, retail, hospitality, housing rental property management, office, construction. Small and medium-sized offices and stores.
 
-#### P2P Accommodation Rental Marketplace Application
+#### Peer-to-peer accommodation rental marketplace application
 * Features
-  * Fully decentralized peer-to-peer rental marketplace where guest pay to host’s smart agents to gain time-based access to accommodations.
-
+  * Fully decentralized peer-to-peer accommodations rental marketplace.
 * Customers
   * Hosts: smart lock installed homeowners, office, storage managers, etc.
   * Guests: anyone looking to rent out homes, offices, storage space, etc.
@@ -160,9 +154,11 @@ Due to exponential growth in connected devices, security and coordination within
 #### Machine Learning
 
 #### Artificial Intelligence and Multi-Smart Agent System
-OkeyDokey Smart Agent AI learns and adapts to the environment. It is an assistant that control and change device processes on a real-time basis to provides optimized living and work environment for the user. Smart agents will also be able sign and void smart contracts and interact with the environment and other smart agents and smart devices. In this context, they can be created on the basis of constraint programming using the Active Object technologies. It possesses “self-contained programmed process [8],” which includes some state and has the opportunity to interact with other smart agents and devices via Whisper, an off-chain messaging protocol.
+OkeyDokey Smart Agent AI learns and adapts to the environment. It is an assistant that control and change device processes on a real-time basis to provides optimized living and working environment for the user. Smart agents will also be able sign and void smart contracts and interact with the environment and other smart agents and smart devices. In this context, they can be created on the basis of constraint programming using the Active Object technologies. It possesses “self-contained programmed process [8],” which includes some state and has the opportunity to interact with other smart agents and devices via Whisper, an off-chain messaging protocol.
 
 OkeyDokey Smart Agents will be distributed to households, offices, factories, retail, etc. and networked in a decentralized manner. Furthermore, each Smart Agent devices will not be able to handle necessary skills, knowledge and resources of a global intelligent system on a single node. Therefore, OkeyDokey will introduce interoperable multi-agent system also known as decentralized artificial intelligence.
+
+
 
 ### Smart Contracts
 Blockchain is itself a major enabler of increased efficiency, reduced risk of fraud, and lower costs in booking transactions. The use of smart contracts to carry out transactions autonomously represents a bold evolution that is being actively explored by a few. Smart contracts are self-executing computer codes that automatically carry out functions once a triggering event has taken place. 
@@ -308,24 +304,35 @@ Former CEO of Samsung Engineering and CEO of Samsung C&T Co., Ltd.
 
 ### Team
 #### Chang-Yong Boo
-Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he operated systems integration for Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes, and OkeyDokey, blockchain integrated home and building security solutions. 
+#### Business Development
+Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes, and OkeyDokey, blockchain integrated home and building security solutions.
+
+#### Inmok Yoo
+#### Sales & Marketing Director
+Inmok Yoo is a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be directing sales and marketing strategies at OkeyDokey.
 
 #### Ryan Park
+#### Blockchain/Web Engineer
 Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Having comprehensive knowledge about web technologies, Ryan has worked as lead software engineer for Villim and researcher at Carnegie Mellon University Center for Machine Learning and Health, where he worked on various web applications ranging from social network to commercial applications. He was also an embedded systems researcher at WiseLab at Carnegie Mellon University and worked on a LoRaWan project. Currently, he is blockchain/web engineer at OkeyDokey.
 
 #### Seongmin Park
+#### Blockchain Engineer
 Seongmin is a smart contract developer. He oversees OkeyDokey’s backend, from smart contracts to developer APIs. He is also responsible for the mobile client of OkeyDokey, thanks to his past experiences as a mobile developer. Seongmin majored in Electrical and Computer Engineering at Carnegie Mellon University.
 
 #### David Song
+#### Blockchain Engineer
 David majored in Computer Science at Carnegie Mellon University and has always been interested in projects involving distributed systems. Before OkeyDokey, David's passion was Coffeesync, which was his take on synchronize file management on multiple clients. He is a Javascript enthusiast. His experience in distributed storage is invaluable to the team as we deal with blockchain optimized storage solutions in OkeyDokey.
 
 #### Venessa Hwang
+#### Web Developer
 Venessa studied Electrical and Computer Engineering and minored in Computer Science at Carnegie Mellon University. She worked as a software engineer at Fasoo in program analysis team and developed static code analysis tool. She is a Javascript enthusiast and currently a front-end web developer at OkeyDokey. 
 
 #### Benjamin Jung
-Benjamin studied at Purdue University with major in electrical engineering. He has worked at Duke Energy Indiana for a year. During his internship, his experiences various aspects of power generation/distribution operations, honing his knowledge of electrical engineering and learning new programs that are actually used in the industry.  Benjamin is a integrated circuitboard design engineer at OkeyDokey.    
+#### Embedded Systems Engineer
+Benjamin studied at Purdue University with major in electrical engineering. He has worked at Duke Energy Indiana for a year. During his internship, his experiences various aspects of power generation/distribution operations, honing his knowledge of electrical engineering and learning new programs that are actually used in the industry.  Benjamin is integrated circuit design engineer and embedded systems engineer at OkeyDokey.    
 
 #### Ruiqi Wang
+#### Public Relations
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
 ### Advisors
@@ -336,7 +343,6 @@ Having been trained as an architect at Carnegie Mellon University, he continued 
 Mr. Jung has over 25 years of investing and banking experiences in Asia and USA. His investing experiences encompass a variety of investing from private equity, venture capital, public equity and distressed debts. He is a Managing Director for Asia Growth Capital Advisors (“AGCA”), a Singapore-based private equity investment firm. Prior to AGCA, he worked with Credit Suisse Private Equity Asia Fund from 2008 to 2010 as the Managing Director for Korea and Standard Chartered Bank from 2002 to 2008 as Head of their Korean private equity business. He has also worked previously with Pacific Gemini Partners LLC in Los Angeles, Coopers & Lybrand LLP in New York and Bankers Trust in Seoul.  Mr. Jung holds a Bachelor's Degree from Seoul National University, Master of Science in Statistics and Operations Research and MBA from NYU, Leonard N. Stern School of Business.
 
 # ICO and Token Distribution
-
 ### Token Supply and Distribution
 | Total supply | 1,000,000,000 KEY Tokens |
 | --- | --- |
