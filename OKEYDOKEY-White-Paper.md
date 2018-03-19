@@ -1,10 +1,15 @@
 # **OKEYDOKEY One Page Summary**
-OkeyDokey is blockchain based door opening solutions that delivers safe and convenient security added value to customers.
+OkeyDokey is an intelligent door opening solution that delivers safe and convenient security through blockchain technology.
 
 ### OkeyDokey Products and Services
-#### Door opening solution
+#### IoT access control and security solution
 * Features
-  * Door opening and security management application
+  * Smart Lock
+    * OkeyDokey smart lock hardware for homes
+    * User-friendly application
+  * Artificial Intelligence Agent
+    * Machine learning to automatically recognize patterns activation.
+    * Decentralized Artificial Intelligence Agents to reason and coordinate action upon activity patterns.
 * Customers
   * B2B: Large institutions and commercial healthcare, education, retail, hospitality, housing rental property management, office, construction. Small and medium-sized offices and stores.
   * B2C: Residential apartments and houses
@@ -27,7 +32,7 @@ OkeyDokey is blockchain based door opening solutions that delivers safe and conv
     * [Granting Remote Access to Guests](#granting-remote-access-to-guests)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [Blockchain Security for Door Opening Solutions](#blockchain-security-for-door-opening-solutions)
-  * [Interoperability and Coordination](#interoperability-and-coordination)
+  * [Intelligent Security Coordination](#intelligent-security-coordination)
   * [OkeyDokey Products and Services](#okeydokey-products-and-services)
     * [Blockchain Based Door Opening Solutions](#blockchain-based-door-opening-solutions)
     * [P2P Accommodation Rental Marketplace Application](#p2p-accommodation-rental-marketplace-application)
@@ -89,10 +94,10 @@ On-demand service providers have long seen the typical low-tech door as an imped
 Connected devices and smart locks have a great potential to leverage sharing access to new heights. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and eliminate unnecessary costs involved when sharing their homes, offices, etc.
 
 # OkeyDokey Value Proposition
-OkeyDokey is blockchain based door opening solutions that delivers safe and convenient security added value to customers.
+OkeyDokey is blockchain based door opening solutions that delivers safe and convenient security added value to customers. OkeyDokey utilizes blockchain’s crypto-economic consensus algorithm as baseline protocol standard for trusted IoT interaction. Blockchain system eliminates any security risk of transaction data being manipulated. OkeyDokey also provides open-source smart contract library and artificial intelligence agent to coordinate smart devices to actively search for most optimal ways to provide security and safety for homes and buildings.
 
 ### Blockchain Security for Door Opening Solutions
-OkeyDokey Network is equipped with following features to provide world’s strongest IoT network security for home and building security. OkeyDokey utilizes blockchain’s crypto-economic consensus algorithm as baseline protocol standard for trusted IoT interaction. Blockchain system eliminates any security risk of transaction data being manipulated. OkeyDokey also provides open-source smart contract library and artificial intelligence agent to coordinate smart devices to actively search for most optimal ways to provide security and safety for homes and buildings.
+OkeyDokey Network is equipped with following features to provide world’s strongest IoT network security for home and building security.
 
 #### Device Firmware Hashing
 Device firmware can be hashed into the blockchain on a continual basis. If a malware alters the firmware code, can the hash failure will alert the device owners to foul play. This is not dissimilar to an immune system flagging a foreign body.
@@ -106,8 +111,8 @@ Each transaction is made through multi-sig smart contracts signed with transacti
 #### Device Reputation Systems
 Each device has a public address. Cryptographic authentication and reputation algorithms are encrypted into the devices. Then the device is audited and given its identity on the blockchain and identity will be irreversible. 
 
-### Interoperability and Coordination
-Door opening solutions for buildings involves management of various access control mechanism. Because doors and smart locks involve different levels of security clearance and operators, devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. OkeyDokey will be providing open standards to accomplish interoperability, allowing devices to communicate directly without any centralized server.
+### Intelligent Security Coordination
+Door opening solutions for buildings involves management of various access control mechanism. Because doors and smart locks involve different levels of security clearance operations, devices must be able to trust and communicate amongst each other. Interoperability is achieved by implementing protocols or platforms that allow different IoT devices to trust and communicate with one another. OkeyDokey will be providing open standards to accomplish interoperability, allowing devices to communicate directly without any centralized server.
 
 OkeyDokey’s blockchain technology promotes Business Process Interoperability (BPI) without the need for a complex infrastructure. Interoperability lets various companies share authentication information with each other. OkeyDokey will enable users and devices of different parties to keep a shared identity stack for user identity authentication through blockchain. Furthermore, Whisper, a peer-to-peer communication protocol for smart locks is implemented to allow messaging between users and smart locks via the same blockchain network to coordinate systematic access control operations.
 
