@@ -15,8 +15,4 @@ Things, (IEEE Communication Survey Tutorrial, 2014) p. 16
 
 7. “The Sharing Economy: Sizing the Revenue Opportunity”, PwC, (2014)
 
-8. Ponomarev S., Voronkov A. E., Multi-agent systems and decentralized artificial superintelligence, p. 4
-
-9. Tom Simonite, “Moore’s Law Is Dead. Now What?”, MIT Technology REview, 13 May 2016 <https://www.technologyreview.com/s/601441/moores-law-is-dead-now-what/>
-
-10. Clement Lesaege, Federico Ast, Kleros White Paper, (January, 2018) pp. 6-7
+8. Clement Lesaege, Federico Ast, Kleros White Paper, (January, 2018) pp. 6-7
