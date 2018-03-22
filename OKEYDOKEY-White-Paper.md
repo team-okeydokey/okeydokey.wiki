@@ -1,10 +1,8 @@
-# **OKEYDOKEY One Page Summary**
+# **OKEYDOKEY**
 OkeyDokey is an blockchain based door opening solutions platform designed for security and flexibility.
 
-### OkeyDokey Business Model Canvas
-
-### OkeyDokey Unique Selling Point
-OkeyDokey's unique selling proposition can be described by security and flexible 
+### OkeyDokey's Unique Value
+OkeyDokey's unique value lies in blockchain based door opening solutions designed for security and to perform rental transactions. In terms of security, OkeyDokey Platform integrated smart locks and access control devices secured via smart contract and distributed ledger system that is practically impossible to hack. OkeyDokey also provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts.
 
 # Contents
 * [Introduction](#introduction)
@@ -93,7 +91,7 @@ Furthermore, Whisper protocol is utilized to enable a peer-to-peer/node-to-node 
 
 ### OkeyDokey Product and Service Offering
 #### Blockchain based Access Control Management DApp
-OkeyDokey will be providing OkeyDokey open-source smart contract library API is designed to be flexible, scalable and tailored for any door opening solutions. Manufacturers can leverage their brand and use our technology to pass along the convenience of blockchain-based access control and smart locks to their customers. Along with manufacturer products OkeyDokey will be providing native application that provides access control management application. 
+OkeyDokey will be providing OkeyDokey open-source smart contract library API is designed to be flexible, scalable and tailored for any door opening solutions. Manufacturers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based access control and smart locks to bring enhanced security to their customers. Along with manufacturer products OkeyDokey will be providing native application that provides access control management application. 
 
 #### P2P Accommodation Rental Marketplace DApp
 OkeyDokey is blockchain based door opening solutions that is not only designed for security but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.  
@@ -111,7 +109,8 @@ The Javascript library will be provided to provide solution for aforementioned l
 ### Smart Contracts
 Blockchain is itself a major enabler of increased efficiency, eliminated risk of hacking, and peer-to-peer rental booking transactions. Smart contracts are self-executing computer codes that automatically carry out functions once a triggering event has taken place. Blockchain secures transaction made through smart contract by its distributed nature providing security to physical objects that are controlled by the smart contracts. The use of smart contracts to carry out transactions autonomously represents a bold evolution that is being actively explored by a few. 
 
-#### Security  
+#### Security
+Configuring and granting user access involves deployment of smart contract in the blockchain network. Smart contract is deployed by depositing gas (small fee to create a block) and secured by thousands and even millions of nodes (in the case of public nodes). Each full node in the network owns a full copy of the all transaction data from genesis block to most recent block. For example, when granting access key to a certain user, a block containing the transaction data is created and distributed across millions of nodes that are continually updated and kept in sync. In order for a hacker to steal the access key, 51 percent of the nodes containing this block and every block thereafter must all be changed at the same time. This will require massive amounts of computing power, which makes it practically impossible, and disincentivised due to shear economic loss when performing such tasks.
 
 #### Rental Transaction
 For example, let’s assume a smart contract is written between the two parties (A and B). Once the transaction has been made and confirmation is entered into the blockchain, the funds will be released from the A’s wallet address and the smart contract would automatically disburse payment to the B’s wallet address. The confirmation of approval by the booking process is not a triggering event requiring action by any third-party payment processors or intermediaries; the payment is moves directly from guest’s wallet to host’s wallet.
@@ -143,8 +142,6 @@ Application modules can be described as a systematic series of smart contracts t
 
 ### Access Control Management
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Ecosystem is designed to allow integration with an expandable catalogue of smart devices. Smart contract embedded smart locks and access control devices act as parallel nodes of the user to verify its identity and secure through authentication through immutable blockchain ledger system.
-
-Any smart devices integrated with OkeyDokey Network will be embedded with Ethereum based smart contract. In the example of giving access to guest who have made booking on OkeyDokey platform, smart lock and access control systems become an ultimate door keeper/manager.
 
 OkeyDokey access control management system will provide a simple to use application that makes it easy to manage and maintain access control. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their home and building lock operation settings. 
 
@@ -184,20 +181,19 @@ OkeyDokey has provide settings parameters that allow different type of users to 
 #### Use Cases
 OkeyDokey will be providing native application that provides access control management tool for the following use cases. 
 
-* Smart Homes: With OkeyDokey you can define who goes where and when by creating profiles for your family, guests or even your dog walker. Smarter hosting with easy self check-in and check-out for accommodation rental guests without high fees. Keep track of who comes and goes 24/7 with instant notifications.
+* Homes: With OkeyDokey you can define who goes where and when by creating profiles for your family, guests or even your dog walker. Smarter hosting with easy self check-in and check-out for accommodation rental guests without intermediaries.
 
 * Hospitality Services: Accommodation is one of the most important aspects of a student's time during education. And quality accommodation should be about more than just a simple room. With Cosmos, Student Accommodation Developers and Campus Facility Management can expand and improve the scale, reach, and quality of student accommodation anywhere around the world.
 
-* Co-working Spaces: Handing over keys and managing use of coworking spaces can be costly and inconvenient. Incorporating smart lock technology with access control features removes the pain and the costs involved in running a co-working space. With Cosmos Access Control Platform, co-working spaces providers can centrally manage and automate to offer upscale and convenient experience while also reducing overhead.
+* Co-working Spaces: Handing over keys and managing use of co-working spaces can be costly and inconvenient. Incorporating smart lock technology with access control features removes the pain and the costs involved in running a co-working space. With OkeyDokey, co-working spaces providers can manage and automate to offer upscale and convenient experience while also reducing overhead.
 
-* Commercial, Industrial, Retail: Handling keys, arranging deliveries, and letting suppliers or business partners in across all your locations can be a challenge. We built MultiSite Manager to make it possible for Cosmos customers with multiple locations, to manage access for all their locations from one tool. Whether it’s 3 locations and 20 users, or 400 locations and 2000 users, MultiSite Manager makes managing access and subscription payments simple.
+* Commercial, Industrial, Retail: Handling keys, arranging deliveries, and letting suppliers or business partners in across all your locations can be a challenge. Managing multiple location becomes easy with OkeyDokey. Customers can manage multiple locations, to manage access for all their locations from one tool. Whether it’s 3 locations and 20 users, or 400 locations and 2000 users, OkeyDokey makes managing access simple.
 
-* Enterprises: Smart access control for businesses across the world. Cosmos is here for you to allow your own customers, access their businesses easily so you can focus on what needs to be done. Create access groups for employees and assign user rights, receive messages and alerts, view entry logs, block lost tags and oversee access across multiple locations or floors, from one app.
+* Enterprises: Smart access control for businesses across the world. OkeyDokey allows users to create access groups for employees and assign user rights, receive messages and alerts, view entry logs, block lost tags and oversee access across multiple locations or floors, from one app.
 
-* Healthcare and Commercial Banks: Healthcare facilities can use the Cosmos Access Control Platform to integrate into other security devices like motion sensors or personal alarm systems, and to easily and securely manage access to restricted areas.
+* Healthcare and Commercial Banks: OkeyDokey smart contract library API integrates into other security devices like motion sensors, surveillance cameras or alarm systems, and securely manage access to restricted areas.
 
-* Delivery Services: Let us help you get ahead of competition and closer to your customers. Whether you are a provider of delivery solutions, or an e-commerce giant; differentiate your brand and increase your value proposition with blockchain-based access control and smart lock integrations by Cosmos.
-
+* Delivery Services: Delivering things to customers’ doors constitutes an industry with a collective valuation in the trillions of dollars, and many legitimate businesses want an easier way to get through the door. With OkeyDokey user can now grant access to blockchain verified delivery services. Provider of delivery solutions, or an e-commerce giant; will be able to differentiate their brand and increase their value proposition.
 
 ### P2P Accommodation Rental Marketplace DApp
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. However, online services such as Airbnb and HomeAway provide high fees when making reservations. OkeyDokey eliminates these unnecessary booking and payment intermediaries. Rather it gives smart locks the power to enter into complex agreements and receive payments. For example, guest will be able to pay directly to smart locks, and once the transaction is confirmed, smart lock will automatically grant time based access.
@@ -230,7 +226,7 @@ Within the arbitration platform, prospective jurors are chosen through random se
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
 
 #### Token Utility and Flow of Funds
-KEY Token mainly serves as a usage token for any homeowners and building owners to pay in KEY Tokens for using the building access and security management services provided by manufacturers. KEY Token also serves as a usage token to participate in sharing economy. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
+KEY Token mainly serves as a usage token for any homeowners and building owners to pay in KEY Tokens for using access control management services provided by manufacturers. KEY Token also serves as a usage token to participate in sharing economy. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
 
 The flow of funds within the platform is realized by the use of KEY Tokens. KEY Token is a usage token used on the platform to transfer value between lock users to its manufacturers and guests to hosts. KEY Tokens can be exchanged for fiat currencies or vice versa (subject to exchange rates), and the well established cryptocurrencies such as Bitcoin and Ether.
 
@@ -243,9 +239,6 @@ Monthly usage fee will be charged for using Access Management App. It is pay-as-
 #### Payment in Sharing Economy
 Guests and hosts meet in the sharing economy marketplace application. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. The host receives transactions for rent in KEY Tokens from a temporary wallet. 
 
-# Customer Acquisition Strategy
-
-
 # Roadmap and Milestones
 ### Q1-Q2 2018 
 * White paper release and ICO
@@ -255,8 +248,8 @@ Guests and hosts meet in the sharing economy marketplace application. The guest 
 * Upcoming partnership announcement with major building development and construction firms 
 
 ### Q3 2018 
-* OkeyDokey incentivized review module update
-* OkeyDokey KYC and Arbitration module update
+* OkeyDokey P2P Accommodations Rental Marketplace Update
+* Upcoming partnership announcement with major building development and construction firms 
 * Beta prototype on Ethereum Testnet
 * OkeyDokey KEY Token valuation report release
 
@@ -278,20 +271,20 @@ Guests and hosts meet in the sharing economy marketplace application. The guest 
 # Team and Advisors
 ### Standing Advisor
 #### Yeonju Chung
-Former vice chairman of Samsung Group  
-Former CEO of Samsung Engineering and CEO of Samsung C&T Co., Ltd.
+Former Vice Chairman of Samsung Group  
+Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
 
 ### Team
 #### Chang-Yong Boo
-#### Business Development
+#### Business Development/Operations
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes, and OkeyDokey, blockchain integrated home and building security solutions.
 
 #### Jan Rothkegal
-#### Business Development 
+#### Business Development/Marketing Strategy
 Jan holds a MBA from Seoul National University and a Master in Management from ESSEC Business School. He has gained experience in cross-border M&A with Asia, structured products sales and B2B crowdsourcing.
 
 #### Inmok Yoo
-#### Sales & Marketing Director
+#### Sales Director
 Inmok Yoo is a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be directing sales and marketing strategies at OkeyDokey. 
 
 #### Ryan Park
