@@ -27,7 +27,6 @@ OkeyDokey's unique value lies in blockchain based door opening solutions designe
   * [P2P Accommodation Rental Marketplace DApp](#p2p-accommodation-rental-marketplace-dapp)
   * [OkeyDokey Wallet](#okeydokey-wallet)
     * [Token Utility and Flow of Funds](#token-utility-and-flow-of-funds)
-* [Customer Acquisition Strategy](#customer-acquisition-strategy)
 * [Roadmap and Milestones](#roadmap-and-milestones)
 * [Team and Advisors](#team-and-advisors)
 * [ICO and Token Distribution](#ico-and-token-distribution)
