@@ -271,44 +271,35 @@ Guests and hosts meet in the sharing economy marketplace application. The guest 
 # Team and Advisors
 ### Standing Advisor
 #### Yeonju Chung
-Former Vice Chairman of Samsung Group  
-Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
+* Former Vice Chairman of Samsung Group  
+* Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
 
 ### Team
-#### Chang-Yong Boo
-#### Business Development/Operations
+#### Chang-Yong Boo  |  Business Development/Operations
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes, and OkeyDokey, blockchain integrated home and building security solutions.
 
-#### Jan Rothkegal
-#### Business Development/Marketing Strategy
-Jan holds a MBA from Seoul National University and a Master in Management from ESSEC Business School. He has gained experience in cross-border M&A with Asia, structured products sales and B2B crowdsourcing.
+#### Jan Rothkegel  |  Business Development/Marketing Strategy
+Jan holds a MBA from Seoul National University and a Master in Management from ESSEC Business School. He has gained experience in cross-border M&A with Asia, structured products sales and B2B crowdsourcing. His experience in market research and analytics is an invaluable asset to OkeyDokey's long-term, forward-looking approach to planning with the fundamental goal; achieving a sustainable competitive advantage.
 
-#### Inmok Yoo
-#### Sales Director
+#### Inmok Yoo  |  Sales Director
 Inmok Yoo is a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be directing sales and marketing strategies at OkeyDokey. 
 
-#### Ryan Park
-#### Blockchain/Web Engineer
+#### Ryan Park  |  Blockchain/Web Engineer
 Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Having comprehensive knowledge about web technologies, Ryan has worked as lead software engineer for Villim and researcher at Carnegie Mellon University Center for Machine Learning and Health, where he worked on various web applications ranging from social network to commercial applications. He was also an embedded systems researcher at WiseLab at Carnegie Mellon University and worked on a LoRaWan project. Currently, he is blockchain/web engineer at OkeyDokey.
 
-#### Seongmin Park
-#### Blockchain Engineer
+#### Seongmin Park  |  Blockchain Engineer
 Seongmin is a smart contract developer. He oversees OkeyDokey’s backend, from smart contracts to developer APIs. He is also responsible for the mobile client of OkeyDokey, thanks to his past experiences as a mobile developer. Seongmin majored in Electrical and Computer Engineering at Carnegie Mellon University.
 
-#### David Song
-#### Blockchain Engineer
+#### David Song  |  Blockchain Engineer
 David majored in Computer Science at Carnegie Mellon University and has always been interested in projects involving distributed systems. Before OkeyDokey, David's passion was Coffeesync, which was his take on synchronize file management on multiple clients. He is a Javascript enthusiast. His experience in distributed storage is invaluable to the team as we deal with blockchain optimized storage solutions in OkeyDokey.
 
-#### Venessa Hwang
-#### Web Developer
+#### Venessa Hwang  |  Web Developer
 Venessa studied Electrical and Computer Engineering and minored in Computer Science at Carnegie Mellon University. She worked as a software engineer at Fasoo in program analysis team and developed static code analysis tool. She is a Javascript enthusiast and currently a front-end web developer at OkeyDokey. 
 
-#### Benjamin Jung
-#### Embedded Systems Engineer
+#### Benjamin Jung  |  Embedded Systems Engineer
 Benjamin studied at Purdue University with major in electrical engineering. He has worked at Duke Energy Indiana for a year. During his internship, his experiences various aspects of power generation/distribution operations, honing his knowledge of electrical engineering and learning new programs that are actually used in the industry.  Benjamin is integrated circuit design engineer and embedded systems engineer at OkeyDokey.    
 
-#### Ruiqi Wang
-#### Public Relations
+#### Ruiqi Wang  |  Public Relations
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
 ### Advisors
