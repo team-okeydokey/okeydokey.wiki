@@ -271,8 +271,7 @@ Guests and hosts meet in the sharing economy marketplace application. The guest 
 # Team and Advisors
 ### Standing Advisor
 #### Yeonju Chung
-* Former Vice Chairman of Samsung Group  
-* Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
+Former Vice Chairman of Samsung Group, Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
 
 ### Team
 #### Chang-Yong Boo  |  Business Development/Operations
