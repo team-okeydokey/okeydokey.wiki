@@ -182,7 +182,7 @@ OkeyDokey will be providing native application that provides access control mana
 
 * Homes: With OkeyDokey you can define who goes where and when by creating profiles for your family, guests or even your dog walker. Smarter hosting with easy self check-in and check-out for accommodation rental guests without intermediaries.
 
-* Hospitality Services: Accommodation is one of the most important aspects of a student's time during education. And quality accommodation should be about more than just a simple room. With Cosmos, Student Accommodation Developers and Campus Facility Management can expand and improve the scale, reach, and quality of student accommodation anywhere around the world.
+* Hospitality Services: Accommodation is one of the most important aspects of a traveller's time. And quality accommodation should be about more than just a simple room. With OkeyDokey, hospitality businesses can expand and improve the scale, reach, and quality of accommodation anywhere around the world.
 
 * Co-working Spaces: Handing over keys and managing use of co-working spaces can be costly and inconvenient. Incorporating smart lock technology with access control features removes the pain and the costs involved in running a co-working space. With OkeyDokey, co-working spaces providers can manage and automate to offer upscale and convenient experience while also reducing overhead.
 
