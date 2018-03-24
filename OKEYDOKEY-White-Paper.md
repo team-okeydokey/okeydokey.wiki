@@ -46,7 +46,7 @@ OkeyDokey provides flexibility by granting access to the right people at the rig
 #### Securing Physical Assets
 Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [1–2]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity.
 
-Nevertheless, over 50 to 200 billion IoT devices are expected to reach over 200 Billion USD by 2022 [3]. Smart lock market projected to reach 24.2 billion USD by 2024 [4]. Additionally, Internet of Things (IoT) security market expected to worth 29.02 Billion USD by 2022 [5]. Adoption of IoT smart locks is growing at a rapid rate. Nevertheless, there are risks when managing security for access control devices. 
+Nevertheless, over 50 to 200 billion IoT devices are expected to be installed globally by 2025 [3]. Smart lock market projected to reach 24.2 billion USD by 2024 [4]. Additionally, Internet of Things (IoT) security market expected to worth 29.02 Billion USD by 2022 [5]. Adoption of IoT smart locks is growing at a rapid rate. Nevertheless, there are risks when managing security for access control devices. 
 
 The growth of these markets is said to be propelled by the necessity to safeguard individuals from rapidly evolving threats. Consumers’ willingness to pay for security systems has increased as awareness for security. Demand for the IoT based door opening solution along with its network security will become the most important aspect in dealing with the safety of the users.
 
@@ -76,8 +76,6 @@ Furthermore, smart contracts can even control the process of physical asset thro
 
 # OkeyDokey Value Proposition
 ### Securing and Sharing Physical Assets
-OkeyDokey's value lies in providing access control solutions designed for ***securing and sharing of physical assets via blockchain based transactions***.
-
 Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
 
 OkeyDokey provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
