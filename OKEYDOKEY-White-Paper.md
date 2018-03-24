@@ -1,8 +1,12 @@
 # **OKEYDOKEY**
-OkeyDokey is a blockchain based door opening solutions platform designed for security and flexibility.
+OkeyDokey is a blockchain and IoT based access control solutions platform designed for securing and sharing of physical assets.
 
-### OkeyDokey's Unique Value
-OkeyDokey's unique value lies in blockchain based door opening solutions designed for security and to perform rental transactions. In terms of security, OkeyDokey Platform integrated smart locks and access control devices secured via smart contract and distributed ledger system that is practically impossible to hack. OkeyDokey also provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts.
+### OkeyDokey's Value
+OkeyDokey's value lies in providing access control solutions designed for **securing and sharing of physical assets via blockchain based transactions**.
+
+Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
+
+OkeyDokey provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
 
 # Contents
 * [Introduction](#introduction)
