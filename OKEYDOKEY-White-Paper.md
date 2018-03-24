@@ -11,7 +11,7 @@ OkeyDokey provides an ecosystem where smart locks and access control devices are
 # Contents
 * [Introduction](#introduction)
   * [Motive](#motive)
-    * [Security Risk in IoT](#security-risk-in-iot)
+    * [Securing Physical Assets](#securing-physical-assets)
     * [Granting Access to Guests](#granting-access-to-guests)
     * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
