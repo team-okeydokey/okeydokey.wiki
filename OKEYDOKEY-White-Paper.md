@@ -1,7 +1,7 @@
 # **OKEYDOKEY**
 OkeyDokey is a blockchain and IoT based access control solutions platform designed for securing and sharing of physical assets.
 
-### OkeyDokey Value Proposition
+### OkeyDokey's Unique Value
 OkeyDokey's value lies in providing access control solutions designed for ***securing and sharing of physical assets via blockchain based transactions***.
 
 Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
@@ -15,7 +15,7 @@ OkeyDokey provides an ecosystem where smart locks and access control devices are
     * [Granting Access to Guests](#granting-access-to-guests)
     * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
-  * [Securing and Sharing Physical Assets](#sharing-and-sharing-physical-assets)
+  * [Securing and Sharing Physical Assets](#securing-and-sharing-physical-assets)
   * [OkeyDokey Products and Services](#okeydokey-products-and-services)
     * [Access Control Management DApp](#access-control-management-dapp)
     * [P2P Rental Marketplace DApp](#p2p-rental-marketplace-dapp)
