@@ -293,14 +293,14 @@ Guests and hosts meet in the sharing economy marketplace application. The guest 
 Former Vice Chairman of Samsung Group, Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
 
 ### Team
-#### Chang-Yong Boo  |  Business Development/Operation Strategy
+#### Chang-Yong Boo  |  Business Development
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes and a co-founder of OkeyDokey.
 
-#### Jan Rothkegel  |  Business Development/Marketing Strategy
-Jan holds a MBA from Seoul National University and a Master in Management from ESSEC Business School. He has gained experience in cross-border M&A with Asia, structured products sales and B2B crowdsourcing. His experience in market research and analytics is an invaluable asset to OkeyDokey's long-term, forward-looking approach to planning with the fundamental goal; achieving a sustainable competitive advantage.
-
 #### Inmok Yoo  |  Sales Director
-Inmok Yoo is a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be directing sales and marketing strategies at OkeyDokey. 
+Inmok Yoo is a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be directing sales and marketing strategies at OkeyDokey.
+
+#### Jan Rothkegel  |  Marketing Strategy
+Jan holds a MBA from Seoul National University and a Master in Management from ESSEC Business School. He has gained experience in cross-border M&A with Asia, structured products sales and B2B crowdsourcing. His experience in market research and analytics is an invaluable asset to OkeyDokey's long-term, forward-looking approach to planning with the fundamental goal; achieving a sustainable competitive advantage. 
 
 #### Ryan Park  |  Blockchain/Web Engineer
 Ryan has majored in Electrical and Computer Engineering at Carnegie Mellon University. Having comprehensive knowledge about web technologies, Ryan has worked as lead software engineer for Villim and researcher at Carnegie Mellon University Center for Machine Learning and Health, where he worked on various web applications ranging from social network to commercial applications. He was also an embedded systems researcher at WiseLab at Carnegie Mellon University and worked on a LoRaWan project. Currently, he is blockchain/web engineer at OkeyDokey.
