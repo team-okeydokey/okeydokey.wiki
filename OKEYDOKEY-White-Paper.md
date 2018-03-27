@@ -16,7 +16,7 @@ OkeyDokey provides an ecosystem where smart locks and access control devices are
     * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [Securing and Sharing Physical Assets](#securing-and-sharing-physical-assets)
-  * [OkeyDokey Products and Services](#okeydokey-products-and-services)
+  * [OkeyDokey Product and Service Offering](#okeydokey-product-and-service-offering)
     * [Access Control Management DApp](#access-control-management-dapp)
     * [P2P Rental Marketplace DApp](#p2p-rental-marketplace-dapp)
 * [Technical Overview](#technical-overview)
