@@ -1,24 +1,23 @@
 # **OKEYDOKEY**
-OkeyDokey is a blockchain and IoT based access control solutions platform designed for securing and sharing of physical assets.
+OkeyDokey is blockchain based access control platform for IoT devices i.e.) smart locks and smart meters designed for securing and sharing of physical assets
+
+OkeyDokey’s vision is to bring safe environment for peers to securely manage and share their physical assets ubiquitously through blockchain and IoT technology. OkeyDokey will first be focusing on home and facility management applications to provide solutions for securing and sharing of accommodations via smart locks and clean energy via smart meters.
 
 ### OkeyDokey's Unique Value
 OkeyDokey's value lies in providing access control solutions designed for ***securing and sharing of physical assets via blockchain based transactions***.
 
-Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
+Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and smart meters via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure. Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
 
-OkeyDokey provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
+OkeyDokey provides an ecosystem where smart locks and smart meters are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
 
 # Contents
-* [Introduction](#introduction)
-  * [Motive](#motive)
-    * [Securing Physical Assets](#securing-physical-assets)
-    * [Granting Access to Guests](#granting-access-to-guests)
-    * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
+* [Motive](#motive)
+  * [Security](#security)
+  * [Sharing Economy](#sharing-economy)
+  * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [Securing and Sharing Physical Assets](#securing-and-sharing-physical-assets)
   * [OkeyDokey Product and Service Offering](#okeydokey-product-and-service-offering)
-    * [Access Control Management DApp](#access-control-management-dapp)
-    * [P2P Rental Marketplace DApp](#p2p-rental-marketplace-dapp)
 * [Technical Overview](#technical-overview)
   * [Decentralized Application](#decentralized-application)
   * [Smart Contracts](#smart-contracts)
@@ -34,7 +33,7 @@ OkeyDokey provides an ecosystem where smart locks and access control devices are
 * [ICO and Token Distribution](#ico-and-token-distribution)
 * [Disclaimer](#disclaimer)
 
-# Introduction
+# Motive
 Internet of Things is becoming a large portion of our life. With the exponential growth of IoT devices, security is becoming important. Particularly in access control because it is closely related to the safety of the user.
 Smart locks bring convenience but are vulnerable to various attacks, making safety and privacy a huge concern.
  
@@ -42,8 +41,7 @@ OkeyDokey provides access control solutions platform that secures physical asset
  
 OkeyDokey provides flexibility by granting access to the right people at the right time via blockchain technology. Renting out one's physical asset is safe, convenient and cost effective. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
 
-### Motive
-#### Securing Physical Assets
+### Security
 Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [1–2]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity.
 
 Nevertheless, over 50 to 200 billion IoT devices are expected to be installed globally by 2025 [3]. Smart lock market projected to reach 24.2 billion USD by 2024 [4]. Additionally, Internet of Things (IoT) security market expected to worth 29.02 Billion USD by 2022 [5]. Adoption of IoT smart locks is growing at a rapid rate. Nevertheless, there are risks when managing security for access control devices. 
@@ -60,14 +58,14 @@ Problems present connected IoT devices may face listed below.
 * Corruption resistant sensor impression history - need for a tamper-resistant distributed 'digital alibi'
 * Danger of hub device collecting information from connected devices being hacked
 
-#### Granting Access to Guests
+### Sharing Economy
 Over the past decade, the world has witnessed the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. By 2025, sharing economy market will grow to $335 billion US Dollars [6].
 
 On-demand service providers have long seen the typical low-tech door as an impediment to expansion. Smart-lock developers and home security companies also have been putting resources into the space, alongside a number of venture investors. Many legitimate businesses also want an easier way to get through the door. After all, delivering things to customers’ doors, either inside or out, constitutes an industry with a collective valuation in the trillions of dollars.
 
 Connected devices and smart locks have a great potential to leverage sharing access to new heights. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and eliminate unnecessary costs involved when sharing their physical assets.
 
-#### Need for Blockchain and Smart Contracts 
+### Need for Blockchain and Smart Contracts 
 When making monetary transactions over the internet, intermediaries have been trustworthy services that provided contractual and arbitration services. This is due to lack of identity when making transactions over the internet, hence, these intermediaries provide various features such as verified accounts, insurance policies, reviews to provide an ecosystem where customers can trust one another. 
 
 With blockchain technology intermediaries become unnecessary. Smart contracts simplify and automates transaction processes. Smart contract is a program that runs on the blockchain network intended to digitally facilitate, verify, or enforce the negotiation or performance of a contract. Smart contracts allow the performance of credible transactions without third parties. Smart contracts not only define the rules and penalties around an agreement in the same way that a traditional contract does, but also automatically enforce those obligations.
@@ -296,7 +294,7 @@ Former Vice Chairman of Samsung Group, Former CEO of Samsung Engineering and Sam
 #### Chang-Yong Boo  |  Business Development
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes and a co-founder of OkeyDokey.
 
-#### Inmok Yoo  |  Sales Director
+#### Inmok Yoo  |  Marketing & Sales
 Inmok Yoo is a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be directing sales and marketing strategies at OkeyDokey.
 
 #### Jan Rothkegel  |  Marketing Strategy
@@ -311,11 +309,11 @@ Seongmin is a smart contract developer. He oversees OkeyDokey’s backend, from 
 #### David Song  |  Blockchain Engineer
 David majored in Computer Science at Carnegie Mellon University and has always been interested in projects involving distributed systems. Before OkeyDokey, David's passion was Coffeesync, which was his take on synchronize file management on multiple clients. He is a Javascript enthusiast. His experience in distributed storage is invaluable to the team as we deal with blockchain optimized storage solutions in OkeyDokey.
 
-#### Venessa Hwang  |  Web Developer
+#### Venessa Hwang  |  Blockchain/Web Engineer
 Venessa studied Electrical and Computer Engineering and minored in Computer Science at Carnegie Mellon University. She worked as a software engineer at Fasoo in program analysis team and developed static code analysis tool. She is a Javascript enthusiast and currently a front-end web developer at OkeyDokey. 
 
-#### Benjamin Jung  |  Embedded Systems Engineer
-Benjamin studied at Purdue University with major in electrical engineering. He has worked at Duke Energy Indiana for a year. During his internship, his experiences various aspects of power generation/distribution operations, honing his knowledge of electrical engineering and learning new programs that are actually used in the industry.  Benjamin is integrated circuit design engineer and embedded systems engineer at OkeyDokey.    
+#### Benjamin Jung  |  Embedded Systems
+Benjamin studied at Purdue University with major in electrical engineering. He has worked at Duke Energy Indiana for a year. He worked on various aspects of power generation/distribution operations, honing his knowledge of electrical engineering and learning new programs that are actually used in the energy industry.  Benjamin is integrated circuit design engineer and embedded systems engineer at OkeyDokey.
 
 #### Ruiqi Wang  |  Public Relations
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
