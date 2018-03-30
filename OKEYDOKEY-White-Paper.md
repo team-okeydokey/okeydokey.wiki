@@ -1,14 +1,14 @@
 # **OKEYDOKEY**
-OkeyDokey is blockchain based access control platform for IoT devices i.e.) smart locks and smart meters designed for securing and sharing of physical assets
+OkeyDokey is blockchain based access control platform for IoT devices i.e.) smart locks designed for securing and sharing of physical assets
 
-OkeyDokey’s vision is to bring safe environment for peers to securely manage and share their physical assets ubiquitously through blockchain and IoT technology. OkeyDokey will first be focusing on home and facility management applications to provide solutions for securing and sharing of accommodations via smart locks and clean energy via smart meters.
+OkeyDokey’s vision is to bring safe environment for peers to securely manage and share their physical assets ubiquitously through blockchain and IoT technology. OkeyDokey will first be focusing on home and facility management applications to provide solutions for securing and sharing of homes, offices and storage spaces via smart connected door locks.
 
 ### OkeyDokey's Unique Value
 OkeyDokey's value lies in providing access control solutions designed for ***securing and sharing of physical assets via blockchain based transactions***.
 
-Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and smart meters via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure. Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
+Access control deals with securing . Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and smart meters via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure. Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
 
-OkeyDokey provides an ecosystem where smart locks and smart meters are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
+OkeyDokey provides an ecosystem where smart locks are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing homes, offices and storage spaces is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
 
 # Contents
 * [Motive](#motive)
