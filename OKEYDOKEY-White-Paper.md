@@ -1,22 +1,16 @@
-# **OKEYDOKEY**
-OkeyDokey is blockchain based access control platform for IoT devices i.e.) smart locks designed for securing and sharing of physical assets
+### Introduction
+***"Opening doors to ubiquitous asset utilization."***
 
-OkeyDokey’s vision is to bring safe environment for peers to securely manage and share their physical assets ubiquitously through blockchain and IoT technology. OkeyDokey will first be focusing on home and facility management applications to provide solutions for securing and sharing of homes, offices and storage spaces via smart connected door locks.
+OkeyDokey is blockchain and IoT based access control system that integrates digital payment transactions with access to physical assets via smart connected door locks. 
 
-### OkeyDokey's Unique Value
-OkeyDokey's value lies in providing access control solutions designed for ***securing and sharing of physical assets via blockchain based transactions***.
-
-Access control deals with securing . Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and smart meters via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure. Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
-
-OkeyDokey provides an ecosystem where smart locks are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing homes, offices and storage spaces is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
+Everything that we own are unused in some point in our daily lives. All of these values left unused can be found in our homes, supply chains and cities. Owners of these assets usually don't notice it driving down the productivity and efficiency in our cities. OkeyDokey's vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. As our first step, we will provide  smart connected door lock system for accommodations, offices and storage spaces that is operated via blockchain based digital payment transactions. This whitepaper will go in-depth about how smart connected door lock system interacting directly with blockchain based digital payment transactions will eventually open doors to ubiquitous sharing economy.
 
 # Contents
 * [Motive](#motive)
-  * [Sharing Economy](#sharing-economy)
-  * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [Securing and Sharing Physical Assets](#securing-and-sharing-physical-assets)
   * [Business Process Interoperability](#business-process-interoperability)
+  * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [Technical Overview](#technical-overview)
   * [Decentralized Application](#decentralized-application)
   * [Smart Contracts](#smart-contracts)
@@ -34,6 +28,10 @@ OkeyDokey provides an ecosystem where smart locks are able to perform secured an
 * [Disclaimer](#disclaimer)
 
 # Motive
+Idle assets are everywhere. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. These under-utilized assets can be found in our homes, supply chains and cities.
+
+OkeyDokey’s vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. Our first mission is to provide a protocol for digital payment transactions that directly gives access to accommodations, offices and storage spaces via blockchain integrated smart locks. Owners of these assets can now rest assured that smart connected door locks will receive bookings, payments, and open doors to the right guest at the right time.  
+
 Internet of Things is becoming a large portion of our life. With the exponential growth of IoT devices, security is becoming important. Particularly in access control because it is closely related to the safety of the user.
 Smart locks bring convenience but are vulnerable to various attacks, making safety and privacy a huge concern.
  
