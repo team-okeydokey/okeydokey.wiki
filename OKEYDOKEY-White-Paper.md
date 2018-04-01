@@ -6,7 +6,7 @@ OkeyDokey's vision is to drive productivity in sharing economy services by provi
 # Contents
 * [Motive](#motive)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
-  * [OkeyDokey Products and Services](#okeydokey-products-and-services)
+  * [Business Model](#business-model)
   * [For Property Owners](#for-property-owners)
   * [For Guests](#for-guests)
   * [For Online Platform Providers](#for-online-platform-providers)
@@ -35,9 +35,6 @@ Many strides have been made over the past decade for the world to witness the ri
 Over the past decade, along with the growth of sharing economy, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [3–4]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Connecting physical objects to digital marketplaces for transactions will leverage sharing economy concept to new heights, creating new values that haven't been witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
 
 Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
-1. Payment processing
-2. Booking / reservations management
-3. Access control management 
 
 #### Payment processing 
 Stripe, Braintree Fee Average 3% 
@@ -48,10 +45,10 @@ Stripe, Braintree Fee Average 3%
 #### Access control management
 Hiring a manager to give out keys. Smart lock is used for convenience but payment processing is not integrated therefore it requires different services. 
 
-This process is compressible and the three activities can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
+The service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
 # OkeyDokey Value Proposition
-OkeyDokey will provide a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing digital transaction at minimal cost, smart locks automatically receiving and managing booking transactions at no cost, and opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
+OkeyDokey will provide a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing P2P digital payment transaction at minimal cost, smart locks automatically receiving and managing booking transactions at no cost, and opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
 
 Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks. Furthermore, with easier accessibility values created for guests and owner's operations involving minimal costs, return on investment for OkeyDokey smart locks system has a very promising outlook.
 
