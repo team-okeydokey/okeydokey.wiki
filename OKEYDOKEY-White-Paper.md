@@ -35,20 +35,19 @@ Many strides have been made over the past decade for the world to witness the ri
 Over the past decade, along with the growth of sharing economy, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [3–4]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Connecting physical objects to digital marketplaces for transactions will leverage sharing economy concept to new heights, creating new values that haven't been witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
 
 # OkeyDokey Value Proposition
-Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, these services are far from bringing streamlined process where the quality of user-oriented services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
+Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
 1. Payment processing
 2. Booking / reservations management
 3. Access control management 
 
-This process is compressible and the three activities can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
-
 The following table is comparison of OkeyDokey's offering versus current services.
 | Service Categories | OkeyDokey | Current Services | 
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Payment processing | Blockchain based digital transaction minimal cost | Stripe, Braintree Fee Average 3% | 
 | Booking management | Receive and manage booking transactions at no cost | 3rd party booking management tool with monthly fee | 
 | Access control management | Automatically opens doors to verified guests who have booked. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible  | Hiring a manager to give out keys. Smart lock is used for convenience but payment processing is not integrated therefore it requires different services. | 
 
+This process is compressible and the three activities can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
 OkeyDokey will provide a system where digital transactions is integrated directly to accommodations, offices and storage spaces via blockchain integrated smart locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks.
 
