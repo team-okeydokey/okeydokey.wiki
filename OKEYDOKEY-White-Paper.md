@@ -34,28 +34,35 @@ Many strides have been made over the past decade for the world to witness the ri
 
 Over the past decade, along with the growth of sharing economy, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [3–4]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Connecting physical objects to digital marketplaces for transactions will leverage sharing economy concept to new heights, creating new values that haven't been witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
 
-# OkeyDokey Value Proposition
 Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
 1. Payment processing
 2. Booking / reservations management
 3. Access control management 
 
-The following table is comparison of OkeyDokey's offering versus current services.
-| Service Categories | OkeyDokey | Current Services | 
-| --- | --- | --- |
-| Payment processing | Blockchain based digital transaction minimal cost | Stripe, Braintree Fee Average 3% | 
-| Booking management | Receive and manage booking transactions at no cost | 3rd party booking management tool with monthly fee | 
-| Access control management | Automatically opens doors to verified guests who have booked. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible  | Hiring a manager to give out keys. Smart lock is used for convenience but payment processing is not integrated therefore it requires different services. | 
+#### Payment processing 
+Stripe, Braintree Fee Average 3% 
+
+#### Booking management
+3rd party booking management tool with monthly fee
+
+#### Access control management
+Hiring a manager to give out keys. Smart lock is used for convenience but payment processing is not integrated therefore it requires different services. 
 
 This process is compressible and the three activities can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
-OkeyDokey will provide a system where digital transactions is integrated directly to accommodations, offices and storage spaces via blockchain integrated smart locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks.
+# OkeyDokey Value Proposition
+OkeyDokey will provide a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing digital transaction at minimal cost, smart locks automatically receiving and managing booking transactions at no cost, and opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
+
+Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks. Furthermore, with easier accessibility values created for guests and owner's operations involving minimal costs, return on investment for OkeyDokey smart locks system has a very promising outlook.
 
 ### Business Model
 
+
 ### For Property Owners
 
+
 ### For Guests
+
 
 ### For Online Platform Providers
 OkeyDokey is blockchain based door opening solutions that is not only designed for security but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.
@@ -67,7 +74,9 @@ Cost Effectiveness
 Business Process Interoperability
 
 ### For Construction Companies and Developers
-OkeyDokey will be providing OkeyDokey open-source smart contract library API is designed to be flexible, scalable and tailored for any door opening solutions. Manufacturers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based access control and smart locks to bring enhanced security to their customers. Along with manufacturer products OkeyDokey will be providing native application that provides access control management application. 
+OkeyDokey smart connected door lock is designed to be flexible, scalable and tailored for any door opening solutions. Construction companies and developers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based smart connected door locks to bring flexible access control usage to their customers.
+
+Furthermore, 
 
 # Technical Overview
 
