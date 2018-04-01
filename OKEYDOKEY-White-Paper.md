@@ -43,7 +43,8 @@ Stripe, Braintree Fee Average 3%
 3rd party booking management tool with monthly fee
 
 #### Access control management
-Hiring a manager to give out keys. Smart lock is used for convenience but payment processing is not integrated therefore it requires different services. 
+* Hiring a manager to give out keys 
+* Smart lock can be utilized for convenience but 1)it may involve monthly fee and 2)vulnerable to attacks due to centralized IoT network having single point of failure.
 
 The service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
