@@ -44,12 +44,12 @@ Stripe, Braintree Fee Average 3%
 
 #### Access control management
 * Hiring a manager to give out keys 
-* Smart lock can be utilized for convenience but 1)it may involve monthly fee and 2)vulnerable to attacks due to centralized IoT network having single point of failure.
+* Smart lock can be utilized for convenience but 1) involves monthly usage fee 2) vulnerable to attacks due to centralized IoT network having single point of failure.
 
 The service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
 # OkeyDokey Value Proposition
-OkeyDokey will provide a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing P2P digital payment transaction at minimal cost, smart locks automatically receiving and managing booking transactions at no cost, and opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
+OkeyDokey will provide a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing 1) P2P digital payment transaction at minimal cost, 2) smart locks automatically receiving and managing booking transactions at no cost, and 3) opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
 
 Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks. Furthermore, with easier accessibility values created for guests and owner's operations involving minimal costs, return on investment for OkeyDokey smart locks system has a very promising outlook.
 
