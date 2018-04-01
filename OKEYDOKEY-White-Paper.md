@@ -7,28 +7,21 @@ Everything that we own are unused in some point in our daily lives. All of these
 
 # Contents
 * [Motive](#motive)
-  * [Lack of Asset Utilization](#lack-of-asset-utilization)
-  * [Secured Transaction and IoT Interaction](#secured-transaction-and-iot-interaction)
-  * [Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
   * [OkeyDokey Products and Services](#okeydokey-products-and-services)
-  * [For Owners of Assets](#for-owners-of-assets)
-    * [Easy Accessibility](#easy-accessibility)
-    * [Cost Effectiveness](#cost-effectiveness)
+  * [For Property Owners](#for-property-owners)
+  * [For Guests](#for-guests)
   * [For Online Platform Providers](#for-online-platform-providers)
-    * [Business Process Interoperability](#business-process-interoperability)
   * [For Construction and Developers](#for-construction-and-developers)
-    * [Customers Acquisition Value](#customer-acquisition-value)
-  * [For Door Lock Manufacturers](#for-door-lock-manufacturers)
-    * [Customers Acquisition Value](#customer-acquisition-value)
 * [Technical Overview](#technical-overview)
   * [Decentralized Application](#decentralized-application)
   * [Smart Contracts](#smart-contracts)
   * [Decentralized Databases](#decentralized-databases)
   * [Internet of Things Interaction](#internet-of-things-interaction)
   * [Application Programming Integration](#application-programming-integration)
-* [Use Cases](#use-cases)
+* [OkeyDokey Features](#okeydokey-features)
   * [Access Control Management](#access-control-management)
+  * [P2P Marketplace DApp](p2p-marketplace-dapp)
   * [Digital Marketplace Integration](#digital-marketplace-integration)
   * [OkeyDokey Wallet](#okeydokey-wallet)
     * [Token Utility and Flow of Funds](#token-utility-and-flow-of-funds)
@@ -38,74 +31,32 @@ Everything that we own are unused in some point in our daily lives. All of these
 * [Disclaimer](#disclaimer)
 
 # Motive
-Idle assets are everywhere. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. These under-utilized assets can be found in our homes, supply chains and cities.
+Idle assets are everywhere. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. These under-utilized assets can be found in our homes, supply chains and cities. Strides have been made over the past decade for the world to witness the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers. 
 
-OkeyDokey’s vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. Our first mission is to provide a protocol for digital payment transactions that directly gives access to accommodations, offices and storage spaces via blockchain integrated smart locks. Owners of these assets can now rest assured that smart connected door locks will receive bookings, payments, and open doors to the right guest at the right time.  
-
-Internet of Things is becoming a large portion of our life. With the exponential growth of IoT devices, security is becoming important. Particularly in access control because it is closely related to the safety of the user.
-Smart locks bring convenience but are vulnerable to various attacks, making safety and privacy a huge concern.
- 
-OkeyDokey provides access control solutions platform that secures physical assets through IoT and blockchain technology. Blockchain is decentralized and has no single point of failure. In order that hack the system, all nodes must be manipulated at the same time. Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
- 
-OkeyDokey provides flexibility by granting access to the right people at the right time via blockchain technology. Renting out one's physical asset is safe, convenient and cost effective. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
-
-### Security
-Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [1–2]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity.
-
-Nevertheless, over 50 to 200 billion IoT devices are expected to be installed globally by 2025 [3]. Smart lock market projected to reach 24.2 billion USD by 2024 [4]. Additionally, Internet of Things (IoT) security market expected to worth 29.02 Billion USD by 2022 [5]. Adoption of IoT smart locks is growing at a rapid rate. Nevertheless, there are risks when managing security for access control devices. 
-
-The growth of these markets is said to be propelled by the necessity to safeguard individuals from rapidly evolving threats. Consumers’ willingness to pay for security systems has increased as awareness for security. Demand for the IoT based door opening solution along with its network security will become the most important aspect in dealing with the safety of the users.
-
-Problems present connected IoT devices may face listed below.
-
-* Secure device connectivity
-* Corruptable/spoofable individual device identity and reputation
-* Stealing information from devices locally
-* Hacking into devices and spoofing output data (Stuxnet)
-* Physical tampering and malware manipulation
-* Corruption resistant sensor impression history - need for a tamper-resistant distributed 'digital alibi'
-* Danger of hub device collecting information from connected devices being hacked
-
-### Sharing Economy
-Over the past decade, the world has witnessed the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers, rather than a traditional corporate vendor. By 2025, sharing economy market will grow to $335 billion US Dollars [6].
-
-On-demand service providers have long seen the typical low-tech door as an impediment to expansion. Smart-lock developers and home security companies also have been putting resources into the space, alongside a number of venture investors. Many legitimate businesses also want an easier way to get through the door. After all, delivering things to customers’ doors, either inside or out, constitutes an industry with a collective valuation in the trillions of dollars.
-
-Connected devices and smart locks have a great potential to leverage sharing access to new heights. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and eliminate unnecessary costs involved when sharing their physical assets.
-
-### Need for Blockchain and Smart Contracts 
-When making monetary transactions over the internet, intermediaries have been trustworthy services that provided contractual and arbitration services. This is due to lack of identity when making transactions over the internet, hence, these intermediaries provide various features such as verified accounts, insurance policies, reviews to provide an ecosystem where customers can trust one another. 
-
-With blockchain technology intermediaries become unnecessary. Smart contracts simplify and automates transaction processes. Smart contract is a program that runs on the blockchain network intended to digitally facilitate, verify, or enforce the negotiation or performance of a contract. Smart contracts allow the performance of credible transactions without third parties. Smart contracts not only define the rules and penalties around an agreement in the same way that a traditional contract does, but also automatically enforce those obligations.
-
-Furthermore, smart contracts can even control the process of physical asset through blockchain integrated IoT devices, where IoT devices become nodes where they engage in peer-to-peer transactions. For example, smart phone will engage in a with a smart lock to negotiate a price of a room, pay and open doors directly without the need of any intermediaries. Furthermore, identity management for the IoT devices can be done through registration of devices in the blockchain. It is highly unlikely to create numerous fake accounts that you can through conventional internet platform services. 
+By 2025, sharing economy market will grow to $335 billion US Dollars [6]. Along with internet based service providers of accommodations rentals, connected devices and smart locks have a great potential to leverage sharing access to new heights. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and eliminate unnecessary costs involved when sharing their physical assets.
 
 # OkeyDokey Value Proposition
-### Securing and Sharing Physical Assets
-Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
-
-OkeyDokey provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
-
-Following features provide secure transaction value when securing and sharing any type of physical asset via OkeyDokey Platform. 
-
-#### Device Firmware Hashing
-Device firmware can be hashed into the blockchain on a continual basis. If a malware alters the firmware code, can the hash failure will alert the device owners to foul play. This is not dissimilar to an immune system flagging a foreign body.
-
-#### Device Identity Protocol
-Each device has a blockchain public key. Devices encrypt messages to each other (challenge/responses) to ensure the device is in control of its own identity. Is it best to require a universal identity protocol for all devices?
-
-#### Verifying Transaction
-Each transaction is made through multi-sig smart contracts signed with transacting parties’ private keys. This transaction becomes part of the encrypted block. For example, when a user transacting with the smart lock to receive access, user will sign the smart contract with his or her private key. In order opening the lock, the blockchain will verify the transaction whether user’s private key matches the private key signed in the smart contract.
-
-#### Device Reputation Systems
-Each device has a public address. Cryptographic authentication and reputation algorithms are encrypted into the devices. Then the device is audited and given its identity on the blockchain and identity will be irreversible. 
+OkeyDokey’s vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. Our first mission is to provide a protocol for digital payment transactions that directly gives access to accommodations, offices and storage spaces via blockchain integrated smart locks. Owners of these assets can now rest assured that smart connected door locks will receive bookings, payments, and open doors to the right guest at the right time. 
 
 ### OkeyDokey Product and Service Offering
-#### Access Control Management DApp
-OkeyDokey will be providing OkeyDokey open-source smart contract library API is designed to be flexible, scalable and tailored for any door opening solutions. Manufacturers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based access control and smart locks to bring enhanced security to their customers. Along with manufacturer products OkeyDokey will be providing native application that provides access control management application. 
+#### Business Model Canvas
 
-#### P2P Rental Marketplace DApp
-OkeyDokey is blockchain based door opening solutions that is not only designed for security but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.  
+### For Property Owners
+
+### For Guests
+
+### For Online Platform Providers
+OkeyDokey is blockchain based door opening solutions that is not only designed for security but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.
+
+#### Easier Accessibility for Customers
+
+#### Cost Effectiveness
+
+#### Business Process Interoperability
+
+
+### For Construction and Developers
+OkeyDokey will be providing OkeyDokey open-source smart contract library API is designed to be flexible, scalable and tailored for any door opening solutions. Manufacturers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based access control and smart locks to bring enhanced security to their customers. Along with manufacturer products OkeyDokey will be providing native application that provides access control management application. 
 
 # Technical Overview
 
@@ -151,7 +102,42 @@ OkeyDokey’s current working prototype is smart door lock. A user’s interacti
 * Any authorized user can trigger a “open door lock” command. Once the user presses “open” in the DApp, a message will be sent over to the Ethereum network directly from the user’s DApp client to the designated door lock. This message will follow the Whisper protocol, a messaging protocol part of the devp2p Ethereum standard.
 * Once the door lock receives the Whisper message, it will verify the sender’s address with the deployed smart contract. Note the fee-less nature of the process.
 
-# Applications
+### Securing IoT Devices
+Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [1–2]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity.
+
+Nevertheless, over 50 to 200 billion IoT devices are expected to be installed globally by 2025 [3]. Smart lock market projected to reach 24.2 billion USD by 2024 [4]. Additionally, Internet of Things (IoT) security market is expected to worth 29.02 Billion USD by 2022 [5]. Adoption of IoT smart locks is growing at a rapid rate. Nevertheless, there are risks when managing security for access control devices. 
+
+The growth of these markets is said to be propelled by the necessity to safeguard individuals from rapidly evolving threats. Consumers’ willingness to pay for security systems has increased as awareness for security. Demand for the IoT based door opening solution along with its network security will become the most important aspect in dealing with the safety of the users.
+
+Problems present connected IoT devices may face listed below.
+
+* Secure device connectivity
+* Corruptable/spoofable individual device identity and reputation
+* Stealing information from devices locally
+* Hacking into devices and spoofing output data (Stuxnet)
+* Physical tampering and malware manipulation
+* Corruption resistant sensor impression history - need for a tamper-resistant distributed 'digital alibi'
+* Danger of hub device collecting information from connected devices being hacked
+
+Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
+
+OkeyDokey provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
+
+Following features provide secure transaction value when securing and sharing any type of physical asset via OkeyDokey Platform. 
+
+#### Device Firmware Hashing
+Device firmware can be hashed into the blockchain on a continual basis. If a malware alters the firmware code, can the hash failure will alert the device owners to foul play. This is not dissimilar to an immune system flagging a foreign body.
+
+#### Device Identity Protocol
+Each device has a blockchain public key. Devices encrypt messages to each other (challenge/responses) to ensure the device is in control of its own identity. Is it best to require a universal identity protocol for all devices?
+
+#### Verifying Transaction
+Each transaction is made through multi-sig smart contracts signed with transacting parties’ private keys. This transaction becomes part of the encrypted block. For example, when a user transacting with the smart lock to receive access, user will sign the smart contract with his or her private key. In order opening the lock, the blockchain will verify the transaction whether user’s private key matches the private key signed in the smart contract.
+
+#### Device Reputation Systems
+Each device has a public address. Cryptographic authentication and reputation algorithms are encrypted into the devices. Then the device is audited and given its identity on the blockchain and identity will be irreversible. 
+
+# OkeyDokey Features
 Application modules can be described as a systematic series of smart contracts to provide functioning application for the users. OkeyDokey has four main modules to bring viable product operations: Access Control Management, P2P Accommodation Rental Marketplace, and OkeyDokey Wallet (Ethereum ERC 20 token standard) module.
 
 ### Access Control Management
@@ -201,15 +187,9 @@ OkeyDokey will be providing native application that provides access control mana
 
 * Co-working Spaces: Handing over keys and managing use of co-working spaces can be costly and inconvenient. Incorporating smart lock technology with access control features removes the pain and the costs involved in running a co-working space. With OkeyDokey, co-working spaces providers can manage and automate to offer upscale and convenient experience while also reducing overhead.
 
-* Commercial, Industrial, Retail: Handling keys, arranging deliveries, and letting suppliers or business partners in across all your locations can be a challenge. Managing multiple location becomes easy with OkeyDokey. Customers can manage multiple locations, to manage access for all their locations from one tool. Whether it’s 3 locations and 20 users, or 400 locations and 2000 users, OkeyDokey makes managing access simple.
-
 * Enterprises: Smart access control for businesses across the world. OkeyDokey allows users to create access groups for employees and assign user rights, receive messages and alerts, view entry logs, block lost tags and oversee access across multiple locations or floors, from one app.
 
-* Healthcare and Commercial Banks: OkeyDokey smart contract library API integrates into other security devices like motion sensors, surveillance cameras or alarm systems, and securely manage access to restricted areas.
-
-* Delivery Services: Delivering things to customers’ doors constitutes an industry with a collective valuation in the trillions of dollars, and many legitimate businesses want an easier way to get through the door. With OkeyDokey user can now grant access to blockchain verified delivery services. Provider of delivery solutions, or an e-commerce giant; will be able to differentiate their brand and increase their value proposition.
-
-### P2P Accommodation Rental Marketplace DApp
+### P2P Marketplace DApp
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. However, online services such as Airbnb and HomeAway provide high fees when making reservations. OkeyDokey eliminates these unnecessary booking and payment intermediaries. Rather it gives smart locks the power to enter into complex agreements and receive payments. For example, guest will be able to pay directly to smart locks, and once the transaction is confirmed, smart lock will automatically grant time based access.
 
 IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Platform is designed to allow integration with an expandable catalogue of smart locks. Smart contract controlled smart door locks act as nodes to secure rental accommodations. When a guest node transacts with the smart lock node, full nodes of the blockchain network will authenticate both identities and verify the transaction before allowing the guest to open the door.
@@ -231,21 +211,12 @@ When a guest leaves the rented property, the guest can tap the checkout button b
 
 In case of a conflict such as damaged goods or property, the host can request an arbitration to take place. During this process, KEY Tokens kept in the Security Deposit Wallet. Both guest and hosts will go through the arbitration proceedings. Upon the closure of arbitration, the funds will be transferred to the winning party’s wallet address.
 
-#### Incentivized Review and Curation
-The cumulation of reviews create very effective curation value for its users. Users who create content are rewarded for their review and ratings. Users who upvote content are also rewarded for helping to curate the best review content available on the site. KEY Tokens are rewarded for sharing quality voices and curations. Well curated reviews are valuable asset for every user when renting out homes because users want assurance when booking. Because there is value, it should be incentivized.
-
-There is a fixed amount of KEY Tokens to distribute to those create quality reviews and curation. Therefore, deciding on who can upvote reviews should be the users actually is trying to book a rental. Every upvote is proportional to the booking made by the user. This scheme is introduced to eliminate N-Person Prisoner’s Dilemma whereby each individual voter defects by voting for themselves where no currency will end up distributed amongst the network. Through OkeyDokey upvote scheme, no upvotes will count unless the user make s reservation. This method creates a virtuous cycle in the following manner.
-
-* Potential guest takes look at the host’s room, vehicle, venue, etc. and reads the review. This guest will look for honest and transparent review with pictures that displays most current status of the room for assurance when booking. 
-
-* The only way the curator, in this case potential guest, is incentivized with KEY Token is by upvoting the review before booking. If he or she doesn’t book, no KEY Tokens will be distributed.
-
-* For the reviewer, this review system  incentivizes the reviewer (who have previously booked the host’s room, vehicle, venue, etc.) to post most up-to-date, quality information in order for his or her review to be upvoted.
-
 #### Arbitration
 When there is a dispute between parties over damaged property and goods, the host has the option to fill out a claim form and send the issue for arbitration. Only hosts who have requested the security deposit from the guest will be able to process the arbitration. The dispute will be sent to a third-party arbitration platform. The case can be selected by prospective jurors who are randomly chosen using a sequential proof of work seed mechanism. These jurors are shown evidence that is kept private via a hash encryption in order to protect the sensitive information of the users and provide a proof to the blockchain without revealing the data.
 
 Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [7]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
+
+### Digital Marketplace Integration
 
 ### OkeyDokey Wallet
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
