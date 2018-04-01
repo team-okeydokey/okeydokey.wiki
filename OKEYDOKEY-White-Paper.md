@@ -1,9 +1,7 @@
 ### Introduction
-***"Opening doors to ubiquitous asset utilization."***
-
 OkeyDokey is blockchain and IoT based access control system that integrates digital payment transactions with access to physical assets via smart connected door locks. 
 
-OkeyDokey's vision is to drive productivity in sharing economy services by providing easy accessibility and cost effective way for people to utilize idling assets. As our first step, we will provide smart connected door lock system for accommodations, offices and storage spaces that is operated via blockchain based digital payment transactions. This whitepaper will go in-depth about how smart connected door lock system interacting directly with blockchain based digital payment transactions will eventually open doors to ubiquitous asset utilization.
+OkeyDokey's vision is to drive productivity in sharing economy services by providing easy accessibility and cost effective way for people to utilize idling assets. As our first step, we will provide smart connected door lock system for accommodations, offices and storage spaces that is operated via blockchain based digital payment transactions. This whitepaper will go more in depth about how smart connected door lock system that is integrated with blockchain based digital payment transactions provide more productive ways to share assets, and even open doors to ubiquitous sharing economy.
 
 # Contents
 * [Motive](#motive)
@@ -12,7 +10,7 @@ OkeyDokey's vision is to drive productivity in sharing economy services by provi
   * [For Property Owners](#for-property-owners)
   * [For Guests](#for-guests)
   * [For Online Platform Providers](#for-online-platform-providers)
-  * [For Construction and Developers](#for-construction-and-developers)
+  * [For Construction Companies and Developers](#for-construction-companies-and-developers)
 * [Technical Overview](#technical-overview)
   * [Decentralized Application](#decentralized-application)
   * [Smart Contracts](#smart-contracts)
@@ -30,23 +28,31 @@ OkeyDokey's vision is to drive productivity in sharing economy services by provi
 * [Disclaimer](#disclaimer)
 
 # Motive
-The amount of assets accumulated globally is staggering, and idle assets are everywhere because the world is terrible at using them efficiently. For example, privately owned vehicles are in use 4% of the day, where as taxis are in use 50% of the day. Office spaces are in use 20% of the day. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. 
+The amount of assets accumulated globally is staggering, and idle assets are everywhere because the world is terrible at utilizing them efficiently. For example, privately owned vehicles are in use 4% of the day, where as taxis are in use 50% of the day. Office spaces are in use 20% of the day. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. 
 
-Many strides have been made over the past decade for the world to witness the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers. By 2025, sharing economy market will grow to $335 billion US Dollars [1]. Especially in accommodation sector, There are approximately 6.1 million vacation rental properties in Europe and US, generating revenue of $85 billion. Airbnb has over 1.5 million listings in 34,000 cities and 191 countries with the company value of $30 billion dollars. 
+Many strides have been made over the past decade for the world to witness the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers. By 2025, sharing economy market will grow to 335 billion US Dollars [1]. Especially in accommodation sector, There are approximately 6.1 million vacation rental properties in Europe and the US, generating revenue of 85 billion dollars. Airbnb has over 1.5 million listings in 34,000 cities and 191 countries with the company value of 30 billion dollars. 
 
-Along with the growth of sharing economy, over the past decade, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [3–4]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Literally connecting physical assets to digital marketplaces for transactions will leverage sharing access to new heights creating new values that we haven't been able to witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
+Over the past decade, along with the growth of sharing economy, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [3–4]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Connecting physical objects to digital marketplaces for transactions will leverage sharing economy concept to new heights, creating new values that haven't been witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
 
 # OkeyDokey Value Proposition
-In reality, sharing an accommodations to a guest involves several different service activities.
+Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, these services are far from bringing streamlined process where the quality of user-oriented services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
 1. Payment processing
 2. Booking / reservations management
 3. Access control management 
-This process is compressible and the three activities can be addressed through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
+
+This process is compressible and the three activities can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
+
+The following table is comparison of OkeyDokey's offering versus current services.
+| Service Categories | OkeyDokey | Current Services | 
+| --- | --- | --- | --- |
+| Payment processing | Blockchain based digital transaction minimal cost | Stripe, Braintree Fee Average 3% | 
+| Booking management | Receive and manage booking transactions at no cost | 3rd party booking management tool with monthly fee | 
+| Access control management | Automatically opens doors to verified guests who have booked. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible  | Hiring a manager to give out keys. Smart lock is used for convenience but payment processing is not integrated therefore it requires different services. | 
+
 
 OkeyDokey will provide a system where digital transactions is integrated directly to accommodations, offices and storage spaces via blockchain integrated smart locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks.
 
-### OkeyDokey Product and Service Offering
-#### Business Model Canvas
+### Business Model
 
 ### For Property Owners
 
@@ -55,14 +61,13 @@ OkeyDokey will provide a system where digital transactions is integrated directl
 ### For Online Platform Providers
 OkeyDokey is blockchain based door opening solutions that is not only designed for security but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.
 
-#### Easier Accessibility for Customers
+Easier Accessibility for Customers
 
-#### Cost Effectiveness
+Cost Effectiveness
 
-#### Business Process Interoperability
+Business Process Interoperability
 
-
-### For Construction and Developers
+### For Construction Companies and Developers
 OkeyDokey will be providing OkeyDokey open-source smart contract library API is designed to be flexible, scalable and tailored for any door opening solutions. Manufacturers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based access control and smart locks to bring enhanced security to their customers. Along with manufacturer products OkeyDokey will be providing native application that provides access control management application. 
 
 # Technical Overview
