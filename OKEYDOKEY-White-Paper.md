@@ -37,7 +37,7 @@ Over the past decade, along with the growth of sharing economy, economic shifts 
 Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
 
 #### Payment processing 
-Stripe, Braintree Fee Average 3% 
+3% average fee per transaction 
 
 #### Booking management
 3rd party booking management tool with monthly fee
