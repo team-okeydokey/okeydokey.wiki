@@ -3,14 +3,24 @@
 
 OkeyDokey is blockchain and IoT based access control system that integrates digital payment transactions with access to physical assets via smart connected door locks. 
 
-Everything that we own are unused in some point in our daily lives. All of these values left unused can be found in our homes, supply chains and cities. Owners of these assets usually don't notice it driving down the productivity and efficiency in our cities. OkeyDokey's vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. As our first step, we will provide  smart connected door lock system for accommodations, offices and storage spaces that is operated via blockchain based digital payment transactions. This whitepaper will go in-depth about how smart connected door lock system interacting directly with blockchain based digital payment transactions will eventually open doors to ubiquitous sharing economy.
+Everything that we own are unused in some point in our daily lives. All of these values left unused can be found in our homes, supply chains and cities. Owners of these assets usually don't notice it driving down the productivity and efficiency in our cities. OkeyDokey's vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. As our first step, we will provide  smart connected door lock system for accommodations, offices and storage spaces that is operated via blockchain based digital payment transactions. This whitepaper will go in-depth about how smart connected door lock system interacting directly with blockchain based digital payment transactions will eventually open doors to ubiquitous asset utilization.
 
 # Contents
 * [Motive](#motive)
+  * [Lack of Asset Utilization](#lack-of-asset-utilization)
+  * [Secured Transaction and IoT Interaction](#secured-transaction-and-iot-interaction)
+  * [Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
-  * [Securing and Sharing Physical Assets](#securing-and-sharing-physical-assets)
-  * [Business Process Interoperability](#business-process-interoperability)
-  * [Need for Blockchain and Smart Contracts](#need-for-blockchain-and-smart-contracts)
+  * [OkeyDokey Products and Services](#okeydokey-products-and-services)
+  * [For Owners of Assets](#for-owners-of-assets)
+    * [Easy Accessibility](#easy-accessibility)
+    * [Cost Effectiveness](#cost-effectiveness)
+  * [For Online Platform Providers](#for-online-platform-providers)
+    * [Business Process Interoperability](#business-process-interoperability)
+  * [For Construction and Developers](#for-construction-and-developers)
+    * [Customers Acquisition Value](#customer-acquisition-value)
+  * [For Door Lock Manufacturers](#for-door-lock-manufacturers)
+    * [Customers Acquisition Value](#customer-acquisition-value)
 * [Technical Overview](#technical-overview)
   * [Decentralized Application](#decentralized-application)
   * [Smart Contracts](#smart-contracts)
