@@ -37,7 +37,7 @@ Over the past decade, along with the growth of sharing economy, economic shifts 
 Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
 
 #### Payment processing 
-3% average fee per transaction 
+3rd party payment processors charging average fee of 3% per transaction 
 
 #### Booking management
 3rd party booking management tool with monthly fee
@@ -52,29 +52,6 @@ The service activities is compressible and can be addressed more optimally throu
 OkeyDokey will provide a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing 1) P2P digital payment transaction at minimal cost, 2) smart locks automatically receiving and managing booking transactions at no cost, and 3) opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
 
 Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks. Furthermore, with easier accessibility values created for guests and owner's operations involving minimal costs, return on investment for OkeyDokey smart locks system has a very promising outlook.
-
-### Business Model
-
-
-### For Property Owners
-
-
-### For Guests
-
-
-### For Online Platform Providers
-OkeyDokey is blockchain based door opening solutions that is not only designed for security but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.
-
-Easier Accessibility for Customers
-
-Cost Effectiveness
-
-Business Process Interoperability
-
-### For Construction Companies and Developers
-OkeyDokey smart connected door lock is designed to be flexible, scalable and tailored for any door opening solutions. Construction companies and developers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based smart connected door locks to bring flexible access control usage to their customers.
-
-Furthermore, 
 
 # Technical Overview
 
@@ -222,6 +199,15 @@ Upon check-in, the guest accesses the host’s smart door lock by using the mobi
 When a guest leaves the rented property, the guest can tap the checkout button by using mobile application. If there is a security deposit involved in the booking, and if no conflicts arise, the contract dispatches the KEY Tokens held in the security deposit address to the appropriate guest wallet addresses.
 
 In case of a conflict such as damaged goods or property, the host can request an arbitration to take place. During this process, KEY Tokens kept in the Security Deposit Wallet. Both guest and hosts will go through the arbitration proceedings. Upon the closure of arbitration, the funds will be transferred to the winning party’s wallet address.
+
+#### Incentivized Review and Curation
+The cumulation of reviews create very effective curation value for its users. Users who create content are rewarded for their review and ratings. Users who upvote content are also rewarded for helping to curate the best review content available on the site. KEY Tokens are rewarded for sharing quality voices and curations. Well curated reviews are valuable asset for every user when renting out homes because users want assurance when booking. Because there is value, it should be incentivized.
+
+There is a fixed amount of KEY Tokens to distribute to those create quality reviews and curation. Therefore, deciding on who can upvote reviews should be the users actually is trying to book a rental. Every upvote is proportional to the booking made by the user. This scheme is introduced to eliminate N-Person Prisoner’s Dilemma whereby each individual voter defects by voting for themselves where no currency will end up distributed amongst the network. Through OkeyDokey upvote scheme, no upvotes will count unless the user make s reservation. This method creates a virtuous cycle in the following manner.
+
+* Potential guest takes look at the host’s room, vehicle, venue, etc. and reads the review. This guest will look for honest and transparent review with pictures that displays most current status of the room for assurance when booking. 
+* The only way the curator, in this case potential guest, is incentivized with KEY Token is by upvoting the review before booking. If he or she doesn’t book, no KEY Tokens will be distributed. 
+* For the reviewer, this review system incentivizes the reviewer (who have previously booked the host’s room, vehicle, venue, etc.) to post most up-to-date, quality information in order for his or her review to be upvoted.
 
 #### Arbitration
 When there is a dispute between parties over damaged property and goods, the host has the option to fill out a claim form and send the issue for arbitration. Only hosts who have requested the security deposit from the guest will be able to process the arbitration. The dispute will be sent to a third-party arbitration platform. The case can be selected by prospective jurors who are randomly chosen using a sequential proof of work seed mechanism. These jurors are shown evidence that is kept private via a hash encryption in order to protect the sensitive information of the users and provide a proof to the blockchain without revealing the data.
