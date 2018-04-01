@@ -3,7 +3,7 @@
 
 OkeyDokey is blockchain and IoT based access control system that integrates digital payment transactions with access to physical assets via smart connected door locks. 
 
-Everything that we own are unused in some point in our daily lives. All of these values left unused can be found in our homes, supply chains and cities. Owners of these assets usually don't notice it driving down the productivity and efficiency in our cities. OkeyDokey's vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. As our first step, we will provide  smart connected door lock system for accommodations, offices and storage spaces that is operated via blockchain based digital payment transactions. This whitepaper will go in-depth about how smart connected door lock system interacting directly with blockchain based digital payment transactions will eventually open doors to ubiquitous asset utilization.
+OkeyDokey's vision is to drive productivity in sharing economy services by providing easy accessibility and cost effective way for people to utilize idling assets. As our first step, we will provide smart connected door lock system for accommodations, offices and storage spaces that is operated via blockchain based digital payment transactions. This whitepaper will go in-depth about how smart connected door lock system interacting directly with blockchain based digital payment transactions will eventually open doors to ubiquitous asset utilization.
 
 # Contents
 * [Motive](#motive)
@@ -24,19 +24,26 @@ Everything that we own are unused in some point in our daily lives. All of these
   * [P2P Marketplace DApp](p2p-marketplace-dapp)
   * [Digital Marketplace Integration](#digital-marketplace-integration)
   * [OkeyDokey Wallet](#okeydokey-wallet)
-    * [Token Utility and Flow of Funds](#token-utility-and-flow-of-funds)
 * [Roadmap and Milestones](#roadmap-and-milestones)
 * [Team and Advisors](#team-and-advisors)
 * [ICO and Token Distribution](#ico-and-token-distribution)
 * [Disclaimer](#disclaimer)
 
 # Motive
-Idle assets are everywhere. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. These under-utilized assets can be found in our homes, supply chains and cities. Strides have been made over the past decade for the world to witness the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers. 
+The amount of assets accumulated globally is staggering, and idle assets are everywhere because the world is terrible at using them efficiently. For example, privately owned vehicles are in use 4% of the day, where as taxis are in use 50% of the day. Office spaces are in use 20% of the day. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. 
 
-By 2025, sharing economy market will grow to $335 billion US Dollars [6]. Along with internet based service providers of accommodations rentals, connected devices and smart locks have a great potential to leverage sharing access to new heights. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and eliminate unnecessary costs involved when sharing their physical assets.
+Many strides have been made over the past decade for the world to witness the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers. By 2025, sharing economy market will grow to $335 billion US Dollars [1]. Especially in accommodation sector, There are approximately 6.1 million vacation rental properties in Europe and US, generating revenue of $85 billion. Airbnb has over 1.5 million listings in 34,000 cities and 191 countries with the company value of $30 billion dollars. 
+
+Along with the growth of sharing economy, over the past decade, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [3–4]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Literally connecting physical assets to digital marketplaces for transactions will leverage sharing access to new heights creating new values that we haven't been able to witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
 
 # OkeyDokey Value Proposition
-OkeyDokey’s vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. Our first mission is to provide a protocol for digital payment transactions that directly gives access to accommodations, offices and storage spaces via blockchain integrated smart locks. Owners of these assets can now rest assured that smart connected door locks will receive bookings, payments, and open doors to the right guest at the right time. 
+In reality, sharing an accommodations to a guest involves several different service activities.
+1. Payment processing
+2. Booking / reservations management
+3. Access control management 
+This process is compressible and the three activities can be addressed through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
+
+OkeyDokey will provide a system where digital transactions is integrated directly to accommodations, offices and storage spaces via blockchain integrated smart locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks.
 
 ### OkeyDokey Product and Service Offering
 #### Business Model Canvas
@@ -103,12 +110,6 @@ OkeyDokey’s current working prototype is smart door lock. A user’s interacti
 * Once the door lock receives the Whisper message, it will verify the sender’s address with the deployed smart contract. Note the fee-less nature of the process.
 
 ### Securing IoT Devices
-Over the past decade, economic shifts through implementation of technological concepts appeared such as cloud computing, Internet of Things (IoT), Semantic Web [1–2]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity.
-
-Nevertheless, over 50 to 200 billion IoT devices are expected to be installed globally by 2025 [3]. Smart lock market projected to reach 24.2 billion USD by 2024 [4]. Additionally, Internet of Things (IoT) security market is expected to worth 29.02 Billion USD by 2022 [5]. Adoption of IoT smart locks is growing at a rapid rate. Nevertheless, there are risks when managing security for access control devices. 
-
-The growth of these markets is said to be propelled by the necessity to safeguard individuals from rapidly evolving threats. Consumers’ willingness to pay for security systems has increased as awareness for security. Demand for the IoT based door opening solution along with its network security will become the most important aspect in dealing with the safety of the users.
-
 Problems present connected IoT devices may face listed below.
 
 * Secure device connectivity
