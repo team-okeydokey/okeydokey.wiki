@@ -138,9 +138,6 @@ Following features provide secure transaction value when securing and sharing an
 #### Device Firmware Hashing
 Device firmware can be hashed into the blockchain on a continual basis. If a malware alters the firmware code, can the hash failure will alert the device owners to foul play. This is not dissimilar to an immune system flagging a foreign body.
 
-#### Device Identity Protocol
-Each device has a blockchain public key. Devices encrypt messages to each other (challenge/responses) to ensure the device is in control of its own identity. Is it best to require a universal identity protocol for all devices?
-
 #### Verifying Transaction
 Each transaction is made through multi-sig smart contracts signed with transacting parties’ private keys. This transaction becomes part of the encrypted block. For example, when a user transacting with the smart lock to receive access, user will sign the smart contract with his or her private key. In order opening the lock, the blockchain will verify the transaction whether user’s private key matches the private key signed in the smart contract.
 
