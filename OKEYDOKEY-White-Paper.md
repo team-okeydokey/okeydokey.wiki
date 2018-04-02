@@ -1,7 +1,7 @@
 ### Introduction
 OkeyDokey is blockchain and IoT based access control system that integrates digital payment transactions with access to physical assets. 
 
-OkeyDokey’s vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. Our mission is to provide a system where blockchain based digital payment transaction is integrated with smart connected door locks, automatically granting access to accommodations, offices and storage spaces to those who’ve paid and been verified by the blockchain network. OkeyDokey reduces the complexities and operational cost in receiving and managing bookings, payments, and opening doors to the right guest at the right time. This whitepaper will go more in depth about how smart connected door lock system that is integrated with blockchain based digital payment transactions provide more productive ways to share assets, and even open doors to ubiquitous sharing economy.
+OkeyDokey’s vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. Our mission is to provide blockchain based digital payment transaction integrated smart connected door lock system, which automatically grants access to accommodations, offices and storage spaces to those who’ve paid and been verified by the blockchain network. OkeyDokey drives productivity by relieving the complexities and costs involved in both digital and physical operations of sharing economy. This whitepaper will go more in depth about how smart connected door lock system that is integrated with blockchain based digital payment transactions provide more productive ways to share assets, and even open doors to ubiquitous sharing economy.
 
 # Contents
 * [Motive](#motive)
@@ -148,16 +148,13 @@ Each device has a public address. Cryptographic authentication and reputation al
 Application modules can be described as a systematic series of smart contracts to provide functioning application for the users. OkeyDokey has four main modules to bring viable product operations: Access Control Management, P2P Accommodation Rental Marketplace, and OkeyDokey Wallet (Ethereum ERC 20 token standard) module.
 
 ### Access Control Management
-IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Ecosystem is designed to allow integration with an expandable catalogue of smart devices. Smart contract embedded smart locks and access control devices act as parallel nodes of the user to verify its identity and secure through authentication through immutable blockchain ledger system.
-
 OkeyDokey access control management system will provide a simple to use application that makes it easy to manage and maintain access control. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their home and building lock operation settings. 
 
 OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions.
 
 * Basic door management software system that is simple to add and delete doors/users as necessary
+* Booking and payment management for guest rental access
 * Flexible user access rights
-* Software Management Cards for activating card issuing system and initializing the door locks
-* Access management setting Cards for setting the Wireless Access Control Lock ID and “real time” clock.
 * Audits: Show and report on;
   * Lists of individual doors
   * Identiﬁcation of users
@@ -166,33 +163,35 @@ OkeyDokey has provide settings parameters that allow different type of users to 
   * All events relating to the operation of the software (Logins etc.)
 * Different levels for operators. (For building administrators)
 
-#### Door Settings
+#### Door settings
 [Add Zone] > [Add Floor] > [Add Room] 
 By choosing [Common Door] and [Common Door Type] to define the room property. If not, the room property will be define as normal room. After the latest guests open the door, the previous guest cannot open again. 
 * Room: All the cards that choose this room can open. 
 * Floor: All the opening cards of this floor can open. 
-* ALL: All opening card that issued by the systems can open. 
+* All: All opening card that issued by the systems can open. 
 
-#### User Access Settings
+#### Booking and payment management for guest rental access
+
+
+#### User access settings
 OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions. 
 * Guest access: give the user access to their room number, duration of their stay.
 * Floor access: give the user access to the floor number, the validity period.
 * Zone access:  give the user access to the building number, the validity period.
-* Guard access: give the user access by setting the validity period. The ‘Guard Card’ can open all the locks even when they are set to Privacy Mode.
 * Time access: give the user access at only certain time that needs to be set on the door. Typically this will be the current time, and you will need to allow for the time it takes to take the card from the computer to be presented to the door.
 * Limit access: limit access function is used to prevent access to a user when the user’s private key is reported lost or hacked. 
 * Stop access: when this card is used on a door, it will prevent all valid cards from accessing the door. To reactivate users, simply present this card to the door again.
 * Single access: only using for one time, can be issue and give to the guest in advance, but once used, cannot open again.
 * Limit all access: When this card is used on a door, it will prevent all valid guest cards from accessing the door.
 
-#### Use Cases
+#### Use cases
 OkeyDokey will be providing native application that provides access control management tool for the following use cases. 
 
 * Homes: With OkeyDokey you can define who goes where and when by creating profiles for your family, guests or even your dog walker. Smarter hosting with easy self check-in and check-out for accommodation rental guests without intermediaries.
 
-* Hospitality Services: Accommodation is one of the most important aspects of a traveller's time. And quality accommodation should be about more than just a simple room. With OkeyDokey, hospitality businesses can expand and improve the scale, reach, and quality of accommodation anywhere around the world.
+* Hospitality services: Accommodation is one of the most important aspects of a traveller's time. And quality accommodation should be about more than just a simple room. With OkeyDokey, hospitality businesses can expand and improve the scale, reach, and quality of accommodation anywhere around the world.
 
-* Co-working Spaces: Handing over keys and managing use of co-working spaces can be costly and inconvenient. Incorporating smart lock technology with access control features removes the pain and the costs involved in running a co-working space. With OkeyDokey, co-working spaces providers can manage and automate to offer upscale and convenient experience while also reducing overhead.
+* Co-working spaces: Handing over keys and managing use of co-working spaces can be costly and inconvenient. Incorporating smart lock technology with access control features removes the pain and the costs involved in running a co-working space. With OkeyDokey, co-working spaces providers can manage and automate to offer upscale and convenient experience while also reducing overhead.
 
 * Enterprises: Smart access control for businesses across the world. OkeyDokey allows users to create access groups for employees and assign user rights, receive messages and alerts, view entry logs, block lost tags and oversee access across multiple locations or floors, from one app.
 
