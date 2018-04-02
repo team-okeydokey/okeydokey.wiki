@@ -1,5 +1,5 @@
 ### Introduction
-OkeyDokey is blockchain and IoT based access control system that integrates digital payment transactions with access to physical objects/assets. 
+OkeyDokey is blockchain and IoT based access control system that integrates digital payment transactions with access to physical assets. 
 
 OkeyDokey’s vision is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize idling assets. Our mission is to provide a system where blockchain based digital payment transaction is integrated with smart connected door locks, automatically granting access to accommodations, offices and storage spaces to those who’ve paid and been verified by the blockchain network. OkeyDokey reduces the complexities and operational cost in receiving and managing bookings, payments, and opening doors to the right guest at the right time. This whitepaper will go more in depth about how smart connected door lock system that is integrated with blockchain based digital payment transactions provide more productive ways to share assets, and even open doors to ubiquitous sharing economy.
 
@@ -30,28 +30,49 @@ OkeyDokey’s vision is to drive productivity in cities by providing easy access
 # Motive
 The amount of assets accumulated globally is staggering, and idle assets are everywhere because the world is terrible at utilizing them efficiently. For example, privately owned vehicles are in use 4% of the day, where as taxis are in use 50% of the day. Office spaces are in use 20% of the day. From parked cars to accommodations, offices, storage spaces and etc. These untapped value in under-utilized commercial, personal and urban assets such as these is left unnoticed and becoming pervasive. 
 
-Many strides have been made over the past decade for the world to witness the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers. By 2025, sharing economy market will grow to 335 billion US Dollars [1]. Especially in accommodation sector, There are approximately 6.1 million vacation rental properties in Europe and the US, generating revenue of 85 billion dollars. Airbnb has over 1.5 million listings in 34,000 cities and 191 countries with the company value of 30 billion dollars. 
+Many strides have been made over the past decade for the world to witness the rise of a sharing economy; one where people use internet and mobile technologies to access goods and resources provided by their peers. By 2025, sharing economy market will grow to 335 billion US Dollars with CAGR of 29% [1]. Especially in accommodation sector, There are approximately 6.1 million vacation rental properties in Europe and the US, generating revenue of 85 billion dollars. Airbnb has over 1.5 million listings in 34,000 cities and 191 countries with the company value of 30 billion dollars. 
 
-Over the past decade, along with the growth of sharing economy, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [3–4]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Connecting physical objects to digital marketplaces for transactions will leverage sharing economy concept to new heights, creating new values that haven't been witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
+Over the past decade, along with the growth of sharing economy, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [2–3]. This evolution opened up the way for new features and applications that leverage ubiquitous connectivity. Connecting physical objects to digital marketplaces for transactions will leverage sharing economy concept to new heights, creating new values that haven't been witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
 
 Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
 
-#### Payment processing 
+**Payment processing**
+
 3rd party payment processors charging average fee of 3% per transaction 
 
-#### Booking management
+**Booking management**
+
 3rd party booking management tool with monthly fee
 
-#### Access control management
-* Hiring a manager to give out keys 
-* Smart lock can be utilized for convenience but 1) involves monthly usage fee 2) vulnerable to attacks due to centralized IoT network having single point of failure.
+**Access control management**
+* Managing time to give out keys or hiring someone to manage offline greeting services
+* Smart lock can be utilized for convenience but 1) involves monthly usage fee 2) vulnerable to attacks due to centralized IoT network having single point of failure
 
-The service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
+These  service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, the process of payment, reservation and access control management is compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
 # OkeyDokey Value Proposition
-OkeyDokey will provide a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing 1) P2P digital payment transaction at minimal cost, 2) smart locks automatically receiving and managing booking transactions at no cost, and 3) opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
+OkeyDokey provides a system where blockchain based digital transactions is integrated directly to accommodations, offices and storage spaces via smart connected door locks. In other words, when a guest books and pays through a digital marketplace the smart lock will be notified by the blockchain that the the guest has paid, it will then automatically grant access to the guest for the given time period. This process is made possible through blockchain's decentralized network performing 1) P2P digital payment transaction at minimal cost, 2) smart locks automatically receiving and managing booking transactions at no cost, and 3) opening doors to verified guests who have booked, which also involves no cost. Moreover, blockchain secures the transaction in a decentralized network, hence hacking is basically impossible. 
 
 Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks. Furthermore, with easier accessibility values created for guests and owner's operations involving minimal costs, return on investment for OkeyDokey smart locks system has a very promising outlook.
+
+### For Property Owners and Guests
+#### Easy accessibility for hosts
+OkeyDokey provides a streamlined management tool that is easy to use and hassle-free. OkeyDokey provides a management tool and smart door lock that automatically receive bookings, payments and open doors to guest that have been verified (booking-payment transaction) via blockchain network. Furthermore, property owners usually list their accommodations simultaneously on multiple distribution channels. They will be able to utilize OkeyDokey to manage and automatically synchronize multi-channel bookings and payments, and even grant access without anyone being present to open the door.
+
+#### Easy accessibility for guests
+OkeyDokey is blockchain based door opening solutions that is not only designed to provide easier accessibility in digital payments and but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.
+
+### For Online Platform Channels
+OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels allowing owners of OkeyDokey smart locks to list their accommodations simultaneously on multiple channels and automatically synchronize booking schedule via Ethereum blockchain network.
+
+#### Passing along added value to the customers
+Most property owners list their accommodations simultaneously on multiple channels. They will soon be able to experience the power of smart locks managing multi-channel bookings and payments, and even granting access automatically. Online accommodation rental platform channels can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based smart connected door locks to bring easier management tool for property owners and streamlined process of booking, payment, and door access to their customers.
+
+#### Business process interoperability
+OkeyDokey’s blockchain technology promotes Business Process Interoperability (BPI) without the need for a complex infrastructure. Interoperability lets various distribution channel companies share authentication information with each other. OkeyDokey will enable different businesses to keep a shared identity stack for user identity authentication.
+
+### For Construction Companies and Developers
+OkeyDokey smart connected door lock is designed to be flexible, scalable and tailored for any door opening solutions. Construction companies and developers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based smart connected door locks to bring flexible access control usage to their customers.
 
 # Technical Overview
 
@@ -215,6 +236,15 @@ When there is a dispute between parties over damaged property and goods, the hos
 Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [7]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
 
 ### Digital Marketplace Integration
+Property owners list their accommodations simultaneously on multiple channels. OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels. Owners will soon be able to experience the power of smart locks managing multiple channel bookings and payments, and even grant access automatically.
+
+#### Listing
+
+#### Synchronizing booking schedule
+
+#### Payment management
+
+#### Access Control
 
 ### OkeyDokey Wallet
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
