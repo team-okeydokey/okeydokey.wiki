@@ -19,8 +19,8 @@ OkeyDokey’s vision is to drive productivity in cities by providing easy access
   * [Application Programming Integration](#application-programming-integration)
 * [OkeyDokey Features](#okeydokey-features)
   * [Access Control Management](#access-control-management)
-  * [P2P Marketplace DApp](p2p-marketplace-dapp)
   * [Digital Marketplace Integration](#digital-marketplace-integration)
+  * [P2P Marketplace DApp](p2p-marketplace-dapp)
   * [OkeyDokey Wallet](#okeydokey-wallet)
 * [Roadmap and Milestones](#roadmap-and-milestones)
 * [Team and Advisors](#team-and-advisors)
@@ -110,7 +110,7 @@ Another option for data storage is the distributed file system. The OkeyDokey Ec
 ### Internet of Things Interaction
 The OkeyDokey Platform is designed to allow integration with an expandable catalogue of smart devices. OkeyDokey will be providing Javascript library as an API endpoint for third party developers to engage in development in the OkeyDokey platform. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.
 
-OkeyDokey’s current working prototype is smart door lock. A user’s interaction with a smart device is a two-step process. The device is initially registered under the user’s public address, and the user can invoke several actions assigned to each device. A practical use case of a smart door lock registration process would typically be as follows:
+A user’s interaction with a smart device is a two-step process. The device is initially registered under the user’s public address, and the user can invoke several actions assigned to each device. A practical use case of a smart door lock registration process would typically be as follows:
 
 * Upon receiving a new Smart Lock, the user will connect the both devices to the local wireless network.
 * After navigating to the device configurations page, the owner will register his/her public address. This will trigger a transaction from the Smart Agent and Smart Lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device.
@@ -122,18 +122,13 @@ OkeyDokey’s current working prototype is smart door lock. A user’s interacti
 Problems present connected IoT devices may face listed below.
 
 * Secure device connectivity
-* Corruptable/spoofable individual device identity and reputation
+* Corrupt individual device identity and reputation
 * Stealing information from devices locally
-* Hacking into devices and spoofing output data (Stuxnet)
+* Hacking into devices and spoofing output data
 * Physical tampering and malware manipulation
-* Corruption resistant sensor impression history - need for a tamper-resistant distributed 'digital alibi'
 * Danger of hub device collecting information from connected devices being hacked
 
-Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contract and distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
-
-OkeyDokey provides an ecosystem where smart locks and access control devices are able to perform secured and automated transaction involving digital payments to grant time-based access to guests via smart contracts. Sharing things is now safe, convenient and cost effective. OkeyDokey access control devices will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests without the need of any intermediaries.
-
-Following features provide secure transaction value when securing and sharing any type of physical asset via OkeyDokey Platform. 
+Access control deals with securing physical assets. Nevertheless, with IoT based access control, the network is vulnerable to various attacks. OkeyDokey controls smart locks and access control devices via smart contracts built on top of blockchain distributed ledger system that is practically impossible to hack. Unlike centralized IoT networks, blockchain is decentralized and has no single point of failure.  Any hacking attempt on blockchain network will require massive amounts of computing power, and the shear economic loss will disincentivize anyone who performs such tasks.
 
 #### Device Firmware Hashing
 Device firmware can be hashed into the blockchain on a continual basis. If a malware alters the firmware code, can the hash failure will alert the device owners to foul play. This is not dissimilar to an immune system flagging a foreign body.
@@ -145,36 +140,27 @@ Each transaction is made through multi-sig smart contracts signed with transacti
 Each device has a public address. Cryptographic authentication and reputation algorithms are encrypted into the devices. Then the device is audited and given its identity on the blockchain and identity will be irreversible. 
 
 # OkeyDokey Features
-Application modules can be described as a systematic series of smart contracts to provide functioning application for the users. OkeyDokey has four main modules to bring viable product operations: Access Control Management, P2P Accommodation Rental Marketplace, and OkeyDokey Wallet (Ethereum ERC 20 token standard) module.
-
 ### Access Control Management
 OkeyDokey access control management system will provide a simple to use application that makes it easy to manage and maintain access control. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their home and building lock operation settings. 
 
 OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions.
 
-* Basic door management software system that is simple to add and delete doors/users as necessary
+* Basic door management system that is simple to add and delete doors/users as necessary
 * Booking and payment management for guest rental access
 * Flexible user access rights
 * Audits: Show and report on;
   * Lists of individual doors
   * Identiﬁcation of users
   * Doors by floor, building, block, zone etc.
-  * A report of every opening/closing registered by all locks/readers
-  * All events relating to the operation of the software (Logins etc.)
-* Different levels for operators. (For building administrators)
-
-#### Door settings
-[Add Zone] > [Add Floor] > [Add Room] 
-By choosing [Common Door] and [Common Door Type] to define the room property. If not, the room property will be define as normal room. After the latest guests open the door, the previous guest cannot open again. 
-* Room: All the cards that choose this room can open. 
-* Floor: All the opening cards of this floor can open. 
-* All: All opening card that issued by the systems can open. 
+  * A report of every opening/closing registered by user managed smart locks
+  * All events relating to the operation of the software
+* Different levels for operators (For larger building administrators)
 
 #### Booking and payment management for guest rental access
+Once OkeyDokey smart lock is installed to the door, owners of the property will be able to utilize OkeyDokey access management system. This tool will allow the property owners to list their property and broadcast their listings to OkeyDokey partnered distribution channels. When a guest makes a reservation and payment through OkeyDokey system integrated distribution channel, transaction of smart contract will be deployed on the blockchain network. OkeyDokey smart lock management system will automatically collects and synchronizes booking and payment data provided by the blockchain. Once verification has been made by blockchain, the guest will be granted door access. 
 
-
-#### User access settings
-OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions. 
+#### Access settings parameters
+OkeyDokey is equipped with settings parameters that allow different type of users to access the door with corresponding restrictions. 
 * Guest access: give the user access to their room number, duration of their stay.
 * Floor access: give the user access to the floor number, the validity period.
 * Zone access:  give the user access to the building number, the validity period.
@@ -185,8 +171,6 @@ OkeyDokey has provide settings parameters that allow different type of users to 
 * Limit all access: When this card is used on a door, it will prevent all valid guest cards from accessing the door.
 
 #### Use cases
-OkeyDokey will be providing native application that provides access control management tool for the following use cases. 
-
 * Homes: With OkeyDokey you can define who goes where and when by creating profiles for your family, guests or even your dog walker. Smarter hosting with easy self check-in and check-out for accommodation rental guests without intermediaries.
 
 * Hospitality services: Accommodation is one of the most important aspects of a traveller's time. And quality accommodation should be about more than just a simple room. With OkeyDokey, hospitality businesses can expand and improve the scale, reach, and quality of accommodation anywhere around the world.
@@ -194,6 +178,20 @@ OkeyDokey will be providing native application that provides access control mana
 * Co-working spaces: Handing over keys and managing use of co-working spaces can be costly and inconvenient. Incorporating smart lock technology with access control features removes the pain and the costs involved in running a co-working space. With OkeyDokey, co-working spaces providers can manage and automate to offer upscale and convenient experience while also reducing overhead.
 
 * Enterprises: Smart access control for businesses across the world. OkeyDokey allows users to create access groups for employees and assign user rights, receive messages and alerts, view entry logs, block lost tags and oversee access across multiple locations or floors, from one app.
+
+### Digital Marketplace Integration
+With OkeyDokey digital marketplace listing feature, property owners list their accommodations simultaneously on multiple channels. OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels. Owners will soon be able to experience the power of smart locks managing multiple channel bookings and payments, and even grant access automatically without the need of owner's physical presence.
+
+#### Listing
+Once OkeyDokey smart lock is installed to the door, owners of the property will be able to utilize OkeyDokey access management system. This tool will allow the property owners to list their property and broadcast their listings to OkeyDokey partnered distribution channels.
+
+#### Synchronizing booking schedule
+When a guest books and pay KEY Tokens through OkeyDokey partnered distribution channel, it will transact via OkeyDokey smart contract and stored as confirmed transaction in the blockchain. Because it is stored in the blockchain's immutable ledger this transaction data will always be accessible to OkeyDokey. Double booking is not possible because all distribution channel will be sharing authenticated booked data provided by the blockchain network. Smart lock management system will automatically collect and synchronizes booking and payment transaction for the property owners to view on their front-end user interface. Property owners/hosts will never have to worry about double booking ever again.
+
+#### Payment management
+
+
+#### Access Control
 
 ### P2P Marketplace DApp
 Sharing economy is a very powerful idea where peers can come together to create and share wealth. However, online services such as Airbnb and HomeAway provide high fees when making reservations. OkeyDokey eliminates these unnecessary booking and payment intermediaries. Rather it gives smart locks the power to enter into complex agreements and receive payments. For example, guest will be able to pay directly to smart locks, and once the transaction is confirmed, smart lock will automatically grant time based access.
@@ -217,30 +215,10 @@ When a guest leaves the rented property, the guest can tap the checkout button b
 
 In case of a conflict such as damaged goods or property, the host can request an arbitration to take place. During this process, KEY Tokens kept in the Security Deposit Wallet. Both guest and hosts will go through the arbitration proceedings. Upon the closure of arbitration, the funds will be transferred to the winning party’s wallet address.
 
-#### Incentivized Review and Curation
-The cumulation of reviews create very effective curation value for its users. Users who create content are rewarded for their review and ratings. Users who upvote content are also rewarded for helping to curate the best review content available on the site. KEY Tokens are rewarded for sharing quality voices and curations. Well curated reviews are valuable asset for every user when renting out homes because users want assurance when booking. Because there is value, it should be incentivized.
-
-There is a fixed amount of KEY Tokens to distribute to those create quality reviews and curation. Therefore, deciding on who can upvote reviews should be the users actually is trying to book a rental. Every upvote is proportional to the booking made by the user. This scheme is introduced to eliminate N-Person Prisoner’s Dilemma whereby each individual voter defects by voting for themselves where no currency will end up distributed amongst the network. Through OkeyDokey upvote scheme, no upvotes will count unless the user make s reservation. This method creates a virtuous cycle in the following manner.
-
-* Potential guest takes look at the host’s room, vehicle, venue, etc. and reads the review. This guest will look for honest and transparent review with pictures that displays most current status of the room for assurance when booking. 
-* The only way the curator, in this case potential guest, is incentivized with KEY Token is by upvoting the review before booking. If he or she doesn’t book, no KEY Tokens will be distributed. 
-* For the reviewer, this review system incentivizes the reviewer (who have previously booked the host’s room, vehicle, venue, etc.) to post most up-to-date, quality information in order for his or her review to be upvoted.
-
 #### Arbitration
 When there is a dispute between parties over damaged property and goods, the host has the option to fill out a claim form and send the issue for arbitration. Only hosts who have requested the security deposit from the guest will be able to process the arbitration. The dispute will be sent to a third-party arbitration platform. The case can be selected by prospective jurors who are randomly chosen using a sequential proof of work seed mechanism. These jurors are shown evidence that is kept private via a hash encryption in order to protect the sensitive information of the users and provide a proof to the blockchain without revealing the data.
 
 Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [7]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
-
-### Digital Marketplace Integration
-Property owners list their accommodations simultaneously on multiple channels. OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels. Owners will soon be able to experience the power of smart locks managing multiple channel bookings and payments, and even grant access automatically.
-
-#### Listing
-
-#### Synchronizing booking schedule
-
-#### Payment management
-
-#### Access Control
 
 ### OkeyDokey Wallet
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
