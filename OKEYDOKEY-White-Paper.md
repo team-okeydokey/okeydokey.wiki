@@ -300,7 +300,7 @@ Mr. Jung has over 25 years of investing and banking experiences in Asia and USA.
 ## Token Supply and Distribution
 | Total supply | 1,000,000,000 KEY Tokens |
 | --- | --- |
-| Rate | 1 ETH = 40,000 KEY |
+| Rate | 1 ETH = 20,000 KEY |
  
 1,000,000,000 KEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
