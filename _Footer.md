@@ -7,6 +7,4 @@
 3. Perera, C., Zaslavsky, A., Christen, P., Georgakopoulos, D., Context Aware Computing for The Internet of
 Things, (IEEE Communication Survey Tutorrial, 2014) p. 16
 
-4. Chain of Things, Case Study 1: Chain of Security, [Blog Post], Retrieved from https://www.chainofthings.com/cs1chainofsecurity/
-
-5. Clement Lesaege, Federico Ast, Kleros White Paper, (January, 2018) pp. 6-7
+4. Clement Lesaege, Federico Ast, Kleros White Paper, (January, 2018) pp. 6-7
