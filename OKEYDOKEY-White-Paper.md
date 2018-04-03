@@ -141,9 +141,7 @@ Each device has a public address. Cryptographic authentication and reputation al
 
 # OkeyDokey Features
 ### Access Control Management
-OkeyDokey access control management system will provide a simple to use application that makes it easy to manage and maintain access control. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their home and building lock operation settings. 
-
-OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions.
+OkeyDokey access control management system will provide a simple to use application and even automated access control solutions that makes it easy to manage and maintain access control for space sharing applications. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their accommodations smart lock operation settings. OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions.
 
 * Basic door management system that is simple to add and delete doors/users as necessary
 * Booking and payment management for guest rental access
@@ -185,18 +183,14 @@ With OkeyDokey digital marketplace listing feature, property owners list their a
 #### Listing
 Once OkeyDokey smart lock is installed to the door, owners of the property will be able to utilize OkeyDokey access management system. This tool will allow the property owners to list their property and broadcast their listings to OkeyDokey partnered distribution channels.
 
-#### Synchronizing booking schedule
-When a guest books and pay KEY Tokens through OkeyDokey partnered distribution channel, it will transact via OkeyDokey smart contract and stored as confirmed transaction in the blockchain. Because it is stored in the blockchain's immutable ledger this transaction data will always be accessible to OkeyDokey. Double booking is not possible because all distribution channel will be sharing authenticated booked data provided by the blockchain network. Smart lock management system will automatically collect and synchronizes booking and payment transaction for the property owners to view on their front-end user interface. Property owners/hosts will never have to worry about double booking ever again.
-
-#### Payment management
-
+#### Managing booking schedule and payments
+When a guest books and pay KEY Tokens through OkeyDokey integrated distribution channel, it will transact via OkeyDokey smart contract and stored as confirmed transaction in the blockchain. Because it is stored in the blockchain's immutable ledger this transaction data will always be accessible to OkeyDokey. Double booking is not possible because all distribution channel will be sharing authenticated booked data provided by the blockchain network. Smart lock management system will automatically collect and synchronizes booking and payment transaction for the property owners to view on their front-end user interface. Property owners/hosts will never have to worry about double booking ever again.
 
 #### Access Control
+Opening doors to guests involves authentication process. OkeyDokey's blockchain integrated smart locks will only open doors to authenticated guests. When a booking transaction is made through OkeyDokey integrated 3rd party distribution channel, smart lock will check the authentication of the guest in the blockchain network. Once the guest's identification and transaction is verified, smart lock will grant access.
 
 ### P2P Marketplace DApp
-Sharing economy is a very powerful idea where peers can come together to create and share wealth. However, online services such as Airbnb and HomeAway provide high fees when making reservations. OkeyDokey eliminates these unnecessary booking and payment intermediaries. Rather it gives smart locks the power to enter into complex agreements and receive payments. For example, guest will be able to pay directly to smart locks, and once the transaction is confirmed, smart lock will automatically grant time based access.
-
-IoT device integration is a very important part of OkeyDokey Platform. OkeyDokey Platform is designed to allow integration with an expandable catalogue of smart locks. Smart contract controlled smart door locks act as nodes to secure rental accommodations. When a guest node transacts with the smart lock node, full nodes of the blockchain network will authenticate both identities and verify the transaction before allowing the guest to open the door.
+Sharing economy is a very powerful idea where peers come together to create and share wealth. OkeyDokey provides a streamlined digital to physical operation for sharing economy via blockchain and IoT. Blockchain integrated smart connected door locks are enabled to enter into booking agreements and receive payments. Once the payment has been received and authenticated by the blockchain, smart locks will grant access. This automated process of booking-payment-access, connecting the digital and physical actions makes sharing economy more easily accessible to both hosts and guests.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smart_contract.png)
 
@@ -224,18 +218,18 @@ Within the arbitration platform, prospective jurors are chosen through random se
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
 
 #### Token Utility and Flow of Funds
-KEY Token mainly serves as a usage token for any homeowners and building owners to pay in KEY Tokens for using access control management services provided by manufacturers. KEY Token also serves as a usage token to participate in sharing economy. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
+KEY Token mainly serves as a usage token to participate in sharing economy. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
 
 The flow of funds within the platform is realized by the use of KEY Tokens. KEY Token is a usage token used on the platform to transfer value between lock users to its manufacturers and guests to hosts. KEY Tokens can be exchanged for fiat currencies or vice versa (subject to exchange rates), and the well established cryptocurrencies such as Bitcoin and Ether.
 
+#### Payment in Sharing Economy
+Guests and hosts meet in the sharing economy marketplace application. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. The host receives transactions for rent in KEY Tokens from a temporary wallet.
+
 #### Payment for Device Purchase
-Users of smart lock device will pay in KEY Tokens for products and services. Users may pay manufacturers for the device by amortization or full amount upfront. KEY Token funds will flow between device manufacturer and user wallets.
+Users of smart lock device will have an option pay in KEY Tokens for purchasing smart locks. Users may pay manufacturers for the device by amortization or full amount upfront. KEY Token funds will flow between device manufacturer and user wallets.
 
 #### Payment for Access Control Management App
-Monthly usage fee will be charged for using Access Management App. It is pay-as-you-go service where users pay for deploying smart contracts, which requires certain amount of Gas. In this process funds will flow from user wallet to the block maker's address.
-
-#### Payment in Sharing Economy
-Guests and hosts meet in the sharing economy marketplace application. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. The host receives transactions for rent in KEY Tokens from a temporary wallet. 
+Pay-as-you-go service where users pay for deploying smart contracts, which requires certain amount of Gas (transaction fee). In this process funds will flow from user wallet to the block maker's address. 
 
 # Roadmap and Milestones
 ### Q1-Q2 2018 
