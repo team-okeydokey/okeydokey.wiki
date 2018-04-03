@@ -55,14 +55,14 @@ OkeyDokey provides a system where blockchain based digital transactions is integ
 
 Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks. Furthermore, with easier accessibility values created for guests and owner's operations involving minimal costs, return on investment for OkeyDokey smart locks system has a very promising outlook.
 
-### For Property Owners and Guests
+## For Property Owners and Guests
 #### Easy accessibility for hosts
 OkeyDokey provides a streamlined management tool that is easy to use and hassle-free. OkeyDokey provides a management tool and smart door lock that automatically receive bookings, payments and open doors to guest that have been verified (booking-payment transaction) via blockchain network. Furthermore, property owners usually list their accommodations simultaneously on multiple distribution channels. They will be able to utilize OkeyDokey to manage and automatically synchronize multi-channel bookings and payments, and even grant access without anyone being present to open the door.
 
 #### Easy accessibility for guests
 OkeyDokey is blockchain based door opening solutions that is not only designed to provide easier accessibility in digital payments and but to also perform rental transactions. OkeyDokey also provides open-source smart contract that provide safer, convenient and cost effective accommodations rental process. Smart locks will be able to verify guest’s identity via blockchain, receive payments directly, and grant time-based access to guests. In other words, when a guest pays KEY Tokens (usage token used in OkeyDokey Platform) to a smart lock, access will be granted.
 
-### For Online Platform Channels
+## For Online Platform Channels
 OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels allowing owners of OkeyDokey smart locks to list their accommodations simultaneously on multiple channels and automatically synchronize booking schedule via Ethereum blockchain network.
 
 #### Passing along added value to the customers
@@ -71,14 +71,14 @@ Most property owners list their accommodations simultaneously on multiple channe
 #### Business process interoperability
 OkeyDokey’s blockchain technology promotes Business Process Interoperability (BPI) without the need for a complex infrastructure. Interoperability lets various distribution channel companies share authentication information with each other. OkeyDokey will enable different businesses to keep a shared identity stack for user identity authentication.
 
-### For Construction Companies and Developers
+## For Construction Companies and Developers
 OkeyDokey smart connected door lock is designed to be flexible, scalable and tailored for any door opening solutions. Construction companies and developers can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based smart connected door locks to bring flexible access control usage to their customers.
 
 # Technical Overview
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/technicaloverview.png)
 
-### Decentralized Application
+## Decentralized Application
 OkeyDokey maintains the standard web frontend/smart contract backend structure of a decentralized application. For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. Nevertheless, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the user. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore decentralized applications will be connected to a public ethereum node to communicate with the Ethereum mainnet. 
 
 OkeyDokey team is closely following the development progress of the official Mist client and other light clients for Ethereum. When it becomes realistically feasible to integrate a fully standalone light Ethereum client OkeyDokey will offer the option to run DApps on a local node.
@@ -87,7 +87,7 @@ There are certain trade-offs involved in relying on public nodes. Public nodes o
 
 The Javascript library will be provided to provide solution for aforementioned limitations in public nodes, and it will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. To utilize the Javascript system stack, Facebook’s React Native Framework was chose to implement the mobile client.
 
-### Smart Contracts
+## Smart Contracts
 Blockchain is itself a major enabler of increased efficiency, eliminated risk of hacking, and peer-to-peer rental booking transactions. Smart contracts are self-executing computer codes that automatically carry out functions once a triggering event has taken place. Blockchain secures transaction made through smart contract by its distributed nature providing security to physical objects that are controlled by the smart contracts. The use of smart contracts to carry out transactions autonomously represents a bold evolution that is being actively explored by a few. 
 
 For example, let’s assume a smart contract is written between the two parties (A and B). Once the transaction has been made and confirmation is entered into the blockchain, the funds will be released from the A’s wallet address and the smart contract would automatically disburse payment to the B’s wallet address. The confirmation of approval by the booking process is not a triggering event requiring action by any third-party payment processors or intermediaries; the payment is moves directly from guest’s wallet to host’s wallet.
@@ -96,14 +96,14 @@ Let’s assume that a A’s home is equipped by smart contract enabled smart loc
 
 With a smart contract, legal stipulations are also embedded in the computer code, which enables the automatic execution of functions defined by a legal contract. It also provides protection against duplicate transactions, as the contract will not allow for a booking that has already been made to receive additional booking. Smart contracts enables more efficiencies in legal contracts through a decrease in manual processing and initiation of contract terms, elimination of manual errors and double spending.
 
-### Decentralized Databases
+## Decentralized Databases
 #### Smart Contracts as Database
 Contract-oriented software architecture introduces an added complexity compared to traditional object-oriented approaches, because contracts are not completely analogous to conventional classes - initialization and storage of contracts are much more expensive. Confronted with this predicament, the OkeyDokey smart contract employs the repository design pattern. Dedicated smart contracts store all data of each category, from Houses to Devices. 
 
 #### Swarm as Database
 Another option for data storage is the distributed file system. The OkeyDokey Ecosytem utilizes Ethereum's Swarm as a means for storing and handling of data that is too large for EVMs. Currently, Swarm is still in its beta stages, and does not allow file encryption or deletion of data. Recognizing this present limitation, the OkeyDokey network only stores images in the Swarm network. Hashes of images (or their bzz addresses) are stored as byte strings in the smart contracts, to be fetched by the client using the provided Web3 library.
 
-### Internet of Things Interaction
+## Internet of Things Interaction
 The OkeyDokey Platform is designed to allow integration with an expandable catalogue of smart devices. OkeyDokey will be providing Javascript library as an API endpoint for third party developers to engage in development in the OkeyDokey platform. Smart device manufacturers will not have to communicate with the deployed OkeyDokey smart contracts directly. Instead, they would only need access to a familiar javascript interface in OKDKjs.
 
 A user’s interaction with a smart device is a two-step process. The device is initially registered under the user’s public address, and the user can invoke several actions assigned to each device. A practical use case of a smart door lock registration process would typically be as follows:
@@ -114,7 +114,7 @@ A user’s interaction with a smart device is a two-step process. The device is 
 * Any authorized user can trigger a “open door lock” command. Once the user presses “open” in the DApp, a message will be sent over to the Ethereum network directly from the user’s DApp client to the designated door lock. This message will follow the Whisper protocol, a messaging protocol part of the devp2p Ethereum standard.
 * Once the door lock receives the Whisper message, it will verify the sender’s address with the deployed smart contract. Note the fee-less nature of the process.
 
-### Securing IoT Devices
+## Securing IoT Devices
 Problems present connected IoT devices may face listed below.
 
 * Secure device connectivity
@@ -136,7 +136,7 @@ Each transaction is made through multi-sig smart contracts signed with transacti
 Each device has a public address. Cryptographic authentication and reputation algorithms are encrypted into the devices. Then the device is audited and given its identity on the blockchain and identity will be irreversible. 
 
 # OkeyDokey Features
-### Access Control Management
+## Access Control Management
 OkeyDokey access control management system will provide a simple to use application and even automated access control solutions that makes it easy to manage and maintain access control for space sharing applications. OkeyDokey’s smart contract library is equipped with flexible architecture to allow users to update their accommodations smart lock operation settings. OkeyDokey has provide settings parameters that allow different type of users to access the door with corresponding restrictions.
 
 * Basic door management system that is simple to add and delete doors/users as necessary
@@ -173,7 +173,7 @@ OkeyDokey is equipped with settings parameters that allow different type of user
 
 * Enterprises: Smart access control for businesses across the world. OkeyDokey allows users to create access groups for employees and assign user rights, receive messages and alerts, view entry logs, block lost tags and oversee access across multiple locations or floors, from one app.
 
-### Digital Marketplace Integration
+## Digital Marketplace Integration
 With OkeyDokey digital marketplace listing feature, property owners list their accommodations simultaneously on multiple channels. OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels. Owners will soon be able to experience the power of smart locks managing multiple channel bookings and payments, and even grant access automatically without the need of owner's physical presence.
 
 #### Listing
@@ -185,7 +185,7 @@ When a guest books and pay KEY Tokens through OkeyDokey integrated distribution 
 #### Access Control
 Opening doors to guests involves authentication process. OkeyDokey's blockchain integrated smart locks will only open doors to authenticated guests. When a booking transaction is made through OkeyDokey integrated 3rd party distribution channel, smart lock will check the authentication of the guest in the blockchain network. Once the guest's identification and transaction is verified, smart lock will grant access.
 
-### P2P Marketplace DApp
+## P2P Marketplace DApp
 Sharing economy is a very powerful idea where peers come together to create and share wealth. OkeyDokey provides a streamlined digital to physical operation for sharing economy via blockchain and IoT. Blockchain integrated smart connected door locks are enabled to enter into booking agreements and receive payments. Once the payment has been received and authenticated by the blockchain, smart locks will grant access. This automated process of booking-payment-access, connecting the digital and physical actions makes sharing economy more easily accessible to both hosts and guests.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smart_contract.png)
@@ -210,7 +210,7 @@ When there is a dispute between parties over damaged property and goods, the hos
 
 Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [7]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
 
-### OkeyDokey Wallet
+## OkeyDokey Wallet
 All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
 
 #### Token Utility and Flow of Funds
@@ -257,11 +257,11 @@ Pay-as-you-go service where users pay for deploying smart contracts, which requi
 * OkeyDokey further expands in key cities worldwide
 
 # Team and Advisors
-### Standing Advisor
+## Standing Advisor
 #### Yeonju Chung
 Former Vice Chairman of Samsung Group, Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
 
-### Team
+## Team
 #### Chang-Yong Boo  |  Business Development
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes and a co-founder of OkeyDokey.
 
@@ -289,7 +289,7 @@ Benjamin studied at Purdue University with major in electrical engineering. He h
 #### Ruiqi Wang  |  Public Relations
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
-### Advisors
+## Advisors
 #### Daniel Zhang
 Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a Founder of P8, a top education and cultural incubator in Hunan, Changsha, with gross value of companies 3 billion RMB. His current work also includes, Sky University J57, a 57 story building filled with industry research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention. With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent.  
 
@@ -297,7 +297,7 @@ Having been trained as an architect at Carnegie Mellon University, he continued 
 Mr. Jung has over 25 years of investing and banking experiences in Asia and USA. His investing experiences encompass a variety of investing from private equity, venture capital, public equity and distressed debts. He is a Managing Director for Asia Growth Capital Advisors (“AGCA”), a Singapore-based private equity investment firm. Prior to AGCA, he worked with Credit Suisse Private Equity Asia Fund from 2008 to 2010 as the Managing Director for Korea and Standard Chartered Bank from 2002 to 2008 as Head of their Korean private equity business. He has also worked previously with Pacific Gemini Partners LLC in Los Angeles, Coopers & Lybrand LLP in New York and Bankers Trust in Seoul.  Mr. Jung holds a Bachelor's Degree from Seoul National University, Master of Science in Statistics and Operations Research and MBA from NYU, Leonard N. Stern School of Business.
 
 # ICO and Token Distribution
-### Token Supply and Distribution
+## Token Supply and Distribution
 | Total supply | 1,000,000,000 KEY Tokens |
 | --- | --- |
 | Rate | 1 ETH = 40,000 KEY |
@@ -319,7 +319,7 @@ A further 200,000,000 tokens will be retained for any future funding needs of Ok
 #### Team and Advisor
 Tokens allocated for team and advisors will be distributed to OkeyDokey directors, employees and advisors engaged in the building of the platform. All of the tokens allocated in this category will be subject vesting period between 12 to 24 months, with their release linked to performance variables. The vesting period in respect of these tokens will commence at the completion of the Token Sale.
 
-### Allocation of proceeds from token sale
+## Allocation of proceeds from token sale
 KEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/allocation.png)
@@ -331,7 +331,7 @@ KEY Tokens sold during the token sale will be used to fund toward development an
 
 OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale.
 
-### Token Sale
+## Token Sale
 OkeyDokey will perform token sale in the following schedule. All participants in the token sale will be offered a discount in the following manner.
 
 | Event | Time | Tokens for Sale | Bonus |
@@ -344,7 +344,7 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 
 Only Ether will be accepted as payment for the sale. All purchases of KEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
 
-### Distribution of KEY Tokens
+## Distribution of KEY Tokens
 The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, KEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
 purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of KEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
 
