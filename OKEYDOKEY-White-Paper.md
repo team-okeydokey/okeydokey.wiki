@@ -32,19 +32,9 @@ Many strides have been made over the past decade for the world to witness the ri
 
 Over the past decade, along with the growth of sharing economy, economic shifts through implementation of technological concepts appeared such as Internet of Things (IoT) and blockchain [2–3]. This evolution opened up the way for new features and applications that leverage connectivity in physical objects, especially smart connected door locks that can be put to practical use by automating giving access to the right people at the right time. Furthermore by connecting smart connected door locks to digital marketplaces via smart contracts and blockchain, it will enable automated transaction and door opening process that will leverage peer-to-peer rental concept to new heights; creating new values that haven't been witness before. It will open up the way for new applications that leverage smart device connectivity to improve the quality of user-oriented services and drive productivity and reduce any unnecessary costs involved when sharing their physical assets.
 
-Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more service activities.
+Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more serviced activities. Currently, short-term rental industry consists of segregated businesses for payment, booking management, and access control that supplements accommodations rental digital marketplace. This is additional cost for customers.
 
-**Payment processing**
-
-3rd party payment processors charging average fee of 3% per transaction 
-
-**Booking management**
-
-3rd party booking management tool with monthly fee
-
-**Access control management**
-* Managing time to give out keys or hiring someone to manage offline greeting services
-* Smart lock can be utilized for convenience but 1) involves monthly usage fee 2) vulnerable to attacks due to centralized IoT network having single point of failure
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/gotomarket.png)
 
 These  service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, payment, multi-channel booking management and access control can be compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
