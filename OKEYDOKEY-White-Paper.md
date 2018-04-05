@@ -53,7 +53,6 @@ OkeyDokey is blockchain based door opening solutions that is designed to connect
 ## For Online Distribution Channels
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/integrate.png)
-
 OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels allowing owners of OkeyDokey smart locks to list their accommodations simultaneously on multiple channels and automatically synchronize booking schedule via blockchain network.
 
 #### Passing along added value to the customers
