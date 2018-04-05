@@ -179,7 +179,7 @@ Opening doors to guests involves authentication process. OkeyDokey's blockchain 
 ## P2P Marketplace DApp
 Sharing economy is a very powerful idea where peers come together to create and share wealth. OkeyDokey provides a streamlined digital to physical operation for sharing economy via blockchain and IoT. Blockchain integrated smart connected door locks are enabled to enter into booking agreements and receive payments. Once the payment has been received and authenticated by the blockchain, smart locks will grant access. This automated process of booking-payment-access, connecting the digital and physical actions makes sharing economy more easily accessible to both hosts and guests.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smart_contract.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smartcontract.png)
 
 #### Listing Configuration
 Upon receiving a new smart door lock device, the user will connect the door lock to the local wireless network. After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the blockchain, logging the user as a new owner of the device.
