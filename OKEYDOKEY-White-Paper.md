@@ -51,6 +51,9 @@ OkeyDokey provides a streamlined booking and access management tool that is easy
 OkeyDokey is blockchain based door opening solutions that is designed to connect directly with digital payments transactions and user verification process when performing rental transactions. Until now guests either had to meet their host, find keys under the mat, or ask for door lock codes if the host has a digital door lock installed to open the door. With OkeyDokey, if a guest books and makes payment with their public address via any digital marketplace platform connected to OkeyDokey smart contract library, OkeyDokey will automatically synchronize that booking transaction via blockchain in OkeyDokey DApp. The guest will be able to utilize OkeyDokey DApp to open the door at a given period of time.
 
 ## For Online Distribution Channels
+
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/integrate.png)
+
 OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels allowing owners of OkeyDokey smart locks to list their accommodations simultaneously on multiple channels and automatically synchronize booking schedule via blockchain network.
 
 #### Passing along added value to the customers
