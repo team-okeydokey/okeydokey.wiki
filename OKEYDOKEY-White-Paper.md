@@ -248,10 +248,6 @@ Pay-as-you-go service where users pay for deploying smart contracts, which requi
 * OkeyDokey further expands in key cities worldwide
 
 # Team and Advisors
-## Standing Advisor
-#### Yeonju Chung
-Former Vice Chairman of Samsung Group, Former CEO of Samsung Engineering and Samsung Construction & Trading Co., Ltd.
-
 ## Team
 #### Chang-Yong Boo  |  Business Development
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes and a co-founder of OkeyDokey.
