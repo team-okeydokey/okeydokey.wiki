@@ -100,7 +100,7 @@ The OkeyDokey Platform is designed to allow integration with an expandable catal
 A user’s interaction with a smart device is a two-step process. The device is initially registered under the user’s public address, and the user can invoke several actions assigned to each device. A practical use case of a smart door lock registration process would typically be as follows:
 
 * Upon receiving a new Smart Lock, the user will connect the both devices to the local wireless network.
-* After navigating to the device configurations page, the owner will register his/her public address. This will trigger a transaction from the Smart Agent and Smart Lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device.
+* After navigating to the device configurations page, the owner will register his/her public address. This will trigger a transaction from the Smart Door Lock to a smart contract in the Ethereum blockchain, logging the user as a new owner of the device.
 * After the registration process, the owner can grant any user access rights to manipulate the device. A transaction is sent to OkeyDokey smart contracts every time a new user is registered.
 * Any authorized user can trigger a “open door lock” command. Once the user presses “open” in the DApp, a message will be sent over to the Ethereum network directly from the user’s DApp client to the designated door lock. This message will follow the Whisper protocol, a messaging protocol part of the devp2p Ethereum standard.
 * Once the door lock receives the Whisper message, it will verify the sender’s address with the deployed smart contract. Note the fee-less nature of the process.
