@@ -45,6 +45,9 @@ OkeyDokey provides a system where blockchain based digital transactions is integ
 Owners of these assets can now leave the complexity of managing bookings, payments, and access control to smart connected door locks. Furthermore, with easier accessibility values created for guests and owner's operations involving minimal costs, return on investment for OkeyDokey smart locks system has a very promising outlook. OkeyDokey solution bring customer value by streamlining fragmented processes, and providing secure, hassle-free, and cost effective solutions.
 
 ## For Property Owners and Guests
+
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/systemoverview.png)
+
 #### Ultimate management tool for hosts
 OkeyDokey provides a streamlined booking and access management tool that is easy to use and hassle-free. It will  automatically receive bookings, payments and open doors to guest that have been verified (booking-payment transaction) via blockchain network. For many property owners that list their accommodations simultaneously on multiple distribution channels, they will be able to utilize OkeyDokey to manage and automatically synchronize multi-channel bookings and payments. As long as distribution channels are integrated to the blockchain via OkeyDokey smart contract library, hosts will never have to worry about double booking because blockchain's shared ledger is built to eliminate any double spend problem.
 
@@ -54,7 +57,7 @@ OkeyDokey is blockchain based door opening solutions that is designed to connect
 ## For Online Distribution Channels
 OkeyDokey provides a software module that integrates OkeyDokey smart contract library to rental platform channels allowing owners of OkeyDokey smart locks to list their accommodations simultaneously on multiple channels and automatically synchronize booking schedule via blockchain network.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/integrates.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/integrat.png)
 
 #### Passing along added value to the customers
 Many property owners list their accommodations simultaneously on multiple channels. Property owners will be able to experience the power of OkeyDokey's autonmated multi-channel bookings and payment management, and even granting access to the right guests via smart connected door locks. Online accommodation rental platform channels can leverage their brand and use OkeyDokey technology to pass along the convenience of blockchain-based smart connected door locks to bring easier management tool for property owners and streamlined process of booking, payment, and door access to their customers.
@@ -79,6 +82,9 @@ There are certain trade-offs involved in relying on public nodes. Public nodes o
 The Javascript library will be provided to provide solution for aforementioned limitations in public nodes, and it will be implemented in OKDKjs. Users will have access to full functionality of the Ethereum Web3 library, such as signing their token or contract transactions offline and locally, without relying on public nodes. To utilize the Javascript system stack, Facebook’s React Native Framework was chose to implement the mobile client.
 
 ## Smart Contracts
+
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smartcontracts.png)
+
 Blockchain is itself a major enabler of increased efficiency, eliminated risk of hacking, and peer-to-peer rental booking transactions. Smart contracts are self-executing computer codes that automatically carry out functions once a triggering event has taken place. Blockchain secures transaction made through smart contract by its distributed nature providing security to physical objects that are controlled by the smart contracts. The use of smart contracts to carry out transactions autonomously represents a bold evolution that is being actively explored by a few. 
 
 For example, let’s assume a smart contract is written between the two parties (A and B). Once the transaction has been made and confirmation is entered into the blockchain, the funds will be released from the A’s wallet address and the smart contract would automatically disburse payment to the B’s wallet address. The confirmation of approval by the booking process is not a triggering event requiring action by any third-party payment processors or intermediaries; the payment is moves directly from guest’s wallet to host’s wallet.
@@ -178,8 +184,6 @@ Opening doors to guests involves authentication process. OkeyDokey's blockchain 
 
 ## P2P Marketplace DApp
 Sharing economy is a very powerful idea where peers come together to create and share wealth. OkeyDokey provides a streamlined digital to physical operation for sharing economy via blockchain and IoT. Blockchain integrated smart connected door locks are enabled to enter into booking agreements and receive payments. Once the payment has been received and authenticated by the blockchain, smart locks will grant access. This automated process of booking-payment-access, connecting the digital and physical actions makes sharing economy more easily accessible to both hosts and guests.
-
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/smartcontract.png)
 
 #### Listing Configuration
 Upon receiving a new smart door lock device, the user will connect the door lock to the local wireless network. After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the blockchain, logging the user as a new owner of the device.
