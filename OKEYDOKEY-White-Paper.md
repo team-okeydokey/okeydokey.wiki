@@ -46,7 +46,7 @@ Owners of these assets can now leave the complexity of managing bookings, paymen
 
 ## For Property Owners and Guests
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/systemoverview.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/systemoverview2.png)
 
 #### Ultimate management tool for hosts
 OkeyDokey provides a streamlined booking and access management tool that is easy to use and hassle-free. It will  automatically receive bookings, payments and open doors to guest that have been verified (booking-payment transaction) via blockchain network. For many property owners that list their accommodations simultaneously on multiple distribution channels, they will be able to utilize OkeyDokey to manage and automatically synchronize multi-channel bookings and payments. As long as distribution channels are integrated to the blockchain via OkeyDokey smart contract library, hosts will never have to worry about double booking because blockchain's shared ledger is built to eliminate any double spend problem.
