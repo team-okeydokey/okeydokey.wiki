@@ -336,7 +336,7 @@ The Tokens will be allocated according to the rate set on the table above, and t
 purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of KEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
 
 # Disclaimer
-This document is a technical white paper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Co. Ltd., (OkeyDokey).  
+This document is a technical white paper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Pte., Ltd. (OkeyDokey).  
  
 This paper is for information purposes only and is not a statement of future intent. Unless expressly specified otherwise, the products and innovations set out in this paper are currently under development and are not currently in deployment. OkeyDokey makes no warranties or representations as to the successful development or implementation of such technologies and innovations, or achievement of any other activities noted in the paper, and disclaims any warranties implied by law or otherwise, to the extent permitted by law. 
 
