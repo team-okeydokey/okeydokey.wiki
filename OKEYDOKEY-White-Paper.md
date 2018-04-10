@@ -35,7 +35,7 @@ Over the past decade, along with the growth of sharing economy, economic shifts 
 #### Current Industry Landscape
 Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more serviced activities. Currently, short-term rental industry consists of segregated businesses for payment, booking management, and access control that supplements accommodations rental digital marketplace. This is additional cost for customers.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/gotomarket.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/gotomarkets.png)
 
 These  service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, payment, multi-channel booking management and access control can be compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
@@ -213,14 +213,10 @@ KEY Token mainly serves as a usage token to participate in sharing economy. KEY 
 
 The flow of funds within the platform is realized by the use of KEY Tokens. KEY Token is a usage token used on the platform to transfer value between lock users to its manufacturers and guests to hosts. KEY Tokens can be exchanged for fiat currencies or vice versa (subject to exchange rates), and the well established cryptocurrencies such as Bitcoin and Ether.
 
-#### Payment in Sharing Economy
-Guests and hosts meet in the sharing economy marketplace application. The guest transfers the full amount of the lease in KEY Tokens to a temporary wallet. The parties conclude a smart contract for a short-term lease with the entry and its confirmation in the blockchain. The host receives transactions for rent in KEY Tokens from a temporary wallet.
+#### Payment in Digital Marketplaces
+KEY Token mainly serves as a usage token that gives access to users to participate in booking accommodations via OkeyDokey booking application or 3rd party digital marketplaces for accommodations such as Airbnb, HomeAway, Flipkey, Expedia. (These companies are not relate to actual contracts. It is a representation of potential partners) 
 
-#### Payment for Device Purchase
-Users of smart lock device will have an option pay in KEY Tokens for purchasing smart locks. Users may pay manufacturers for the device by amortization or full amount upfront. KEY Token funds will flow between device manufacturer and user wallets.
-
-#### Payment for Access Control Management App
-Pay-as-you-go service where users pay for deploying smart contracts, which requires certain amount of Gas (transaction fee). In this process funds will flow from user wallet to the block maker's address. 
+Guest will pay in KEY Tokens to rent out host’s accommodation. During this process KEY Tokens will be transferred directly between guest’s public address (wallet) to the host’s public address via blockchain without any payment intermediaries. Once the transaction is completed and guest’s identity (public address) and transaction verified via blockchain, he/she will be granted access to smart lock. 
 
 # Roadmap and Milestones
 ### Q1-Q2 2018 
