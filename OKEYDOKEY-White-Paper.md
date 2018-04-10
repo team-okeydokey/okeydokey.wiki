@@ -70,7 +70,7 @@ OkeyDokey smart connected door lock is designed to be flexible, scalable and tai
 
 # Technical Overview
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/technicaloverview.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/systemarch.png)
 
 ## Decentralized Application
 OkeyDokey maintains the standard web frontend/smart contract backend structure of a decentralized application. For a decentralized application to connect to the Ethereum network, a user either has to run a ethereum node client side, or connect to a public ethereum node. Nevertheless, requiring a user to run even the lightest version of Ethereum clients locally would be a significant hindrance to the user. It is also not feasible to download several gigabytes of block headers on a mobile device when trying to initiate a simple interaction (e.g., sending a “open lock” command) with our smart devices. Therefore decentralized applications will be connected to a public ethereum node to communicate with the Ethereum mainnet. 
