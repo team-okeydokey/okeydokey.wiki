@@ -35,7 +35,7 @@ Over the past decade, along with the growth of sharing economy, economic shifts 
 #### Current Industry Landscape
 Many digital marketplace service providers currently sits in between a homeowner and a guest. They have provided an extremely well-designed interface, which allows millions of guests to find and book homeowners homes. Nevertheless, quality of user-oriented functionalities of these services goes only far as browsing and booking. In reality, sharing an accommodations to a guest involves several more serviced activities. Currently, short-term rental industry consists of segregated businesses for payment, booking management, and access control that supplements accommodations rental digital marketplace. This is additional cost for customers.
 
-![](https://github.com/team-okeydokey/okeydokey/blob/master/img/gotomarkets.png)
+![](https://github.com/team-okeydokey/okeydokey/blob/master/img/gotomarket.png)
 
 These  service activities is compressible and can be addressed more optimally through blockchain and IoT implementation. Blockchain addresses identity and security. Internet of Things interaction addresses coordination of physical objects. By integrating IoT and blockchain, payment, multi-channel booking management and access control can be compressed into one streamlined process that is more efficient, easily accessible, and even cost effective.
 
