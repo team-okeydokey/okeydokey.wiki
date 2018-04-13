@@ -175,7 +175,7 @@ With OkeyDokey digital marketplace listing feature, property owners list their a
 Once OkeyDokey smart lock is installed to the door, owners of the property will be able to utilize OkeyDokey booking and access management system. This tool will allow the property owners to list their property and broadcast their listings to OkeyDokey partnered distribution channels.
 
 #### Managing booking schedule and payments
-When a guest books and pay KEY Tokens through OkeyDokey integrated distribution channel, it will transact OkeyDokey smart contract and be stored as confirmed transaction in the blockchain. Blockchain's shared ledger this will always be accessible to OkeyDokey. Double booking becomes impossible because transactions will always be shared among the distribution channels integrated to the blockchain via OkeyDokey smart contract library. Once the rental contract has been made via smart contract and deployed in the blockchain network, it become immutable Another contract can only be made system acknowledging no overlapping periods. 
+When a guest books and pay OKEY Tokens through OkeyDokey integrated distribution channel, it will transact OkeyDokey smart contract and be stored as confirmed transaction in the blockchain. Blockchain's shared ledger this will always be accessible to OkeyDokey. Double booking becomes impossible because transactions will always be shared among the distribution channels integrated to the blockchain via OkeyDokey smart contract library. Once the rental contract has been made via smart contract and deployed in the blockchain network, it become immutable Another contract can only be made system acknowledging no overlapping periods. 
 
 Through this mechanism, OkeyDokey booking and access control management system will automatically collect and synchronizes booking and payment transaction for the property owners to view on their front-end user interface. Property owners/hosts will never have to worry about double booking ever again, furthermore, leave everything to OkeyDokey to perform automated task multiple channel booking management, receiving payments and opening doors to right guests at the right time.
 
@@ -189,16 +189,16 @@ Sharing economy is a very powerful idea where peers come together to create and 
 Upon receiving a new smart door lock device, the user will connect the door lock to the local wireless network. After navigating to the door lock configurations page, the owner will register his/her public address. This will trigger a transaction from the door lock to a smart contract in the blockchain, logging the user as a new owner of the device.
 
 #### Booking-Payment-Access
-Guest can browse homes, offices, storage spaces, etc. on the marketplace page and make reservations. Payment is processed in the following manner. Blockchain doesn’t require any third-party payment processors, hence guests pay hosts (smart lock) directly in KEY Tokens.
+Guest can browse homes, offices, storage spaces, etc. on the marketplace page and make reservations. Payment is processed in the following manner. Blockchain doesn’t require any third-party payment processors, hence guests pay hosts (smart lock) directly in OKEY Tokens.
 
-Once a guest finds a suitable accommodation option and pays for a reservation in KEY Tokens, fund will be transferred to a Temporary Wallet. A smart contract containing all the terms is concluded between the guest and the property owner. If there is a security deposit involved in the booking, amount of fund accounted will held in the Security Deposit Address.
+Once a guest finds a suitable accommodation option and pays for a reservation in OKEY Tokens, fund will be transferred to a Temporary Wallet. A smart contract containing all the terms is concluded between the guest and the property owner. If there is a security deposit involved in the booking, amount of fund accounted will held in the Security Deposit Address.
 
-Upon check-in, the guest accesses the host’s smart door lock by using the mobile application to open the door. The system perceives this as "check-in" and KEY Tokens are transferred from a Temporary Wallet to the wallet of the property owner. The guest receives the right to use the property for the duration of the contract. 
+Upon check-in, the guest accesses the host’s smart door lock by using the mobile application to open the door. The system perceives this as "check-in" and OKEY Tokens are transferred from a Temporary Wallet to the wallet of the property owner. The guest receives the right to use the property for the duration of the contract. 
 
 #### Returns
-When a guest leaves the rented property, the guest can tap the checkout button by using mobile application. If there is a security deposit involved in the booking, and if no conflicts arise, the contract dispatches the KEY Tokens held in the security deposit address to the appropriate guest wallet addresses.
+When a guest leaves the rented property, the guest can tap the checkout button by using mobile application. If there is a security deposit involved in the booking, and if no conflicts arise, the contract dispatches the OKEY Tokens held in the security deposit address to the appropriate guest wallet addresses.
 
-In case of a conflict such as damaged goods or property, the host can request an arbitration to take place. During this process, KEY Tokens kept in the Security Deposit Wallet. Both guest and hosts will go through the arbitration proceedings. Upon the closure of arbitration, the funds will be transferred to the winning party’s wallet address.
+In case of a conflict such as damaged goods or property, the host can request an arbitration to take place. During this process, OKEY Tokens kept in the Security Deposit Wallet. Both guest and hosts will go through the arbitration proceedings. Upon the closure of arbitration, the funds will be transferred to the winning party’s wallet address.
 
 #### Arbitration
 When there is a dispute between parties over damaged property and goods, the host has the option to fill out a claim form and send the issue for arbitration. Only hosts who have requested the security deposit from the guest will be able to process the arbitration. The dispute will be sent to a third-party arbitration platform. The case can be selected by prospective jurors who are randomly chosen using a sequential proof of work seed mechanism. These jurors are shown evidence that is kept private via a hash encryption in order to protect the sensitive information of the users and provide a proof to the blockchain without revealing the data.
@@ -206,17 +206,17 @@ When there is a dispute between parties over damaged property and goods, the hos
 Within the arbitration platform, prospective jurors are chosen through random selection process. Once the jurors are selected and given access to the dispute information, they have a set time to look over the evidence, provide justification, vote, and decide on how to settle the conflict of settling the security deposit. Committed votes are immutable and are not revealed to other jurors to prevent voting influence [4]. Jurors are then compensated by fee which will be relative to the various disputes as coded into the smart contract.
 
 ## OkeyDokey Wallet
-All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of KEY Tokens are recorded in the blockchain’s immutable ledger. KEY Token’s value is based on the constant circulation of KEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
+All nodes within the OkeyDokey Network will be natively equipped with ERC20 Wallets. Financial transactions such as deposits and withdrawal are performed in wallets. All transaction records of deposits or withdrawals of OKEY Tokens are recorded in the blockchain’s immutable ledger. OKEY Token’s value is based on the constant circulation of OKEY Tokens in the OkeyDokey ecosystem, as well as the stable demand for cryptocurrency from users side.
 
 #### Token Utility and Flow of Funds
-KEY Token mainly serves as a usage token to participate in sharing economy. KEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
+OKEY Token mainly serves as a usage token to participate in sharing economy. OKEY Token is what operates the smart contracts that confirm identities, gives access by opening locks, and even settle security deposits when disputes arise.
 
-The flow of funds within the platform is realized by the use of KEY Tokens. KEY Token is a usage token used on the platform to transfer value between lock users to its manufacturers and guests to hosts. KEY Tokens can be exchanged for fiat currencies or vice versa (subject to exchange rates), and the well established cryptocurrencies such as Bitcoin and Ether.
+The flow of funds within the platform is realized by the use of OKEY Tokens. OKEY Token is a usage token used on the platform to transfer value between lock users to its manufacturers and guests to hosts. OKEY Tokens can be exchanged for fiat currencies or vice versa (subject to exchange rates), and the well established cryptocurrencies such as Bitcoin and Ether.
 
 #### Payment in Digital Marketplaces
-KEY Token mainly serves as a usage token that gives access to users to participate in booking accommodations via OkeyDokey booking application or 3rd party digital marketplaces for accommodations such as Airbnb, HomeAway, Flipkey, Expedia. (These companies are not relate to actual contracts. It is a representation of potential partners) 
+OKEY Token mainly serves as a usage token that gives access to users to participate in booking accommodations via OkeyDokey booking application or 3rd party digital marketplaces for accommodations such as Airbnb, HomeAway, Flipkey, Expedia. (These companies are not relate to actual contracts. It is a representation of potential partners) 
 
-Guest will pay in KEY Tokens to rent out host’s accommodation. During this process KEY Tokens will be transferred directly between guest’s public address (wallet) to the host’s public address via blockchain without any payment intermediaries. Once the transaction is completed and guest’s identity (public address) and transaction verified via blockchain, he/she will be granted access to smart lock. 
+Guest will pay in OKEY Tokens to rent out host’s accommodation. During this process OKEY Tokens will be transferred directly between guest’s public address (wallet) to the host’s public address via blockchain without any payment intermediaries. Once the transaction is completed and guest’s identity (public address) and transaction verified via blockchain, he/she will be granted access to smart lock. 
 
 # Roadmap and Milestones
 ### Q1-Q2 2018 
@@ -230,7 +230,7 @@ Guest will pay in KEY Tokens to rent out host’s accommodation. During this pro
 * OkeyDokey P2P Accommodations Rental Marketplace Update
 * Upcoming partnership announcement with major building development and construction firms 
 * Beta prototype on Ethereum Testnet
-* OkeyDokey KEY Token valuation report release
+* OkeyDokey OKEY Token valuation report release
 
 ### Q4 2018 
 * OkeyDokey Conference in Seoul and Singapore
@@ -285,11 +285,11 @@ Mr. Jung has over 25 years of investing and banking experiences in Asia and USA.
 
 # ICO and Token Distribution
 ## Token Supply and Distribution
-| Total supply | 1,000,000,000 KEY Tokens |
+| Total supply | 1,000,000,000 OKEY Tokens |
 | --- | --- |
 | Rate | 1 ETH = 20,000 KEY |
  
-1,000,000,000 KEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
+1,000,000,000 OKEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokdistribute.png)
 
@@ -298,7 +298,7 @@ Mr. Jung has over 25 years of investing and banking experiences in Asia and USA.
 * 200,000,000 tokens allocated under OkeyDokey team and advisors
 
 #### Public Sale
-KEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDokey has allocated a total of 600,000,000 tokens towards reservation, pre and public sale event.
+OKEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDokey has allocated a total of 600,000,000 tokens towards reservation, pre and public sale event.
 
 #### Company Reserve
 A further 200,000,000 tokens will be retained for any future funding needs of OkeyDokey and the platform, including development or on-boarding future participants when it is needed.
@@ -307,7 +307,7 @@ A further 200,000,000 tokens will be retained for any future funding needs of Ok
 Tokens allocated for team and advisors will be distributed to OkeyDokey directors, employees and advisors engaged in the building of the platform. All of the tokens allocated in this category will be subject vesting period between 12 to 24 months, with their release linked to performance variables. The vesting period in respect of these tokens will commence at the completion of the Token Sale.
 
 ## Allocation of proceeds from token sale
-KEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
+OKEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/allocation.png)
 
@@ -329,11 +329,11 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 | Public Sale 2nd Rd | TBA | 150,000,000 KEY | 5% |
 | Public Sale 3rd Rd | TBA | 180,000,000 KEY | 0% |
 
-Only Ether will be accepted as payment for the sale. All purchases of KEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
+Only Ether will be accepted as payment for the sale. All purchases of OKEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
 
-## Distribution of KEY Tokens
-The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, KEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
-purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of KEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
+## Distribution of OKEY Tokens
+The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, OKEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
+purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of OKEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
 
 # Disclaimer
 This document is a technical white paper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Pte., Ltd. (OkeyDokey).  
