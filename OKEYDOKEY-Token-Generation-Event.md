@@ -1,9 +1,9 @@
 # 1. Token Supply and Distribution
-| Total supply | 1,000,000,000 KEY Tokens |
+| Total supply | 1,000,000,000 OKEY Tokens |
 | --- | --- |
-| Rate | 1 ETH = 40,000 KEY |
+| Rate | 1 ETH = 40,000 OKEY |
  
-1,000,000,000 KEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
+1,000,000,000 OKEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokdistribute.png)
 
@@ -12,7 +12,7 @@
 * 200,000,000 tokens allocated under OkeyDokey team and advisors
 
 ### Public Sale
-KEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDokey has allocated a total of 600,000,000 tokens towards reservation, pre and public sale event.
+OKEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDokey has allocated a total of 600,000,000 tokens towards reservation, pre and public sale event.
 
 ### Company Reserve
 A further 200,000,000 tokens will be retained for any future funding needs of OkeyDokey and the platform, including development or on-boarding future participants when it is needed.
@@ -21,7 +21,7 @@ A further 200,000,000 tokens will be retained for any future funding needs of Ok
 Tokens allocated for team and advisors will be distributed to OkeyDokey directors, employees and advisors engaged in the building of the platform. All of the tokens allocated in this category will be subject vesting period between 12 to 24 months, with their release linked to performance variables. The vesting period in respect of these tokens will commence at the completion of the Token Sale.
 
 ## Allocation of proceeds from token sale
-KEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
+OKEY Tokens sold during the token sale will be used to fund toward development and scale the platform for global deployment. Of the proceeds from the token Sale, the funds will be allocated in the following manner.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/allocation.png)
 
@@ -41,11 +41,11 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 | Pre-sale | TBA | 210,000,000 KEY | 25% |
 | Public Sale | TBA | 360,000,000 KEY | 0% |
 
-Only Ether will be accepted as payment for the sale. All purchases of KEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
+Only Ether will be accepted as payment for the sale. All purchases of OKEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
 
-# 3. Distribution of KEY Tokens
-The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, KEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
-purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of KEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
+# 3. Distribution of OKEY Tokens
+The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, OKEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
+purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of OKEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
 
 # 4. Disclaimer
 
