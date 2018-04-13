@@ -1,7 +1,7 @@
 # 1. Token Supply and Distribution
 | Total supply | 1,000,000,000 OKEY Tokens |
 | --- | --- |
-| Rate | 1 ETH = 40,000 OKEY |
+| Rate | 1 ETH = 15,000 OKEY |
  
 1,000,000,000 OKEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
@@ -37,9 +37,11 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 
 | Event | Time | Tokens for Sale | Bonus |
 | --- | --- | --- | --- |
-| Reservation Sale | TBA | 30,000,000 KEY | 50% |
-| Pre-sale | TBA | 210,000,000 KEY | 25% |
-| Public Sale | TBA | 360,000,000 KEY | 0% |
+| Reservation Sale | TBA | 30,000,000 OKEY | 50% |
+| Pre-sale | TBA | 120,000,000 OKEY | 25% |
+| Public Sale 1st Rd | TBA | 120,000,000 OKEY | 10% |
+| Public Sale 2nd Rd | TBA | 150,000,000 OKEY | 5% |
+| Public Sale 3rd Rd | TBA | 180,000,000 OKEY | 0% |
 
 Only Ether will be accepted as payment for the sale. All purchases of OKEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
 
