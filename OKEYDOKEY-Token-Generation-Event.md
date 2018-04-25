@@ -1,7 +1,7 @@
 # 1. Token Supply and Distribution
 | Total supply | 1,000,000,000 OKEY Tokens |
 | --- | --- |
-| Rate | 1 ETH = 15,000 OKEY |
+| Rate | 1 ETH = 20,000 OKEY |
  
 1,000,000,000 OKEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
