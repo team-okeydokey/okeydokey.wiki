@@ -276,12 +276,19 @@ Benjamin studied at Purdue University with major in electrical engineering. He h
 #### Ruiqi Wang  |  Public Relations
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
-## Advisors
-#### Daniel Zhang
-Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a Founder of P8, a top education and cultural incubator in Hunan, Changsha, with gross value of companies 3 billion RMB. His current work also includes, Sky University J57, a 57 story building filled with industry research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention. With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent.  
-
-#### Sokho Jung
+## Advisors & Investors
+#### Sokho Jung  |  Advisor
 Mr. Jung has over 25 years of investing and banking experiences in Asia and USA. His investing experiences encompass a variety of investing from private equity, venture capital, public equity and distressed debts. He is a Managing Director for Asia Growth Capital Advisors (“AGCA”), a Singapore-based private equity investment firm. Prior to AGCA, he worked with Credit Suisse Private Equity Asia Fund from 2008 to 2010 as the Managing Director for Korea and Standard Chartered Bank from 2002 to 2008 as Head of their Korean private equity business. He has also worked previously with Pacific Gemini Partners LLC in Los Angeles, Coopers & Lybrand LLP in New York and Bankers Trust in Seoul.  Mr. Jung holds a Bachelor's Degree from Seoul National University, Master of Science in Statistics and Operations Research and MBA from NYU, Leonard N. Stern School of Business.
+
+#### Daniel Zhang  |  Advisor
+Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a Founder of P8, a top education and cultural incubator in Hunan, Changsha, with gross value of companies 3 billion RMB. His current work also includes, Sky University J57, a 57 story building filled with industry research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention. With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent. 
+
+#### Yeonju Chung  |  Angel Investor
+Former Vice Chairman of Samsung Group
+Former CEO, Samsung Engineering Co., Ltd. and Samsung Construction & Trading Co., Ltd.
+
+#### Shinseop Kim  |  Angel Investor
+Mr. Kim Studied at Stanford Graduate School of Business and Seoul National University. He was a researcher at Daewoo, a credit analyst at UBAF Bank, and a fund manager at KDIM. He is CEO of venture capital firm Addval Capital. Mr. Kim is well known for his investment in stock market and venture investments, where he profited over 70,000% return on investment over seven year period. 
 
 # ICO and Token Distribution
 ## Token Supply and Distribution
