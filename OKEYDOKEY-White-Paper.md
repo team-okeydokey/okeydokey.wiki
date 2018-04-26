@@ -284,8 +284,7 @@ Mr. Jung has over 25 years of investing and banking experiences in Asia and USA.
 Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a Founder of P8, a top education and cultural incubator in Hunan, Changsha, with gross value of companies 3 billion RMB. His current work also includes, Sky University J57, a 57 story building filled with industry research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention. With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent. 
 
 #### Yeonju Chung  |  Angel Investor
-Former Vice Chairman of Samsung Group
-Former CEO, Samsung Engineering Co., Ltd. and Samsung Construction & Trading Co., Ltd.
+Mr. Chung is well known in construction industry as a former Vice Chairman of Samsung Group. During his days in Samsung he served as the CEO, Samsung Engineering Co., Ltd. and Samsung Construction & Trading Co., Ltd.
 
 #### Shinseop Kim  |  Angel Investor
 Mr. Kim Studied at Stanford Graduate School of Business and Seoul National University. He was a researcher at Daewoo, a credit analyst at UBAF Bank, and a fund manager at KDIM. He is CEO of venture capital firm Addval Capital. Mr. Kim is well known for his investment in stock market and venture investments, where he profited over 70,000% return on investment over seven year period. 
