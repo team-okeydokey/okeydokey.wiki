@@ -1,5 +1,3 @@
-# New Rental Paradigm Via The Blockchains And IoT Smart Locks.
-
 OkeyDokey in principle is a system for opening locks via the blockchain with the team’s vision is somewhat more comprehensive than that; a project that seeks to connect the blockchain to the physical world.
 
 OkeyDokey’s mission is to drive productivity of rental economy by providing easily accessible and cost effective ways to utilize physical objects. In particular, OkeyDokey connects blockchain based digital payment transaction to opening of physical doors via smart locks. OkeyDokey solution is built to integrate with various online booking platforms, such as Airbnb, Homeaway, etc. and provides value to customers by relieving the complexities and costs involved in both digital and physical operations of rental process.
