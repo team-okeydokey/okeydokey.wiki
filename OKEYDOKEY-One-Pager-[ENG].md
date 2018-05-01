@@ -25,6 +25,6 @@ OkeyDokey is based in Singapore with R&D team located in Seoul. Transparency wit
 
 Advisors of OkeyDokey are Daniel Zhang and Sokho Jung. Daniel Zhang, is a founder of P8, a top education and cultural incubator in Hunan, Changsha, with company’s gross value of 3 billion RMB. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention. Sokho Jung has over 25 years of investing and banking experiences in Asia and USA. He is a Managing Director for Asia Growth Capital Advisors (“AGCA”), a Singapore-based private equity investment firm.
 
-OkeyDokey has received an Angel Investment Round from group of angel investors in February of 2017. Notable investor includes former Vice Chairman of Samsung Group, Yeongju Chung, who served as CEO of Samsung Engineering Co., Ltd. and Samsung Construction & Trading Co., Ltd.
+OkeyDokey has received an Angel Investment Round from group of angel investors in February of 2017. Notable investor includes former Vice Chairman of Samsung Group, Yeonju Jung, who served as CEO of Samsung Engineering Co., Ltd. and Samsung Construction & Trading Co., Ltd.
 
 OkeyDokey will start its reservation sale on May 25th, and pre-sale will start on June 11.  The public sale will opens in July of 2018. 
