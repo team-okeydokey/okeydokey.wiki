@@ -219,33 +219,33 @@ OKEY Token mainly serves as a usage token that gives access to users to particip
 Guest will pay in OKEY Tokens to rent out host’s accommodation. During this process OKEY Tokens will be transferred directly between guest’s public address (wallet) to the host’s public address via blockchain without any payment intermediaries. Once the transaction is completed and guest’s identity (public address) and transaction verified via blockchain, he/she will be granted access to smart lock. 
 
 # Roadmap and Milestones
-### Q1-Q2 2018 
-* White paper release and ICO
-* Token Distribution
-* Alpha prototype launch on Ethereum Testnet 
-* Upcoming partnership announcement with major door lock manufacturing companies
-* Upcoming partnership announcement with major building development and construction firms 
+### Q1 2018
+Whitepaper release
+Prototype
 
-### Q3 2018 
-* OkeyDokey P2P Accommodations Rental Marketplace Update
-* Upcoming partnership announcement with major building development and construction firms 
-* Beta prototype on Ethereum Testnet
-* OkeyDokey OKEY Token valuation report release
+### Q2 2018
+Public Crowdsale
+Announce Partnership
 
-### Q4 2018 
-* OkeyDokey Conference in Seoul and Singapore
-* IoT device implementation in Seoul and Singapore
-* OkeyDokey live on Ethereum Mainnet
-* 2018 annual report release
+### Q3 2018
+Token valuation report
+Smart lock implemtation
+Module update and API alpha release
 
-### Q1 2019 
-* OkeyDokey Conference in London, Berlin, and San Francisco
-* IoT device implementation in key cities worldwide.
-* iOS and Android App launch
-* OkeyDokey Wallet update: integration with a third party currency conversion protocols to allow payment and payout in ETH and all ERC20 Tokens, as well as BTC and fiat. 
+### Q4 2018
+OkeyDokey conference in Seoul and Singapore
+Annual report
+API beta release
 
-### Q2 2019 + 
-* OkeyDokey further expands in key cities worldwide
+### Q1 2019
+OkeyDokey MVP goes live
+iOS Android app launch
+Market: South Korea, Singapore, UK, Germany, Sweden 
+
+### Q2 2019 +
+1st phase : East & South East Asia
+2nd phase: Europe
+3rd phase: Americas and Europe
 
 # Team and Advisors
 ## Standing Advisors
