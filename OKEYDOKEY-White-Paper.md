@@ -229,7 +229,7 @@ Announce Partnership
 
 ### Q3 2018
 Token valuation report
-Smart lock implemtation
+Smart lock implementation
 Module update and API alpha release
 
 ### Q4 2018
