@@ -277,9 +277,6 @@ David majored in Computer Science at Carnegie Mellon University and has always b
 #### Venessa Hwang  |  Blockchain/Web Engineer
 Venessa studied Electrical and Computer Engineering and minored in Computer Science at Carnegie Mellon University. She worked as a software engineer at Fasoo in program analysis team and developed static code analysis tool. She is a Javascript enthusiast and currently a front-end web developer at OkeyDokey. 
 
-#### Benjamin Jung  |  Embedded Systems
-Benjamin studied at Purdue University with major in electrical engineering. He has worked at Duke Energy Indiana for a year. He worked on various aspects of power generation/distribution operations, honing his knowledge of electrical engineering and learning new programs that are actually used in the energy industry.  Benjamin is integrated circuit design engineer and embedded systems engineer at OkeyDokey.
-
 #### Ruiqi Wang  |  Public Relations
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
