@@ -248,6 +248,13 @@ Guest will pay in OKEY Tokens to rent out host’s accommodation. During this pr
 * OkeyDokey further expands in key cities worldwide
 
 # Team and Advisors
+## Standing Advisors
+#### Hajin Jhun
+As a founder of Korea's 1st Generation IT venture, Dr. Jhun served as the vice-president of Korea Venture Business Association, and the CEO of Hancom. Afterwards, he served as the member of the 19th National Assembly in South Korea. Currently, Dr. Jhun is making efforts to actualize Smart City and blockchain-based real estate system and the R&D on housing environment via technologies of the 4th Industrial Revolution, and promotes such changes in the domestic and international markets. Dr. Jhun is currently the Chairperson for the Self Regulatory Committee of Korea Blockchain Association.
+
+#### Serck-Joo Hong
+Mr. Hong has over 38 years of experiences with commercial banking, securities financing, investments and corporate M&A advisory areas. He served as the President and CEO of Cho Hung Bank - one of the oldest and largest commercial banks in Korea (later merged with Shinhan Bank) - and Korea Investment Corp(KIC) - Korea's sovereign wealth fund. He was also the CEO of Korea Securities Finance Co., and was an Executive Advisor for A.T. Kearney Korea. Currently he runs Locus Capital Partners, a Corporate Finance and M&A Advisory, which he founded in 2011. He graduated from the Wharton School, University of Pennsylvania with MBA and Seoul National University with BA in Business Administration.
+
 ## Team
 #### Chang-Yong Boo  |  Business Development
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes and a co-founder of OkeyDokey.
@@ -329,8 +336,8 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 
 | Event | Time | Tokens for Sale | Bonus |
 | --- | --- | --- | --- |
-| Reservation Sale | TBA | 30,000,000 OKEY | 50% |
-| Pre-sale | TBA | 120,000,000 OKEY | 25% |
+| Reservation Sale | May 25, 2018 | 30,000,000 OKEY | 50% |
+| Pre-sale | June 11, 2018 | 120,000,000 OKEY | 25% |
 | Public Sale 1st Rd | TBA | 120,000,000 OKEY | 10% |
 | Public Sale 2nd Rd | TBA | 150,000,000 OKEY | 5% |
 | Public Sale 3rd Rd | TBA | 180,000,000 OKEY | 0% |
