@@ -109,11 +109,11 @@ OkeyDokey 플랫폼은 스마트 장치의 확장성을 고려하여 설계되�
 
 스마트 장치를 연계하여 활성화하는 과정은 두 단계로 이루어집니다. 사용자는 먼저 장치를 사용자의 공용 주소로 등록하여야 합니다. 그 후에 각 장치에 할당 된 여러 기능을 활성화 할 수 있습니다. OkeyDokey 스마트 도어록의 일반적인 등록 과정은 다음과 같습니다.
 
-새로운 스마트 도어록을 사용하기 위해 우선 사용자는 장치를 로컬 무선 네트워크에 연결합니다. 네트워크에 연결이 되면 장치 구성 페이지에서 자신의 공용 주소를 등록합니다. 주소 등록과 동시에 장치의 새로운 소유자로 인식이 되며, 스마트 도어록을 통해 이더리움 블록체인을 활용한 스마트 계약을 수행 할 수 있습니다.
+새로운 스마트 도어록을 사용하기 위해 우선 사용자는 장치를 로컬 무선 네트워크에 연결합니다. 네트워크에 연결이 되면 장치 구성 페이지에서 자신의 공용 주소를 등록합니다. 주소 등록과 동시에 장치의 새로운 소유자로 인식이 되며, 스마트 도어록을 통해 이더리움 블록체인을 활용한 스마트 컨트랙트를 수행 할 수 있습니다.
 
-등록 프로세스가 끝나면 소유자는 게스트에게 도어록 접근 권한을 부여 할 수 있습니다. 게스트가 스마트 계약을 통해 예약/결제를 완료하면 OkeyDokey 스마트 도어록으로 정보가 전송됩니다.
+등록 프로세스가 끝나면 소유자는 게스트에게 도어록 접근 권한을 부여 할 수 있습니다. 게스트가 스마트 컨트랙트를 통해 예약/결제를 완료하면 OkeyDokey 스마트 도어록으로 정보가 전송됩니다.
 
-계약을 완료한 게스트는 "문 열림" 조작을 수행 할 수 있습니다. DApp을 통해 "open"을 누르면 DApp 클라이언트에서 스마트 도어록의 이더리움 네트워크로 명령이 전송됩니다. 이 명령은 devis2p 이더리움 표준의 메시징 프로토콜 부분 인 Whisper 프로토콜을 따릅니다. 스마트 도어록이 Whisper 명령을 받으면 보낸 사람의 주소를 스마트 계약에 따라 확인하고, 문이 열리게 됩니다. 이 모든 프로세스는 적은 수수료만으로 운영이 가능합니다.
+계약을 완료한 게스트는 "문 열림" 조작을 수행 할 수 있습니다. DApp을 통해 "open"을 누르면 DApp 클라이언트에서 스마트 도어록의 이더리움 네트워크로 명령이 전송됩니다. 이 명령은 devis2p 이더리움 표준의 메시징 프로토콜 부분 인 Whisper 프로토콜을 따릅니다. 스마트 도어록이 Whisper 명령을 받으면 보낸 사람의 주소를 스마트 컨트랙트에 따라 확인하고, 문이 열리게 됩니다. 이 모든 프로세스는 적은 수수료만으로 운영이 가능합니다.
 
 ## IoT 장치 보안
 IoT 장치를 통해 발생할 수 있는 문제는 다음과 같습니다.
@@ -125,13 +125,13 @@ IoT 장치를 통해 발생할 수 있는 문제는 다음과 같습니다.
 * 기기 물리적 파손 및 악성코드 조작
 * 해킹이 된 연결 장치를 통해 허브로 정보가 수집되는 경우
 
-IoT 장비를 이용한 접근 제어를 통해 물리적 자산을 보호할 수 있지만 장비가 연결된 네트워크는 해킹의 위험에 노출되어 있다는 치명적인 단점이 있습니다. OkeyDokey는 해킹이 거의 불가능한 블록체인 분산 원장 시스템 위에 구축 된 스마트 계약을 통해 스마트 잠금 및 접근 제어 장치를 조작합니다. 중앙 집중식 IoT 네트워크와 달리 블록체인은 분산되어 있으며 단일 실패 지점이 없습니다.  따라서 블록체인 네트워크에 대한 해킹은 엄청난 양의 컴퓨팅 능력과 이에 따른 막대한 경제적 손실을 발생 시키므로, 그 누구도 시도할 생각조차 못할 것입니다.
+IoT 장비를 이용한 접근 제어를 통해 물리적 자산을 보호할 수 있지만 장비가 연결된 네트워크는 해킹의 위험에 노출되어 있다는 치명적인 단점이 있습니다. OkeyDokey는 해킹이 거의 불가능한 블록체인 분산 원장 시스템 위에 구축 된 스마트 컨트랙트를 통해 스마트 잠금 및 접근 제어 장치를 조작합니다. 중앙 집중식 IoT 네트워크와 달리 블록체인은 분산되어 있으며 단일 실패 지점이 없습니다.  따라서 블록체인 네트워크에 대한 해킹은 엄청난 양의 컴퓨팅 능력과 이에 따른 막대한 경제적 손실을 발생 시키므로, 그 누구도 시도할 생각조차 못할 것입니다.
 
 #### 장치 펌웨어 해싱
 장치 펌웨어는 지속적으로 블록체인에 해싱 될 수 있습니다. 만약 악성 코드가 펌웨어 코드를 변경하려고 시도한다면 해시 오류가 즉각 장치 소유자에게 보고됩니다. 이것은 우리 몸에서 바이러스에 반응하는 면역 체계와 같은 개념입니다.
 
 #### 거래 확인
-각각의 거래는 개인 키로 서명 된 다중 서명 스마트 계약을 통해 이루어지며, 블록체인의 암호화 된 블록의 일부가 됩니다. 예를 들어 사용자가 문을 열기 위해서는 스마트 도어록을 통해 자신의 개인 키로 스마트 계약에 서명해야 합니다. 이때 블록체인은 사용자의 개인 키가 스마트 계약서에 서명 된 개인 키와 일치하는지 거래 내역을 확인한 후에 문을 열어주게 됩니다.
+각각의 거래는 개인 키로 서명 된 다중 서명 스마트 컨트랙트를 통해 이루어지며, 블록체인의 암호화 된 블록의 일부가 됩니다. 예를 들어 사용자가 문을 열기 위해서는 스마트 도어록을 통해 자신의 개인 키로 스마트 컨트랙트에 서명해야 합니다. 이때 블록체인은 사용자의 개인 키가 스마트 컨트랙트에 서명 된 개인 키와 일치하는지 거래 내역을 확인한 후에 문을 열어주게 됩니다.
 
 #### 장치 평판 시스템
 각 장치에는 공개 주소가 있습니다. 암호화 인증 및 평판 알고리즘은 장치 내부에서 암호화되며, 장치가 검사 된 후에 블록체인에서 고유한 ID가 부여됩니다 
@@ -152,7 +152,7 @@ OkeyDokey는 게스트에게 이용이 편한 어플리케이션을, 호스트�
 * 관리자를 위한 다양한 단계 (대형 건물 관리자의 경우)
 
 #### 단기 임대 게스트를 위한 예약 및 지불 관리
-OkeyDokey 스마트 도어록을 통해 호스트는 OkeyDokey 시스템을 활용할 수 있습니다. 이 시스템을 통해 호스트는 자신의 임대공간 정보를 OkeyDokey 제휴 파트너 채널에 등록 할 수 있습니다. 게스트가 OkeyDokey 제휴 파트너 채널을 통해 단기 임대를 위한 예약 및 결제를 완료하면 스마트 계약 정보가 블록체인 네트워크에 배포됩니다. OkeyDokey 스마트 도어록은 블록체인에서 제공하는 예약 및 지불 정보를 자동으로 수집하고 동기화합니다. 블록체인에 의한 계약 확인이 이루어지면 게스트에게 문을 열 수 있는 권한을 부여합니다.
+OkeyDokey 스마트 도어록을 통해 호스트는 OkeyDokey 시스템을 활용할 수 있습니다. 이 시스템을 통해 호스트는 자신의 임대공간 정보를 OkeyDokey 제휴 파트너 채널에 등록 할 수 있습니다. 게스트가 OkeyDokey 제휴 파트너 채널을 통해 단기 임대를 위한 예약 및 결제를 완료하면 스마트 컨트랙트 정보가 블록체인 네트워크에 배포됩니다. OkeyDokey 스마트 도어록은 블록체인에서 제공하는 예약 및 지불 정보를 자동으로 수집하고 동기화합니다. 블록체인에 의한 계약 확인이 이루어지면 게스트에게 문을 열 수 있는 권한을 부여합니다.
 
 #### 접근 설정 관리
 OkeyDokey 스마트 도어록은 다양한 숙박/임대 방식과 상황별로 적용할 수 있도록 다양한 설정 매개 변수를 제공합니다.
@@ -173,7 +173,7 @@ OkeyDokey 스마트 도어록은 다양한 숙박/임대 방식과 상황별로 
 * 공동 작업 공간 : 공동 작업 공간을 사용하면서 하나의 열쇠를 이용하는 것은 매우 불편한 일이며, 비용적으로도 불리할 수 있습니다. OkeyDokey의 스마트 도어록 기술을 활용하면 공동 작업 공간의 자동화된 관리를 통해 고급스럽고 편리한 경험을 제공하면서 운영비를 줄일 수 있습니다.
 
 ## 디지털 마켓 플레이스 연계
-OkeyDokey는 스마트 계약 라이브러리를 판매 채널에 통합할 수 있는 소프트웨어 모듈을 제공하며, 디지털 마켓 플레이스 등록 기능을 통해 동시에 여러 판매 채널에 숙박/임대 정보를 게시 할 수 있습니다. 호스트는 스마트 도어록을 통해 다중 채널을 통한 예약 및 지불을 관리하고, 자동으로 액세스 권한을 부여 할 수 있습니다.
+OkeyDokey는 스마트 컨트랙트 라이브러리를 판매 채널에 통합할 수 있는 소프트웨어 모듈을 제공하며, 디지털 마켓 플레이스 등록 기능을 통해 동시에 여러 판매 채널에 숙박/임대 정보를 게시 할 수 있습니다. 호스트는 스마트 도어록을 통해 다중 채널을 통한 예약 및 지불을 관리하고, 자동으로 액세스 권한을 부여 할 수 있습니다.
 
 #### 숙박시설 등록
 OkeyDokey 스마트 도어록을 설치와 동시에 사용자는 OkeyDokey 시스템을 활용할 수 있습니다. 이를 통해 호스트는 임대 정보를 등록하고 OkeyDokey 제휴 채널에 임대 정보를 게시 할 수 있습니다.
@@ -195,7 +195,7 @@ OkeyDokey 스마트 도어록을 설치와 동시에 사용자는 OkeyDokey 시�
 #### 예약-결제-체크인
 게스트는 마켓 플레이스를 통해 주택, 사무실, 창고 등을 찾아보고 예약 할 수 있습니다. 블록체인에는 별도의 결제 프로세서가 필요하지 않으므로 게스트는 OKEY 토큰을 사용하여 비용을 호스트(또는 스마트 도어록)에게 직접 지불합니다.
 
-게스트가 원하는 예약에 대해 OKEY 토큰을 지불하면, 토큰은 임시 월렛으로 이체되고, 게스트와 호스트 간에 스마트 계약이 체결됩니다. 예약과 관련하여 보증금이 있는 경우에는 별도의 보증금 주소로 안전하게 보관됩니다.
+게스트가 원하는 예약에 대해 OKEY 토큰을 지불하면, 토큰은 임시 월렛으로 이체되고, 게스트와 호스트 간에 스마트 컨트래트가 체결됩니다. 예약과 관련하여 보증금이 있는 경우에는 별도의 보증금 주소로 안전하게 보관됩니다.
 
 체크인 시 게스트는 모바일 어플리케이션을 사용하여 호스트의 스마트 도어록에  액세스하여 문을 엽니다. 시스템에서는 자동적으로 이를 "체크인"으로 인식하고 OKEY 토큰을 임시 월렛에서 호스트의 월렛으로 이체합니다. 이제 게스트는 계약된 기간 동안 해당 장소를 사용할 수 있습니다. 
 
@@ -207,13 +207,13 @@ OkeyDokey 스마트 도어록을 설치와 동시에 사용자는 OkeyDokey 시�
 #### 중재
 재산 및 물품의 파손·분실 등으로 인한 분쟁이 발생하는 경우, 호스트는 청구 양식에 따라 중재를 요청할 수 있습니다. 단, 게스트로부터 미리 보증금이 지불된 경우에만 중재 처리가 가능합니다. 분쟁 사건은 별도의 중재 플랫폼에 전달되며증명 메커니즘을 사용하여 무작위로 선발 된 예비 배심원에 의해 처리됩니다. 이 배심원은 사용자의 개인정보 보호를 위해 해시 암호화 처리되고, 데이터 손실없이 블록체인을 통해 제공된 증거를 확인 할 수 있습니다.
 
-예비 배심원은 분쟁 정보를 확인하고, 증거 조사와 정당정 확인 및 투표, 보증금 정산 문제를 결정할 시간을 갖습니다. 한번 이루어진 표결은 바꿀 수 없으며, 이미 이루어진 투표 결과는 다른 배심원에게 공개되지 않습니다. 배심원은 스마트 계약과 관련하여 발생한 분쟁 투표 후, 보상으로 수수료를 받습니다.
+예비 배심원은 분쟁 정보를 확인하고, 증거 조사와 정당정 확인 및 투표, 보증금 정산 문제를 결정할 시간을 갖습니다. 한번 이루어진 표결은 바꿀 수 없으며, 이미 이루어진 투표 결과는 다른 배심원에게 공개되지 않습니다. 배심원은 스마트 컨트랙트와 관련하여 발생한 분쟁 투표 후, 보상으로 수수료를 받습니다.
 
 ## OkeyDokey 지갑
 OkeyDokey 네트워크 내의 모든 노드에는 기본적으로 ERC20 월렛이 장착됩니다. ERC20 월렛을 통해 예금 및 인출과 같은 금융 거래가 이루어집니다. OKEY 토큰의 예금 또는 인출에 대한 모든 거래내역은 수정 불가능한 블록체인 원장에 기록됩니다. OKEY 토큰의 가치는 OkeyDokey 환경에서의 지속적인 순환과 암호화폐에 대한 사용자 측에서의 안정적인 수요를 기반으로 합니다.
 
 #### 토큰 기능과 자금의 흐름
-OKEY 토큰은 주로 공유경제에 참여하기 위해 사용되는 토큰으로서 역할을 합니다. OKEY 토큰을 통해 사용자 정보를 확인하고, 잠금 장치를 열어 접근 권한을 부여함은 물론 분쟁 발생 시 보증금까지 처리하는 스마트 계약이 가능합니다.
+OKEY 토큰은 주로 공유경제에 참여하기 위해 사용되는 토큰으로서 역할을 합니다. OKEY 토큰을 통해 사용자 정보를 확인하고, 잠금 장치를 열어 접근 권한을 부여함은 물론 분쟁 발생 시 보증금까지 처리하는 스마트 컨트랙트가 가능합니다.
 
 OkeyDokey 플랫폼 내의 모든 자금 흐름은 OKEY 토큰 사용을 통해 이루어집니다. OKEY 토큰은 플랫폼 내에서 스마트 도어록 사용자와 생산자, 또는 게스트와 호스트 사이에서의 거래를 위해 사용되는 토큰입니다. OKEY 토큰은 실제 화폐와 환율에 따라 환전이 가능하며, 비트코인이나 이더리움과 같이 안정적인 운영이 되고 있는 암호화폐로도 교환할 수 있습니다.
 
@@ -271,7 +271,7 @@ iOS 및 안드로이드 앱 출시
 미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 전기 공학과 컴퓨터 공학을 전공했습니다. 웹 기술에 대한 포괄적인 지식을 기반으로 Villim의 소프트웨어 엔지니어이자 카네기 멜론 대학교 Center for Machine Learning and Health 연구원으로 근무하면서 소셜 네트워크 및 상업용 어플리케이션과 같은 다양한 웹 어플리케이션을 개발했습니다. 또한 카네기 멜론 대학교의 WiseLab 임베디드 시스템 연구원으로 LoRaWan 프로젝트에 참여했습니다. 현재 그는 OkeyDokey의 블록체인 / 웹 엔지니어입니다.
 
 #### 박성민  |  Blockchain Engineer
-스마트 계약 개발자입니다. 스마트 컨트랙트부터 개발자 API, OkeyDokey의 백엔드를 담당합니다. 또한 OkeyDokey의 모바일 클라이언트까지 책임집니다. 미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 전기 공학 컴퓨터 공학을 전공했습니다.
+스마트 컨트랙트 개발자입니다. 스마트 컨트랙트부터 개발자 API, OkeyDokey의 백엔드를 담당합니다. 또한 OkeyDokey의 모바일 클라이언트까지 책임집니다. 미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 전기 공학 컴퓨터 공학을 전공했습니다.
 
 #### 송덕원  |  Blockchain Engineer
 미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 컴퓨터 사이언스를 전공했으며, 분산 시스템 관련 프로젝트를 항상 주목하고 있었습니다. 그는 자바스크립트 매니아로 여러 클라이언트에서 파일 관리 동기화를 담당하는 Coffeesync 개발자 입니다. OkeyDokey의 블록체인 최적화 스토리지 솔루션을 다루기 위해서 분산 스토리지에 대한 그의 경험은 팀에게 매우 중요합니다.
@@ -346,23 +346,22 @@ OkeyDokey는 다음 일정에 따라 토큰을 판매합니다. 모든 참가자
 
 Ether로만 OKEY 토큰을 구매할 수 있으며, 판매된 토큰은 환불되지 않습니다. 결제는 https://okeydokey.network 를 통해서만 할 수 있습니다. OkeyDokey는 세금 및 가격 변동에 따라 지불된 암호화폐를 변제하거나 헤지할 수 있습니다.
 
-## Distribution of OKEY Tokens
-The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, OKEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
-purchase. OkeyDokey will not accept any responsibility for the incorrect delivery of OKEY Tokens due to invalid Ether addresses supplied. See the full Terms and Conditions released at the time of the token sale.
+## OKEY 토큰 배포
+토큰은 위의 표에 설정된 비율에 따라 할당되며, 분배 될 토큰의 양은 비율에 따라 계산됩니다. 토큰 판매기간 종료 후 4주 이내에 구매자가 작성한 이더리움 주소로 전송됩니다. OkeyDokey는 올바르지 않은 주소 작성으로 인한 Okey 토큰의 오전송에 대해 어떠한 책임도 지지 않습니다. 토큰판매 시점에 공개되는 전체 이용 약관을 확인하십시오.
 
-# Disclaimer
-This document is a technical white paper setting out the current and future developments of the OkeyDokey Platform and OkeyDokey Ecosystem by OkeyDokey Pte., Ltd. (OkeyDokey).  
- 
-This paper is for information purposes only and is not a statement of future intent. Unless expressly specified otherwise, the products and innovations set out in this paper are currently under development and are not currently in deployment. OkeyDokey makes no warranties or representations as to the successful development or implementation of such technologies and innovations, or achievement of any other activities noted in the paper, and disclaims any warranties implied by law or otherwise, to the extent permitted by law. 
+# 법적고려사항
+이 문서는 OkeyDokey Pte., Ltd.(OkeyDokey)의 OkeyDokey 플랫폼 및 OkeyDokey 시스템의 현재 및 미래 개발을 설명하는 기술 백서입니다.
 
-No person is entitled to rely on the contents of this paper or any inferences drawn from it, including in relation to any interactions with OkeyDokey or the technologies mentioned in this paper. OkeyDokey disclaims all liability for any loss or damage of whatsoever kind (whether foreseeable or not) which may arise from any person acting on any information and opinions relating to OkeyDokey, the OkeyDokey Platform or the OkeyDokey Ecosystem contained in this paper or any information which is made available in connection with any further enquiries, notwithstanding any negligence, default or lack of care.
+이 백서는 정보 제공의 목적으로 작성되었으며 미래 계획에 대한 설명이 아닙니다. 달리 명시된 경우를 제외하고, 설명 된 제품 및 혁신 내용은 현재 개발 단계에 있으며, 배포 중이 아닙니다. OkeyDokey는 이러한 기술 및 혁신의 성공적인 개발 또는 구현에 대해 보증하지 않으며, 그 어떤 배상, 보상 등 기타 책임을 부담하지 않는 다는 점을 유의하여야 합니다. 
 
-The information contained in this publication is derived from data obtained from sources believed by OkeyDokey to be reliable and is given in good faith, but no warranties or guarantees, representations are made by OkeyDokey with regard to the accuracy, completeness or suitability of the information presented. It should not be relied upon, and shall not confer rights or remedies upon, you or any of your employees, creditors, holders of securities or other equity holders or any other person. Any opinions expressed reflect the current judgment of the authors of this paper and do not necessarily represent the opinion of OkeyDokey. The opinions reflected herein may change without notice and the opinions do not necessarily correspond to the opinions of OkeyDokey. 
+누구도 OkeyDokey 또는 이 백서에 언급 된 기술 적용을 포함하여, 이 문서의 내용이나 이로부터 도출된 내용에 대해 책임이 없습니다. OkeyDokey는 본 문서에 포함 된 OkeyDokey, OkeyDokey Platform 또는 OkeyDokey 시스템과 관련된 정보 및 과실, 불이행 또는 관리 소홀로 발생하는 문제와 관련하여 제공된의견에 따라서 발생할 수 있는 모든 유형의 손실 또는 손상에 대한 책임이 없습니다. 
 
-OkeyDokey does not have an obligation to amend, modify or update this paper or to otherwise notify a reader or recipient thereof in the event that any matter stated herein, or any opinion, projection, forecast or estimate set forth herein, changes or subsequently becomes inaccurate. OkeyDokey, its directors, employees, contractors and representatives do not have any responsibility or liability to any person or recipient (whether by reason of negligence, negligent misstatement or otherwise) arising from any statement, opinion or information, expressed or implied, arising out of, contained in or derived from or omission from this paper. 
+이 문서에 포함 된 정보는 OkeyDokey가 신뢰할 수 있는 자료에 따라 성실하게 작성된 것이지만 OkeyDokey는 제시된 정보의 정확성, 완전성 또는 적합성과 관련하여 어떠한 보증이나 보장을 하지 않습니다. 귀하 또는 귀하의 직원, 채권자, 유가 증권 또는 기타 지분 보유자 또는 다른 사람과 권리 또는 구제책을 제공해서는 안됨을 유의하시기 바랍니다. 문서에 표현 된 의견은 저자의 현재 판단을 의미하며 OkeyDokey의 견해를 대표하지는 않습니다. 여기에 반영된 의견은 사전 통지없이 변경 될 수 있으며, 변경된 의견은 OkeyDokey의 의견과 일치하지 않을 수 있습니다.
 
-Neither OkeyDokey nor its advisors has independently verified any of the information, including the forecasts, prospects and projections contained in this paper. Each recipient is to rely solely on its own knowledge, investigation, judgment and assessment of the matters which are the subject of this report and any information which is made available in connection with any further enquiries and to satisfy itself as to the accuracy and completeness of such matters. Whilst every effort is made to ensure that statements of facts made in this paper are accurate, all estimates, projections, forecasts, prospects, expressions of opinion and other subjective judgments contained in this paper are based on assumptions considered to be reasonable as of the date of the document in which they are contained and must not be construed as a representation that the matters referred to therein will occur. Any plans, projections or forecasts mentioned in this paper may not be achieved due to multiple risk factors including without limitation defects in technology developments, legal or regulatory exposure, market volatility, sector volatility, corporate actions, or the unavailability of complete and accurate information. 
+OkeyDokey는 이 문서를 수정 또는 보완 할 의무가 없으며, 여기에 명시된 모든 사항 또는 여기에 명시된 의견, 예측 또는 추정치가 변경되거나 부정확해지는 경우 사람이나 수신자에게 통지해야 합니다. OkeyDokey의 이사, 직원, 계약자 및 대표자는 본 백서에 포함, 파생되거나 누락 된 어떠한 진술, 의견 또는 정보 (명시적 또는 묵시적)로 인해 발생하는 모든 손해에 대해 책임지지 않습니다.
 
-OkeyDokey may provide hyperlinks to websites of entities mentioned in this paper, however the inclusion of a link does not imply that OkeyDokey endorses, recommends or approves any material on the linked page or accessible from it. Such linked websites are accessed entirely at your own risk. OkeyDokey does not accept responsibility whatsoever for any such material, nor for consequences of its use. 
+OkeyDokey 구성원이나 고문을 포함한 어느 누구도 본 백서에 포함 된 예측과전망을 포함한 어떠한 정보도 개별적으로 확인하지 않았습니다. 수신자는 본 보고서의 주제에 대한 자체 지식, 조사, 판단 및 평가 및 추가 문의와 관련하여 제공되는 정보를 통해 전적으로 스스로 결정해야 합니다. 이 백서에 수록된 내용은 정확함을 보장하기 위해 최선을 다해 작성되었지만, 문서에 포함 된 모든 예측, 전망, 예상 및 의견표현 및 기타 주관적인 판단은 현재 기준으로 합리적이라고 판단되는 가정에 기반하므로 작성된 내용이 반드시 달성된다는 것을 의미하지 않습니다. 본 문서에서 언급한 계획, 예측 또는 기술 개발, 법적 또는 규제적 노출, 시장 변동성, 부문 변동성, 기업 활동 또는 정확한 정보의 이용불가능성을 포함한 여러 가지 위험 요인으로 인해 달성되지 않을 수 있습니다.
 
-This paper is not directed to, or intended for distribution to or use by, any person or entity who is a citizen or resident of or located in any state, country or other jurisdiction where such distribution, publication, availability or use would be contrary to law or regulation. This paper is only available on [okeydokey.network](okeydokey.network) and may not be redistributed, reproduced or passed on to any other person or published, in part or in whole, for any purpose, without the prior, written consent of OkeyDokey. The manner of distributing this paper may be restricted by law or regulation in certain countries. Persons into whose possession this paper may come are required to inform themselves about and to observe such restrictions. By accessing this paper, a recipient hereof agrees to be bound by the foregoing limitations.
+OkeyDokey는이 백서에 언급 된 내용에 대해 관련 웹사이트로 연결되는 하이퍼링크를 제공 할 수 있지만 OkeyDokey가 링크된 페이지의 모든 자료를 추천, 추천 또는 승인한다는 것을 의미하지는 않습니다. 링크 된 웹 사이트에 대한 정보이용은 전적으로 귀하의 책임과 판단 하에 결정되며, OkeyDokey는 링크 된 웹사이트 자료 나 사용 결과에 대해 어떠한 책임을 지지 않습니다.
+
+이 백서는 법이나 규정에 의해 배포, 출판, 게시 또는 사용이 금지되는 주, 국가 또는 관할지역의 시민 또는 거주자이거나 그 거주지에 있는 사람 또는 단체를 대상으로 작성되지 않았습니다. 이 문서는 okeydokey.network 에서만 사용할 수 있으며 OkeyDokey의 사전 서면 동의없이 어떠한 목적으로든 다른 사람에게 배포 또는 재발행되거나 일부 또는 전체로 게시 될 수 없습니다. 이 백서를 배포하는 방식은 특정 국가의 법률 또는 규정에 의해 제한 될 수 있습니다. 이 문서를 소지한 사람은 그러한 제한을 알고, 준수해야 합니다. 이 문서를 읽음으로서  수신자는 전술한 제한 사항에 구속된다는 데 동의합니다.
