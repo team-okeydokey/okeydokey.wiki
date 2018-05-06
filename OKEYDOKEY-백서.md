@@ -233,7 +233,6 @@ OKEY Token은 OkeyDokey 예약 어플리케이션이나 Airbnb, HomeAway, Flipke
 
 ### Q3 2018
 * 토큰 관련 리포트 출시
-* 스마트락 시장 도입
 * 모듈 업데이트 및 API 알파버전 출시
 
 ### Q4 2018
@@ -243,6 +242,7 @@ OKEY Token은 OkeyDokey 예약 어플리케이션이나 Airbnb, HomeAway, Flipke
 
 ### Q1 2019
 * OkeyDokey MVP 출시
+* 스마트락 시장 도입
 * iOS 및 안드로이드 앱 출시
 * 시장: 한국, 일본, 중국, 싱가포르, 영국, 독일, 스웨덴 
 
