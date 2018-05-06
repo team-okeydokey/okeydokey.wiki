@@ -264,11 +264,10 @@ OKEY Token은 OkeyDokey 예약 어플리케이션이나 Airbnb, HomeAway, Flipke
 미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 건축학을 전공하고, 서울대학교 MBA 과정을 마쳤습니다. 건축가 및 비즈니스 개발자로서 한국의 Zero Energy Design Group에서 근무하면서 Nowon Energy Zero House Development의 시스템 통합을 위한 비즈니스 컨설팅을 담당했습니다. IoT 스마트 도어록을 적용한 임대 주택 Villim의 공동 설립자이자, OkeyDokey의 공동 설립자입니다.
 
 #### Jan Rothkegel  |  사업개발 마케팅 전략
-서울대 MBA와 ESSEC Business School 경영학 석사 학위를 취득했습니다. 아시아에서의 국경 간 M & A와 구조화된 제품 판매 및 B2B 크라우드 소싱을 통해 경험을 쌓았습니다. 시장조사 및 분석 분야에서의 그의 경험은 OkeyDokey의
-목표를 위한 장기적이고 미래 지향적인 접근 방식으로 지속 가능한 경쟁 우위를 달성하게 하는 귀중한 자산입니다.  
+서울대 MBA와 ESSEC Business School 경영학 석사 학위를 취득했습니다. 아시아에서의 국경 간 M & A와 구조화된 제품 판매 및 B2B 크라우드 소싱을 통해 경험을 쌓았습니다. 시장에 대한 이해도 및 관련 분야에서의 그의 경험은 OKEYDOKEY의 장기적 목표 및 지속 가능한 성장을 달성하기 위한 귀한 자산 입니다. 
 
 #### 박경호  |  Blockchain/Web Engineer
-미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 전기 공학과 컴퓨터 공학을 전공했습니다. 웹 기술에 대한 포괄적인 지식을 기반으로 Villim의 소프트웨어 엔지니어이자 카네기 멜론 대학교 Center for Machine Learning and Health 연구원으로 근무하면서 소셜 네트워크 및 상업용 어플리케이션과 같은 다양한 웹 어플리케이션을 개발했습니다. 또한 카네기 멜론 대학교의 WiseLab 임베디드 시스템 연구원으로 LoRaWan 프로젝트에 참여했습니다. 현재 그는 OkeyDokey의 블록체인 / 웹 엔지니어입니다.
+미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 전기 공학과 컴퓨터 공학을 전공했습니다. 웹 기술에 대한 포괄적인 지식을 기반으로 Villim의 소프트웨어 엔지니어이자 카네기 멜론 대학교 Center for Machine Learning and Health 연구원으로 근무하면서 소셜 네트워크 및 상업용 어플리케이션과 같은 다양한 웹 어플리케이션을 개발했습니다. 또한 카네기 멜론 대학교의 WiseLab 임베디드 시스템 연구원으로 LoRaWan 프로젝트에 참여했습니다. 현재 그는 OkeyDokey의 블록체인/웹 엔지니어입니다.
 
 #### 박성민  |  Blockchain Engineer
 스마트 컨트랙트 개발자입니다. 스마트 컨트랙트부터 개발자 API, OkeyDokey의 백엔드를 담당합니다. 또한 OkeyDokey의 모바일 클라이언트까지 책임집니다. 미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 전기 공학 컴퓨터 공학을 전공했습니다.
@@ -286,11 +285,11 @@ OKEY Token은 OkeyDokey 예약 어플리케이션이나 Airbnb, HomeAway, Flipke
 #### 유인목  |  고문
 건설업 분야에서 35년 이상의 경력을 쌓아 왔으며, 한국의 홈 네트워크 시스템 제공업체인 테크노 빌리지의 설립자이자 CEO입니다. 테크노 빌리지는 2000년 5월 대우건설, 롯데건설, 금호건설 등 국내 15개 건설 회사와 7개 IT 벤처기업의 컨소시엄을 통해 설립되었습니다. 이전에는 대우 그룹의 홍보 관리자로 일했습니다. 건설 분야에서의 경험을 통해 OkeyDokey의 영업 및 마케팅 자문을 담당하고 있습니다. 
 
+#### Daniel Zhang  |  고문
+미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 건축을 전공했으며, 인도와 독일 Freie Universitat Berlin 에서 박사 학위를 받았습니다. 중국 후난 장사시에서 교육 및 문화 인큐베이터인 P8을 설립하였으며, P8의 기업 가치는 현재 30억 위안으로 평가되고 있습니다. 최근에는 중국에서 산업연구 및 교육을 위한 대규모 건축물인 57층 규모의 Sky University J57을 실현했습니다. 그는 도시화로 인한 문제점을 해결할 유일한 해결책이 지속가능 발전이라는 신념을 가지고, 그의 아버지인 Zhang Yue의 작품인 Broad Sustainable Building(현재 세계에서 가장 빠르게 건설되고, 가장 크고 높은 철재 모듈러 건축물)을 알리고 있습니다.
+
 #### 정석호  |  고문
 아시아와 미국에서 25년이 넘는 기간 동안 투자와 금융 분야에서 활동했으며, 사모 펀드, 벤처 캐피탈, 공개 자산 및 부실 채권에 이르기까지 다양한 투자 경험이 있습니다. 현재는 싱가포르에 본사를 둔 사모 투자 회사 인 Asia Growth Capital Advisors (AGCA)의 전무이사입니다. AGCA에 합류하기 전에는 2002년부터 2008년까지 스탠다드 차타드 은행의 전무이사로, 2008년부터 2010년까지는 Credit Suisse Private Equity Asia Fund와 함께 한국 사업 책임자로 일했습니다. 또한 로스앤젤레스의 Pacific Gemini Partners LLC, 뉴욕의 Coopers & Lybrand LLP, 서울의 Bankers Trust에서 근무 경험이 있습니다.
-
-#### Daniel Zhang  |  고문
-미국 카네기 멜론 대학교 (Carnegie Mellon University)에서 건축을 전공했으며, 인도와 독일 Freie Universitat Berlin 에서 박사 학위를 받았습니다. 중국 후난 장사시에서 교육 및 문화 인큐베이터인 P8을 설립하였으며, P8의 기업 가치는 현재 30억 위안으로 평가되고 있습니다. 최근에는 중국에서 산업연구 및 교육을 위한 대규모 건축물인 57층 규모의 Sky University J57을 실현했습니다. 그는 도시화로 인한 문제점을 해결할 유일한 해결책이 지속가능성이라는 신념을 가지고, 그의 아버지인 Zhang Yue의 발명인 Broad Sustainable Building(현재 세계에서 가장 빠르게 건설되고, 가장 크고 높은 철재 모듈러 건축물)을 알리고 있습니다.
 
 #### 정연주  |  투자 및 자문
 전 삼성 그룹 부회장으로써 삼성 엔지니어링 (Samsung Engineering Co., Ltd.)과 삼성물산 (Samsung Construction & Trading Co., Ltd. 대표이사 자리를 맡았습니다. 
