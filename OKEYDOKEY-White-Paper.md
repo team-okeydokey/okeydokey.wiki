@@ -220,32 +220,32 @@ Guest will pay in OKEY Tokens to rent out host’s accommodation. During this pr
 
 # Roadmap and Milestones
 ### Q1 2018
-Whitepaper release
-Prototype
+* Whitepaper release
+* Prototype
 
 ### Q2 2018
-Public Crowdsale
-Announce Partnership
+* Public Crowdsale
+* Announce Partnership
 
 ### Q3 2018
-Token valuation report
-Smart lock implementation
-Module update and API alpha release
+* Token valuation report
+* Module update and API alpha release
 
 ### Q4 2018
-OkeyDokey conference in Seoul and Singapore
-Annual report
-API beta release
+* OkeyDokey conference in Seoul and Singapore
+* Annual report
+* API beta release
 
 ### Q1 2019
-OkeyDokey MVP goes live
-iOS Android app launch
-Market: South Korea, Singapore, UK, Germany, Sweden 
+* OkeyDokey MVP goes live
+* Smart lock implementation
+* iOS Android app launch
+* Market: South Korea, Singapore, UK, Germany, Sweden 
 
 ### Q2 2019 +
-1st phase : East & South East Asia
-2nd phase: Europe
-3rd phase: Americas and Europe
+* 1st phase : East & South East Asia
+* 2nd phase: Europe
+* 3rd phase: Americas and Europe
 
 # Team and Advisors
 ## Standing Advisors
@@ -258,9 +258,6 @@ Mr. Hong has over 38 years of experiences with commercial banking, securities fi
 ## Team
 #### Chang-Yong Boo  |  Business Development
 Chang-Yong graduated from Carnegie Mellon University with Bachelor’s in Architecture and MBA at Seoul National University. As an architect and business developer, he managed business consulting for systems integration in Nowon Energy Zero House Development during his time at Zero Energy Design Group in South Korea. He is a co-founder of Villim, IoT smart locks integrated rental homes and a co-founder of OkeyDokey.
-
-#### Inmok Yoo  |  Marketing & Sales
-Inmok Yoo is a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be directing sales and marketing strategies at OkeyDokey.
 
 #### Jan Rothkegel  |  Marketing Strategy
 Jan holds a MBA from Seoul National University and a Master in Management from ESSEC Business School. He has gained experience in cross-border M&A with Asia, structured products sales and B2B crowdsourcing. His experience in market research and analytics is an invaluable asset to OkeyDokey's long-term, forward-looking approach to planning with the fundamental goal; achieving a sustainable competitive advantage. 
@@ -281,11 +278,14 @@ Venessa studied Electrical and Computer Engineering and minored in Computer Scie
 Ruiqi Wang graduated from Shanghai Jiaotong University with Bachelor’s Degree in Information Security Engineering and received MBA at Peking University. He is Chartered Financial Analyst(CFA). He worked as financial journalist in Xinhua News Agency which is the official news agency of China for 5 years. Then he joined Yunfeng Financial Group as senior analyst, covering global capital market. Based on his experiences and resources of media press, understanding of financial markets, Ruiqi Wang now is the public relationship officer at OkeyDokey.
 
 ## Advisors & Investors
-#### Sokho Jung  |  Advisor
-Mr. Jung has over 25 years of investing and banking experiences in Asia and USA. His investing experiences encompass a variety of investing from private equity, venture capital, public equity and distressed debts. He is a Managing Director for Asia Growth Capital Advisors (“AGCA”), a Singapore-based private equity investment firm. Prior to AGCA, he worked with Credit Suisse Private Equity Asia Fund from 2008 to 2010 as the Managing Director for Korea and Standard Chartered Bank from 2002 to 2008 as Head of their Korean private equity business. He has also worked previously with Pacific Gemini Partners LLC in Los Angeles, Coopers & Lybrand LLP in New York and Bankers Trust in Seoul.  Mr. Jung holds a Bachelor's Degree from Seoul National University, Master of Science in Statistics and Operations Research and MBA from NYU, Leonard N. Stern School of Business.
+#### Inmok Yoo  |  Advisor
+Inmok Yoo has more than 35 years of experience in construction industry. Heis a founder and CEO Techno Village, a home network systems provider in South Korea. Techno Village was established in May 2000 through consortium of 15 domestic construction companies such as Daewoo E&C, Lotte E & C, Kumho Construction, and 7 IT venture companies. Previously, he has worked as a public relations manager for Daewoo Group. His experience in construction is invaluable asset to OkeyDokey as he will be advising sales and marketing strategies at OkeyDokey.
 
 #### Daniel Zhang  |  Advisor
 Having been trained as an architect at Carnegie Mellon University, he continued his doctorates in India and Germany, Daniel is a Founder of P8, a top education and cultural incubator in Hunan, Changsha, with gross value of companies 3 billion RMB. His current work also includes, Sky University J57, a 57 story building filled with industry research and education ecosystem in Broad Town, China. He has worked to introduce Broad Sustainable Buildings (world's fastest, largest and tallest steel modular housing constructions to date), his father, Zhang Yue’s invention. With sustainability as the key message, they together believe these are the only solutions to the challenges of human urbanization on every continent. 
+
+#### Sokho Jung  |  Advisor
+Mr. Jung has over 25 years of investing and banking experiences in Asia and USA. His investing experiences encompass a variety of investing from private equity, venture capital, public equity and distressed debts. He is a Managing Director for Asia Growth Capital Advisors (“AGCA”), a Singapore-based private equity investment firm. Prior to AGCA, he worked with Credit Suisse Private Equity Asia Fund from 2008 to 2010 as the Managing Director for Korea and Standard Chartered Bank from 2002 to 2008 as Head of their Korean private equity business. He has also worked previously with Pacific Gemini Partners LLC in Los Angeles, Coopers & Lybrand LLP in New York and Bankers Trust in Seoul.  Mr. Jung holds a Bachelor's Degree from Seoul National University, Master of Science in Statistics and Operations Research and MBA from NYU, Leonard N. Stern School of Business.
 
 #### Yeonju Chung  |  Angel Investor
 Mr. Chung is well known in construction industry as a former Vice Chairman of Samsung Group. During his days in Samsung he served as the CEO, Samsung Engineering Co., Ltd. and Samsung Construction & Trading Co., Ltd.
