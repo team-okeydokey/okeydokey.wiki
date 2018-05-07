@@ -339,7 +339,7 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 | Public Sale 2nd Rd | TBA | 150,000,000 OKEY | 5% |
 | Public Sale 3rd Rd | TBA | 180,000,000 OKEY | 0% |
 
-Only Ether will be accepted as payment for the sale. All purchases of OKEY Tokens are non-refundable. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
+Only Ether will be accepted as payment for the sale. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
 
 ## Distribution of OKEY Tokens
 The Tokens will be allocated according to the rate set on the table above, and the amount of tokens to be distributed will be calculated according to the rate. By no later than 4 weeks after the closing of token sale event, OKEY Tokens will be sent to the Ethereum address provided by the contributor at the time of the
