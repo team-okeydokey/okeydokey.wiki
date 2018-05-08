@@ -12,6 +12,7 @@ OkeyDokey’s mission is to drive productivity of rental economy by providing ea
 1. "Join" OkeyDokey Official Telegram Group https://t.me/project_okeydokey
 2. "Follow" OkeyDokey Official Twitter https://twitter.com/OkeyDokeyProj
 3. Submit the OkeyDokey Airdrop Registration Form.
+
 You must stay in the Telegram Group and Follow OkeyDokey Twitter Page until the end of the ICO.
 
 ### OkeyDokey Airdrop Registration Form
