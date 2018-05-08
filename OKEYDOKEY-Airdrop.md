@@ -11,7 +11,7 @@ OkeyDokey’s mission is to drive productivity of rental economy by providing ea
 ### You will receive 200 OKEY Token when you
 1. "Join" OkeyDokey Official Telegram Group https://t.me/project_okeydokey
 2. "Follow" OkeyDokey Official Twitter https://twitter.com/OkeyDokeyProj
-and submitting this form.
+3. Submit the OkeyDokey Airdrop Registration Form.
 You must stay in the Telegram Group and Follow OkeyDokey Twitter Page until the end of the ICO.
 
 ### OkeyDokey Airdrop Registration Form
