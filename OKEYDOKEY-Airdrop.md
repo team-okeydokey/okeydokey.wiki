@@ -6,7 +6,7 @@ OkeyDokey in principle is a system for opening locks via the blockchain. It is a
 
 OkeyDokey’s mission is to drive productivity of rental economy by providing easily accessible and cost effective ways to utilize physical objects. In particular, OkeyDokey connects blockchain based transactions to opening of physical doors via smart locks. OkeyDokey solution is built to integrate with various online booking platforms, such as Airbnb, Homeaway, etc. to expand the boundaries of customer reach, and provides value to those customers by relieving their complexities and costs involved in both digital and physical operations of rental process.
 
-#### Click on the OkeyDokey Airdrop Registration Form. After joining the Official OkeyDokey Telegram Group & following the Official OkeyDokey Twitter, please submit the registration form, and once approved 200 OKEY Tokenswill be sent to the wallet address listed on the registration form.
+### Click on the OkeyDokey Airdrop Registration Form. After joining the Official OkeyDokey Telegram Group & following the Official OkeyDokey Twitter, please submit the registration form, and once approved 200 OKEY Tokenswill be sent to the wallet address listed on the registration form.
 
 ### You will receive 200 OKEY Token when you
 1. "Join" OkeyDokey Official Telegram Group https://t.me/project_okeydokey
