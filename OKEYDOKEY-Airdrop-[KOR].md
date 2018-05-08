@@ -1,4 +1,4 @@
-## OkeyDokey 공식 Telegram Group에 입장하고 OkeyDokey 공식 Twitter를 따라 OKEY 토큰을 받아가세요.
+## OkeyDokey 공식 Telegram Group에 입장하고 OkeyDokey 공식 Twitter를 팔로우 해서 OKEY 토큰을 받아가세요.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/logo-04.png)
 
