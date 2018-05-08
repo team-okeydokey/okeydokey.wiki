@@ -4,7 +4,7 @@
 
 OkeyDokey는 블록체인 기반의 분신화 거래 시스템을 결합시킨 스마트도어락 솔루션 입니다. OkeyDokey를 예약/결제부터 문을여는 사이의 여러 서비스로 인한 복잡함 및 비용을 제거해주며, 기존의 온라인 숙박예약 플랫폼 (Airbnb, Homeaway, 등)에 OkeyDokey 솔루션을 통합시켜 활용범위를 넓혀줄 뿐만 아니라, 사용자에게 더 효율적인 렌탈 운영 체계를 마련합니다. OkeyDokey는 기존의 숙박/임대 운영 및 관리 시스템에서 발생하는 문제점을 해결하고, 안전하고 편리한 운영을 돕는 혁신적인 제품과 서비스를 제공합니다.
 
-#### OkeyDokey Airdrop 등록 양식을 클릭하십시오. OkeyDokey 공식 Telegram Group에 가입하고 OkeyDokey 공식 트위터에 팔로우를 하고, 등OkeyDokey Airdrop 등록 양식을 제출하십시오. 승인 후 200 OKEY 토큰이 등록 양식에 기재한 이더리움 지갑 주소로 발송됩니다.
+### OkeyDokey Airdrop 등록 양식을 클릭하십시오. OkeyDokey 공식 Telegram Group에 가입하고 OkeyDokey 공식 트위터에 팔로우를 하고, 등OkeyDokey Airdrop 등록 양식을 제출하십시오. 승인 후 200 OKEY 토큰이 등록 양식에 기재한 이더리움 지갑 주소로 발송됩니다.
 
 ### 아래 내용 충족 시 200 OKEY 토큰이 귀하의 개별 지갑으로 발행 됩니다.
 1. OkeyDokey 공식 Telegram Group 입장 https://t.me/project_okeydokey
