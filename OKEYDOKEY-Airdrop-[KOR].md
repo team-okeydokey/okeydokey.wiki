@@ -15,4 +15,4 @@ ICO가 끝날 때까지 카카오톡 커뮤니티에 있어야 하며, OkeyDokey
 ### OkeyDokey Airdrop 등록 양식
 (Link: https://goo.gl/forms/fOWonc7tcizWPUU02)
 
-OkeyDokey 추천링크 공유 바운티 프로그램에 대해서는 https://bitcointalk.org/index.php?topic=3609094.new#new 를 방문하세요.
+### OkeyDokey 추천링크 공유 바운티 프로그램에 대해서는 https://bitcointalk.org/index.php?topic=3609094.new#new 를 방문하세요.
