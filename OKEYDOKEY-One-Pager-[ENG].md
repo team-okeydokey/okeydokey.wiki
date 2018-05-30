@@ -1,11 +1,13 @@
-OkeyDokey in principle is a system for opening locks via the blockchain. It is a project with a vision to connect the blockchain to the physical world.
+Tokenized IoT Economy
 
-OkeyDokey’s mission is to drive productivity of rental economy by providing easily accessible and cost effective ways to utilize physical objects. In particular, OkeyDokey connects blockchain based transactions to opening of physical doors via smart locks. OkeyDokey solution is built to integrate with various online booking platforms, such as Airbnb, Homeaway, etc. to expand the boundaries of customer reach, and provides value to those customers by relieving their complexities and costs involved in both digital and physical operations of rental process.
+It's about time we start utilizing more of our physical assets, with IoT and the blockchain we can now transform how we rent, sell, and share physical objects.
+
+OkeyDokey’s mission is to drive productivity of our urban environment by providing easily accessible and cost effective ways to utilize physical objects. In particular, OkeyDokey connects blockchain based digital payment transaction to opening of physical locks. People can now rent, sell, and share their physical objects easily.
 
 ### OkeyDokey Is The Platform For Future Rental Economy.
 Online rental industry is composed of fragmented parts. Many booking platforms such as Airbnb and HomeAway provide an extremely well-designed interface and contents, which allows millions of guests to find and book homeowners homes. Additionally, payment processing, booking management, access control and many other services exist as supplementary products and services of booking platforms.
 
-These services provide smarter tools for homeowners and real estate managers. However, problems arise due to inconvenience of using various service applications and increased operating cost per additional service. No need to worry, OkeyDokey is here to transform this fragmented and siloed industry structure with a single streamlined service.
+These services provide smarter tools for owners of physical assets. However, problems arise due to inconvenience of using various service applications and increased operating cost per additional service. No need to worry, OkeyDokey is here to transform this fragmented and siloed industry structure with a single streamlined service.
 
 Just for the basic stuff, people have hard time using different applications. What OkeyDokey wants to do is make a leapfrog product that is super easy and cost effective to use. First, OkeyDokey is aiming to connect all digital marketplaces that will enable users to use OKEY Tokens to book and pay for rooms across various booking channels globally. Secondly, customizability of the payment options is flexible enough to allow for short and long term bookings. This is the power of smart contracts developed by OkeyDokey team. Things such as security deposit holds and cleaning fees can also easily be integrated into the payment setup. Last and not least, all necessary functions, from booking / payment to providing door access is streamlined and automated via the smart contract, providing convenience and reduced operational costs the users.
 
