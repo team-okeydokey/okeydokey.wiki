@@ -1,7 +1,9 @@
 # Abstract
-OkeyDokey is blockchain based smart lock system that connects digital payment transactions to opening physical doors.
+Tokenized IoT Economy
 
-OkeyDokey’s mission is to drive productivity in cities by providing easy accessibility and cost effective way for people to utilize assets. OkeyDokey is blockchain based digital payment transaction connected smart door lock system. In other words, it is a smart lock system that automatically opens doors to guest who has paid and verified via the blockchain network. OkeyDokey provides value to customers by relieving the complexities and costs involved in both digital and physical operations of rental process. This whitepaper will go more in depth about how smart connected door lock system that is integrated with blockchain based digital payment transactions provide more productive ways to share assets, and open doors to smarter sharing economy.
+It's about time we start utilizing more of our physical assets, with IoT and the blockchain we can now transform how we rent, sell, and share physical objects.
+
+OkeyDokey’s mission is to drive productivity of our urban environment by providing easily accessible and cost effective ways to utilize physical objects. In particular, OkeyDokey connects blockchain based digital payment transaction to opening of physical locks. People can now rent, sell, and share their physical objects easily. This whitepaper will go more in depth about how smart connected door lock system that is integrated with blockchain based digital payment transactions provide more productive ways to share assets, and open doors to smarter sharing economy.
 
 # Contents
 * [Motive](#motive)
