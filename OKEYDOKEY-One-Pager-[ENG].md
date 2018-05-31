@@ -1,4 +1,4 @@
-Tokenized IoT Economy
+### Tokenized IoT Economy
 
 It's about time we start utilizing more of our physical assets, with IoT and the blockchain we can now transform how we rent, sell, and share physical objects.
 
