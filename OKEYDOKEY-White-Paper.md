@@ -8,9 +8,6 @@ OkeyDokey’s mission is to drive productivity of our urban environment by provi
 # Contents
 * [Motive](#motive)
 * [OkeyDokey Value Proposition](#okeydokey-value-proposition)
-  * [For Property Owners and Guests](#for-property-owners-and-guests)
-  * [For Online Distribution Channels](#for-online-distribution-channels)
-  * [For Construction Companies and Developers](#for-construction-companies-and-developers)
 * [Technical Overview](#technical-overview)
   * [Decentralized Application](#decentralized-application)
   * [Smart Contracts](#smart-contracts)
