@@ -1,5 +1,5 @@
 # Abstract
-Tokenized IoT Economy
+### Tokenized IoT Economy
 
 It's about time we start utilizing more of our physical assets, with IoT and the blockchain we can now transform how we rent, sell, and share physical objects.
 
@@ -133,11 +133,11 @@ OkeyDokey access control management system will provide a simple to use applicat
 #### Booking and payment management for guest rental access
 Once OkeyDokey smart lock is installed to the door, owners of the property will be able to utilize OkeyDokey access management system. This tool will allow the property owners to list their property and broadcast their listings to OkeyDokey partnered distribution channels. When a guest makes a reservation and payment through OkeyDokey partnered distribution channel, transaction of smart contract will be deployed on the blockchain network. OkeyDokey smart lock management system will automatically collect and synchronizes booking and payment data provided by the blockchain. Once verification has been made by blockchain, the guest will be granted door access. 
 
-#### Access settings parameters
+#### Generic access settings parameters
 OkeyDokey is equipped with settings parameters that allow different type of users to access the door with corresponding restrictions. 
 * Guest access: give the user access to their room number, duration of their stay.
-* Floor access: give the user access to the floor number, the validity period.
-* Zone access:  give the user access to the building number, the validity period.
+* Category access: give the user access to the category number, the validity period.
+* Zone access:  give the user access to the zone number, the validity period.
 * Time access: give the user access at only certain time that needs to be set on the door. Typically this will be the current time, and you will need to allow for the time it takes to take the card from the computer to be presented to the door.
 * Limit access: limit access function is used to prevent access to a user when the user’s private key is reported lost or hacked. 
 * Stop access: when this card is used on a door, it will prevent all valid cards from accessing the door. To reactivate users, simply present this card to the door again.
