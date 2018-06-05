@@ -1,9 +1,7 @@
 # Abstract
-### Tokenized IoT Economy
+### Opening locks via the blockchain
 
-It's about time we start utilizing more of our physical assets, with IoT and the blockchain we can now transform how we rent, sell, and share physical objects. OkeyDokey is to provide smart and secure ecosystem to rent and sell things. It is about connecting the blockchain to the physical world.
-
-OkeyDokey’s mission is to drive productivity in cities through autonomous sharing economy transactions. This is realized by connecting the blockchain to the physical world through smart IoT devices. By using OKEY Tokens to utilize autonomous rental mechanism, not only will it increase the utility rate, but also remove any barriers to trading caused by human to human interactions; such as language, culture, race, fraud, etc. OkeyDokey will transform the way we rent, sell and share things in our community.
+OkeyDokey is a platform for smart contract embedded IoT devices e.g. smart locks to autonomously rent and sell anything it controls. OkeyDokey will transform how we rent and share things in our community by creating an ecosystem for secure and autonomous transactions.
 
 # Contents
 * [Motive](#motive)
