@@ -37,11 +37,9 @@ OkeyDokey will perform token sale in the following schedule. All participants in
 
 | Event | Time | Tokens for Sale | Bonus |
 | --- | --- | --- | --- |
-| Reservation Sale | May 25th, 2018 | 30,000,000 OKEY | 35% |
-| Pre-sale | June 15, 2018 | 120,000,000 OKEY | 25% |
-| Public Sale 1st Rd | TBA | 120,000,000 OKEY | 10% |
-| Public Sale 2nd Rd | TBA | 150,000,000 OKEY | 5% |
-| Public Sale 3rd Rd | TBA | 180,000,000 OKEY | 0% |
+| Reservation Sale | May 25, 2018 - July 10, 2018 | 30,000,000 OKEY | 35% |
+| Pre-sale | June 15, 2018 - July 4, 2018 | 120,000,000 OKEY | 25% |
+| Public Sale | July 11, 2018 - August 24, 2018 | 450,000,000 OKEY | 10% |
 
 Only Ether will be accepted as payment for the sale. Payment will be received at https://okeydokey.network and at no other domains or portals. OkeyDokey may liquidate or hedge the cryptocurrencies received for tax and price volatility reasons.
 
