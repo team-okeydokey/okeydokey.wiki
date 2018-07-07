@@ -279,7 +279,9 @@ Mr. Kim Studied at Stanford Graduate School of Business and Seoul National Unive
 | Total supply | 1,000,000,000 OKEY Tokens |
 | --- | --- |
 | Rate | 1 ETH = 20,000 OKEY |
- 
+| Soft Cap | 15,000 ETH |
+| Hard Cap | 30,000 ETH |
+
 1,000,000,000 OKEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokdistribute.png)
@@ -307,7 +309,7 @@ OKEY Tokens sold during the token sale will be used to fund toward development a
 * 15 percent of funds will be used to meet other general operational costs
 * 5 percent of funds will be used for legal and general administration purpose.
 
-OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale.
+OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale. Soft Cap is the minimum amount of contribution received from the crowd sale that OkeyDokey team can work in developing the product. Okeydokey will refund purchase funds minus transaction charges if the minimum threshold or Soft Cap (15,000 ETH) is not reached by the end of the public sale.
 
 ## Token Sale
 OkeyDokey will perform token sale in the following schedule. All participants in the token sale will be offered a discount in the following manner.
