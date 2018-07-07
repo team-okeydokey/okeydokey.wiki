@@ -2,22 +2,24 @@
 | Total supply | 1,000,000,000 OKEY Tokens |
 | --- | --- |
 | Rate | 1 ETH = 20,000 OKEY |
- 
+| Soft Cap | 15,000 ETH |
+| Hard Cap | 30,000 ETH |
+
 1,000,000,000 OKEY tokens have been created and the total amount amount of tokens will be distributed in the following manner.
 
 ![](https://github.com/team-okeydokey/okeydokey/blob/master/img/tokdistribute.png)
 
-* 600,000,000 tokens distributed for public sale to develop user network
+* 600,000,000 tokens distributed for public sale to develop user network 
 * 200,000,000 tokens allocated as company reserve for future use when needed
 * 200,000,000 tokens allocated under OkeyDokey team and advisors
 
-### Public Sale
+#### Public Sale
 OKEY tokens are created to incentivize platform participants to on-board and use the system. OkeyDokey has allocated a total of 600,000,000 tokens towards reservation, pre and public sale event.
 
-### Company Reserve
+#### Company Reserve
 A further 200,000,000 tokens will be retained for any future funding needs of OkeyDokey and the platform, including development or on-boarding future participants when it is needed.
 
-### Team and Advisor
+#### Team and Advisor
 Tokens allocated for team and advisors will be distributed to OkeyDokey directors, employees and advisors engaged in the building of the platform. All of the tokens allocated in this category will be subject vesting period between 12 to 24 months, with their release linked to performance variables. The vesting period in respect of these tokens will commence at the completion of the Token Sale.
 
 ## Allocation of proceeds from token sale
@@ -30,7 +32,7 @@ OKEY Tokens sold during the token sale will be used to fund toward development a
 * 15 percent of funds will be used to meet other general operational costs
 * 5 percent of funds will be used for legal and general administration purpose.
 
-OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale.
+OkeyDokey aims to achieve all milestones on displayed on the roadmap, regardless of the funding amount raised from the Token Sale. Soft Cap is the minimum amount of contribution received from the crowd sale that OkeyDokey team can work in developing the product. Okeydokey will refund purchase funds minus transaction charges if the minimum threshold or Soft Cap (15,000 ETH) is not reached by the end of the public sale.
 
 # 2. Token Sale
 OkeyDokey will perform token sale in the following schedule. All participants in the token sale will be offered a discount in the following manner.
